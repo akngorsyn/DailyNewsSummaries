@@ -46,7 +46,7 @@ def rapor_olustur(ham_haberler):
     
     # Hızlı ve ücretsiz katmanda çok verimli olan Gemini 2.5 Flash modelini kullanıyoruz
     cevap = client.models.generate_content(
-        model="gemini-2.5-flash",
+        model="gemini-3.0-flash",
         contents=talimat,
     )
     
