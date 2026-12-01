@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Günlük Sabah Raporu - 1 Aralık 2026</title>
+    <style>
+        :root {
+            --bg-body: #f8fafc;
+            --card-bg: #ffffff;
+            --text-primary: #0f172a;
+            --text-secondary: #475569;
+            --text-muted: #64748b;
+            --accent-primary: #2563eb;
+            --accent-hover: #1d4ed8;
+            --why-bg: #f0fdf4;
+            --why-border: #16a34a;
+            --why-text: #14532d;
+            --tag-bg: #eff6ff;
+            --tag-text: #1e40af;
+            --border-color: #e2e8f0;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-primary);
+            line-height: 1.6;
+            padding: 24px 16px;
+        }
+
+        .container {
+            max-width: 760px;
+            margin: 0 auto;
+        }
+
+        header {
+            background-color: var(--card-bg);
+            padding: 32px 24px;
+            border-radius: 16px;
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow);
+            margin-bottom: 32px;
+        }
+
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .date-badge {
+            font-size: 0.875rem;
+            font-weight: 600;
+            color: var(--accent-primary);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .read-time {
+            font-size: 0.875rem;
+            color: var(--text-muted);
+            background-color: var(--bg-body);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-weight: 500;
+        }
+
+        h1 {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--text-primary);
+            line-height: 1.25;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            color: var(--text-secondary);
+            font-size: 1.05rem;
+        }
+
+        .category-section {
+            margin-bottom: 40px;
+        }
+
+        .category-title {
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid var(--border-color);
+        }
+
+        .news-card {
+            background-color: var(--card-bg);
+            border-radius: 14px;
+            border: 1px solid var(--border-color);
+            padding: 24px;
+            margin-bottom: 20px;
+            box-shadow: var(--shadow);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .news-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.07);
+        }
+
+        .news-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 12px;
+            line-height: 1.35;
+        }
+
+        .news-summary {
+            color: var(--text-secondary);
+            font-size: 0.975rem;
+            margin-bottom: 16px;
+        }
+
+        .why-it-matters {
+            background-color: var(--why-bg);
+            border-left: 4px solid var(--why-border);
+            padding: 12px 16px;
+            border-radius: 0 8px 8px 0;
+            margin-bottom: 16px;
+        }
+
+        .why-it-matters strong {
+            color: var(--why-text);
+            font-size: 0.875rem;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+            display: block;
+            margin-bottom: 2px;
+        }
+
+        .why-it-matters p {
+            color: var(--why-text);
+            font-size: 0.925rem;
+            font-weight: 500;
+        }
+
+        .card-footer {
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .source-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            color: var(--accent-primary);
+            text-decoration: none;
+            transition: color 0.15s ease;
+        }
+
+        .source-link:hover {
+            color: var(--accent-hover);
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            padding: 32px 0 16px;
+            color: var(--text-muted);
+            font-size: 0.875rem;
+            border-top: 1px solid var(--border-color);
+        }
+
+        @media (max-width: 640px) {
+            body {
+                padding: 16px 12px;
+            }
+            header {
+                padding: 20px 16px;
+            }
+            h1 {
+                font-size: 1.6rem;
+            }
+            .news-card {
+                padding: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="header-top">
+                <span class="date-badge">1 Aralık 2026</span>
+                <span class="read-time">☕ 3 Dakikalık Okuma</span>
+            </div>
+            <h1>Baş Editörün Sabah Raporu</h1>
+            <p>Kahveniz eşliğinde dünyada ve piyasalarda son 24 saatte yaşanan en kritik gelişmeler.</p>
+        </header>
+
+        <main>
+            <!-- Ekonomi & Piyasalar -->
+            <section class="category-section">
+                <h2 class="category-title">📈 Ekonomi & Piyasalar</h2>
+
+                <article class="news-card">
+                    <h3 class="news-title">Ford Almanya'daki Araç Üretimini Sonlandırıyor: 2,2 Milyar Dolarlık Fatura</h3>
+                    <p class="news-summary">Otomotiv devi Ford, Almanya'nın Köln şehrinde bulunan Niehl fabrikasındaki araç üretimini tamamen durduracağını duyurdu. İki elektrikli araç modelinin üretildiği tesisteki bu karar yaklaşık 2.300 çalışanı doğrudan etkileyecek ve şirkete 2,2 milyar dolara kadar mali yük getirecek.</p>
+                    <div class="why-it-matters">
+                        <strong>Neden Önemli?</strong>
+                        <p>Avrupa'da elektrikli araç talebindeki yavaşlama ve yükselen maliyetler, küresel üreticileri radikal küçülme kararları almaya zorluyor.</p>
+                    </div>
+                    <div class="card-footer">
+                        <a href="https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html" target="_blank" rel="noopener" class="source-link">CNBC'de Orijinal Haberi Oku &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="news-card">
+                    <h3 class="news-title">S&P 500'deki Düşüş Serisinin Ardından Piyasalar Nefes Arıyor</h3>
+                    <p class="news-summary">S&P 500 endeksinin üst üste üçüncü ayı da kayıpla kapatmasının ardından ABD borsa vadeli işlemleri haftaya hafif bir yükselişle başladı. Piyasalar, yön tayini için açıklanacak olan açık iş sayısı ve imalat siparişleri verilerine kilitlenmiş durumda.</p>
+                    <div class="why-it-matters">
+                        <strong>Neden Önemli?</strong>
+                        <p>Borsalarda yaşanacak olası güçlü bir tepki alımı, tahvil faizlerini yukarı çekerek Fed'in faiz indirim süreçlerini zorlaştırabilir.</p>
+                    </div>
+                    <div class="card-footer">
+                        <a href="https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html" target="_blank" rel="noopener" class="source-link">CNBC'de Orijinal Haberi Oku &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="news-card">
+                    <h3 class="news-title">Kredi Bol Ama Alıcı Yok: Ticari Gayrimenkulde İştah Düşüyor</h3>
+                    <p class="news-summary">Gayrimenkul devi JLL'in son verilerine göre, piyasada yeterli kredi imkanı bulunmasına rağmen ticari gayrimenkul alım iştahı zayıflamaya devam ediyor. Yatırımcılar, sektördeki varlık değerlemelerinin geleceğine dair belirsizlikler nedeniyle teklif vermekte isteksiz davranıyor.</p>
+                    <div class="why-it-matters">
+                        <strong>Neden Önemli?</strong>
+                        <p>Kredi erişim kolaylığına rağmen alımların durma noktasına gelmesi, ticari gayrimenkul sektöründe daha derin bir fiyat düzeltmesi beklentisini güçlendiriyor.</p>
+                    </div>
+                    <div class="card-footer">
+                        <a href="https://www.cnbc.com/2026/12/01/bidding-for-commercial-real-estate-weakens-despite-ample-credit.html" target="_blank" rel="noopener" class="source-link">CNBC'de Orijinal Haberi Oku &rarr;</a>
+                    </div>
+                </article>
+            </section>
+
+            <!-- Teknoloji & Yapay Zekâ -->
+            <section class="category-section">
+                <h2 class="category-title">🤖 Teknoloji & Yapay Zekâ</h2>
+
+                <article class="news-card">
+                    <h3 class="news-title">Nvidia'dan Yeni Model Şovu ve ABD Kongresi'nde Güvenlik Sorgusu</h3>
+                    <p class="news-summary">Nvidia, açık kaynaklı yapay zekâ modellerindeki liderliğini Nemotron 4 ile pekiştirdiğini duyurdu. Ancak şirket CEO'su Jensen Huang, lansmanla aynı günlerde Çin adına casusluk iddiaları kapsamında ABD Kongresi'nde sert güvenlik sorularıyla karşı karşıya kaldı.</p>
+                    <div class="why-it-matters">
+                        <strong>Neden Önemli?</strong>
+                        <p>Dünyanın en değerli çip üreticisinin ticari başarısı, ABD ve Çin arasındaki teknoloji savaşlarının ve siyasi baskıların tam merkezinde yer alıyor.</p>
+                    </div>
+                    <div class="card-footer">
+                        <a href="https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html" target="_blank" rel="noopener" class="source-link">CNBC'de Orijinal Haberi Oku &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="news-card">
+                    <h3 class="news-title">Anthropic Uyardı: Geleceğin Şifreleme Standartlarında Yapay Zekâ Açığı</h3>
+                    <p class="news-summary">Yapay zekâ araştırma şirketi Anthropic, ABD'nin kuantum sonrası için belirlediği iki ana şifreleme standardının arkasındaki matematiksel altyapıda teorik bir zafiyet bulduğunu açıkladı. Şirket, bu durumun mevcut sistemleri hemen riske atmadığını ancak geleceğin siber güvenliği için soru işaretleri yarattığını belirtti.</p>
+                    <div class="why-it-matters">
+                        <strong>Neden Önemli?</strong>
+                        <p>Yapay zekanın karmaşık matematiksel şifrelemeleri kırma potansiyeli, küresel dijital güvenlik ve veri koruma standartlarının baştan yazılmasını gerektirebilir.</p>
+                    </div>
+                    <div class="card-footer">
+                        <a href="https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html" target="_blank" rel="noopener" class="source-link">CNBC'de Orijinal Haberi Oku &rarr;</a>
+                    </div>
+                </article>
+            </section>
+
+            <!-- Dünya Gündemi -->
+            <section class="category-section">
+                <h2 class="category-title">🌍 Dünya Gündemi</h2>
+
+                <article class="news-card">
+                    <h3 class="news-title">Pekin'de Kritik Zirve: Xi Jinping'den Kim Jong-un'a Sarsılmaz Destek</h3>
+                    <p class="news-summary">Kuzey Kore lideri Kim Jong-un’un Pekin’e gerçekleştirdiği resmi ziyaretin ilk gününde Çin Devlet Başkanı Xi Jinping, Pyongyang yönetimine tam destek sözü verdi. Bu buluşma, iki liderin bu yıl içerisindeki ikinci yüz yüze görüşmesi olarak kayıtlara geçti.</p>
+                    <div class="why-it-matters">
+                        <strong>Neden Önemli?</strong>
+                        <p>Doğu Asya'da askeri ve siyasi gerilimler tırmanırken Çin ile Kuzey Kore arasındaki ittifakın sıkılaşması Batılı ülkeler tarafından yakından izleniyor.</p>
+                    </div>
+                    <div class="card-footer">
+                        <a href="https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" class="source-link">BBC'de Orijinal Haberi Oku &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="news-card">
+                    <h3 class="news-title">Batı Şeria'da Kiliselere Kundaklama Saldırısı: ABD'den Sert Kınama</h3>
+                    <p class="news-summary">İşgal altındaki Batı Şeria'da radikal İsrailli gruplar iki kiliseyi hedef alarak ateşe verdi ve duvarlara "kutsal savaş" sloganları yazdı. ABD Özel Temsilcisi olayı "iğrenç bir eylem" olarak nitelendirerek sert bir şekilde kınadı.</p>
+                    <div class="why-it-matters">
+                        <strong>Neden Önemli?</strong>
+                        <p>Dini mekanlara yönelik tırmanan radikal saldırılar, bölgedeki zaten aşırı hassas olan toplumsal barışı ve ateşkes çabalarını tehdit ediyor.</p>
+                    </div>
+                    <div class="card-footer">
+                        <a href="https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" class="source-link">BBC'de Orijinal Haberi Oku &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="news-card">
+                    <h3 class="news-title">Deprem ve Dev Dalgaların Ardından: Los Angeles'ta Sel Alarmı</h3>
+                    <p class="news-summary">Geçtiğimiz günlerde şiddetli bir deprem ve rekor seviyedeki dev dalgalarla sarsılan Kaliforniya, şimdi de hayatı tehdit eden kış fırtınası ve ani sel uyarılarına karşı alarm durumuna geçti. Şehir yetkilileri tahliye planlarını devreye soktu.</p>
+                    <div class="why-it-matters">
+                        <strong>Neden Önemli?</strong>
+                        <p>Üst üste yaşanan aşırı doğa olayları, eyaletin altyapısını ve acil durum müdahale kapasitesini sınırlarına kadar zorluyor.</p>
+                    </div>
+                    <div class="card-footer">
+                        <a href="https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" class="source-link">BBC'de Orijinal Haberi Oku &rarr;</a>
+                    </div>
+                </article>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Günlük Editör Raporu. BBC ve CNBC kaynaklarından derlenmiştir.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
