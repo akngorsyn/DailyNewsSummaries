@@ -1,0 +1,94 @@
+{
+  "tarih": "2026-12-01",
+  "gunun_ozeti": "Sabah kahvenizi yudumlarken göz atabileceğiniz; teknolojiden jeopolitiğe, ekonomiden sinema dünyasının kaybına kadar günün en önemli ve çarpıcı gelişmelerini sizler için derledik.",
+  "haberler": [
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Nvidia CEO'su Jensen Huang ABD Kongresi'nde ifade verdi",
+      "ozet": "Nvidia CEO'su Jensen Huang, Çinli bir casusa hassas bilgiler sızdırdığı iddialarıyla ilgili olarak ABD Kongresi'ndeki iki komitenin üyelerinin sorularını yanıtladı. Huang, suçlamaları reddederek herhangi bir gizli bilgi paylaşımında bulunmadığını savundu.",
+      "neden_onemli": "Dünyanın en değerli teknoloji şirketlerinden birinin CEO'sunun ulusal güvenlik eksenli bir soruşturmada ifade vermesi, küresel çip savaşlarının boyutunu gözler önüne seriyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Batı Şeria'da kiliselere saldırı: Aşırılıkçılar ateşe verdi",
+      "ozet": "Batı Şeria'da radikal İsrailli gruplar kiliselere saldırarak iki yapıyı hedef aldı, saldırıda kiliselerden biri büyük çapta zarar gördü. Olay yerinde 'kutsal savaş' yazılama bırakılırken, ABD elçisi bu iğrenç eylemleri kınadı.",
+      "neden_onemli": "Bölgedeki tırmanan dini ve kültürel gerilimler, barış ihtimallerini daha da tehlikeye atıyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Çin Lideri Şi Cinping'den Kim Jong Un'a 'kararlı destek' sözü",
+      "ozet": "Kuzey Kore lideri Kim Jong Un'un resmi ziyareti için Çin'e giden Şi Cinping, iki liderin bu yılki ikinci buluşmasında Pyongyang'a güçlü destek vereceğini açıkladı.",
+      "neden_onemli": "Asya'daki bu stratejik yakınlaşma, küresel güç dengelerini ve bölgesel güvenliği doğrudan etkiliyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "BM'den dikkat çeken rapor: İsrail ve Hizbullah savaş suçu işlemiş olabilir",
+      "ozet": "Birleşmiş Milletler insan hakları ofisi, Lübnan'daki çatışmalarda hem İsrail'in hem de Hizbullah'ın savaş suçu işlemiş olabileceğini duyurdu. İsrail raporu taraflı bulduğunu belirterek tepki gösterdi.",
+      "neden_onemli": "Uluslararası kurumların çatışan taraflara yönelik bu ağır suçlamaları, gelecekteki olası hukuki süreçlerin zeminini hazırlıyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Rusya'dan Ukrayna'ya kilit köprü ve başkent hedefli büyük saldırı",
+      "ozet": "Moskova yönetimi, balistik ve seyir füzeleriyle Ukrayna'ya gündüz vakti büyük bir hava saldırısı düzenledi. Kiev'de 5 kişi hayatını kaybederken 50'den fazla kişi yaralandı.",
+      "neden_onemli": "Savaşın sivil yerleşimleri ve kritik altyapıyı hedef alan şiddetli yüzü, insani krizin derinleştiğini gösteriyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Ford, 100 yılı aşkın süredir üretim yaptığı Almanya'da araç üretimini durduruyor",
+      "ozet": "Otomotiv devi Ford, Köln'deki fabrikasını karlı hale getirmenin bir yolunu bulamadığı için Almanya'da araç üretimini sonlandırma kararı aldı.",
+      "neden_onemli": "Avrupa'daki artan maliyetler ve otomotiv sektöründeki dönüşüm, köklü devasa fabrikaların bile kapanmasına yol açıyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Moritanya açıklarında facia: 220'den fazla göçmen hayatını kaybetti",
+      "ozet": "İspanya'nın Kanarya Adaları'na uzanan tehlikeli göç rotasında, bir teknenin alabora olması sonucu 220'den fazla düzensiz göçmen yaşamını yitirdi.",
+      "neden_onemli": "Akdeniz ve Atlantik rotalarındaki göçmen trajedileri, küresel göç krizinin acı bilançosunu gözler önüne sermeye devam ediyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Amazon'dan Çin kısıtlamaları gölgesinde açık ağırlıklı yapay zeka modeli",
+      "ozet": "Amazon, Çin menşeli yapay zeka modellerine yönelik yeni düzenleme ve kısıtlama sinyallerinin geldiği bir dönemde yeni yapay zeka modelini kullanıcıların erişimine sundu.",
+      "neden_onemli": "Yapay zeka pazarındaki rekabet ve ulusal güvenlik politikaları teknoloji devlerinin stratejilerini hızla değiştirmesine neden oluyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "ABD'de açık iş pozisyonları son iki yılın en yüksek seviyesine ulaştı",
+      "ozet": "Ekim ayında ABD'de açık iş pozisyonları 214 bin artarak 7,74 milyon seviyesine yükseldi ve Mayıs 2024'ten bu yana en yüksek rakama ulaştı.",
+      "neden_onemli": "İş gücü piyasasındaki bu hareketlilik, ABD ekonomisinin genel sağlığı ve merkez bankasının faiz politikaları açısından kritik sinyaller veriyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "ABD'deki uçuş krizinin sebebi ortaya çıktı: Hatalı yönlendirici kurulumu",
+      "ozet": "FAA başkanı, geçtiğimiz ay ülke genelindeki uçuşların durmasına yol açan arızanın ağ yönlendiricileri arasındaki uyumsuzluk ve hatalı kablolama kurulumundan kaynaklandığını açıkladı.",
+      "neden_onemli": "Dijital altyapıdaki en ufak teknik hataların modern ulaşım ağlarını nasıl felç edebileceğini bu olay açıkça gösterdi.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Sinema dünyasının yası: Oscar ödüllü efsane oyuncu Michael Caine hayatını kaybetti",
+      "ozet": "Yaklaşık 8 yıllık kariyerine unutulmaz filmler sığdıran, Oscar ödüllü İngiliz sinema efsanesi Sir Michael Caine 93 yaşında hayata göz yumdu.",
+      "neden_onemli": "Sinema tarihine damga vuran bir dönemin en büyük aktörlerinden birinin kaybı, sanat dünyasında derin bir üzüntü yarattı.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/01/michael-caine-the-oscar-winning-actor-whose-career-spanned-nearly-8-decades-has-died-at-93.html"
+    }
+  ]
+}
