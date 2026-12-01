@@ -1,0 +1,48 @@
+name: Gunluk Haber Ajani
+
+# 1. TETİKLEYİCİ: Ajan ne zaman uyanacak?
+on:
+  schedule:
+    # Her gün UTC 05:00'te çalışır (Türkiye saatiyle sabah 08:00)
+    - cron: '0 5 * * *'
+  # İstediğimiz zaman elimizle test edebilmek için "Run workflow" butonu ekler
+  workflow_dispatch:
+
+# 2. İZİNLER: Ajanın ürettiği index.html dosyasını depoya geri kaydedebilmesi için yazma izni
+permissions:
+  contents: write
+
+# 3. GÖREVLER: Sanal bilgisayarın sırayla yapacağı işler
+jobs:
+  haberleri-ozetle:
+    runs-on: ubuntu-latest
+
+    steps:
+      # Depodaki dosyaları sanal bilgisayara indir
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+
+      # Python ortamını kur
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      # Ajanın ihtiyaç duyduğu araçları (kütüphaneleri) yükle
+      - name: Kutuphaneleri yukle
+        run: pip install feedparser google-genai
+
+      # Kasadaki API anahtarını vererek ajanı çalıştır
+      - name: Ajanı calistir
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python agent.py
+
+      # Oluşan index.html dosyasını GitHub'a geri yükle
+      - name: Raporu kaydet ve yayinla
+        run: |
+          git config --global user.name "Haber Ajani Bot"
+          git config --global user.email "bot@github.com"
+          git add index.html
+          git commit -m "Gunluk haber raporu guncellendi" || exit 0
+          git push
