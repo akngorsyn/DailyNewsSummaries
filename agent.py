@@ -12,10 +12,9 @@ def haberleri_topla():
     
     toplanan_haberler = ""
     for kaynak_adi, url in kaynaklar.items():
-        akıs = feedparser.parse(url)
+        akis = feedparser.parse(url)
         toplanan_haberler += f"\n--- {kaynak_adi} ---\n"
-        # Her kaynaktan en güncel 8 haberi alıyoruz
-        for haber in akıs.entries[:8]:
+        for haber in akis.entries[:8]:
             baslik = haber.get("title", "")
             ozet = haber.get("summary", "")
             link = haber.get("link", "")
@@ -23,13 +22,11 @@ def haberleri_topla():
             
     return toplanan_haberler
 
-# 2. BEYİN: Haberleri Gemini'ye gönderip web sayfası raporu ürettiren fonksiyon
+# 2. BEYİN: Aktif modeli kendi bulup raporu üreten fonksiyon
 def rapor_olustur(ham_haberler):
-    # GitHub Secrets'a eklediğin GEMINI_API_KEY'i otomatik olarak kasadan okur
     client = genai.Client()
     bugun = datetime.datetime.now().strftime("%d %B %Y")
     
-    # Ajanın görev talimatı (Prompt) - Dili İngilizce istersen buradaki Türkçe ifadeleri değiştirebilirsin
     talimat = f"""
     Sen deneyimli bir baş editörsün. Aşağıda BBC ve CNBC'den bugün ({bugun}) çekilmiş ham haberler var.
     Görevin: Bu haberleri analiz edip, bir insanın sabah kahvesini içerken 3 dakikada okuyabileceği çok net, akıcı ve Türkçe bir günlük rapor hazırlamak.
@@ -43,15 +40,37 @@ def rapor_olustur(ham_haberler):
     Ham Haberler:
     {ham_haberler}
     """
-    
-    # Hızlı ve ücretsiz katmanda çok verimli olan Gemini 2.5 Flash modelini kullanıyoruz
-    cevap = client.models.generate_content(
-        model="gemini-3.0-flash",
-        contents=talimat,
-    )
-    
+
+    # API'den hesaba açık olan modelleri otomatik listele
+    aday_modeller = []
+    for m in client.models.list():
+        isim = m.name.lower()
+        aksiyonlar = getattr(m, "supported_actions", None) or []
+        if "flash" in isim and "generateContent" in aksiyonlar:
+            # Görsel/ses/eski 1.5 modellerini ele
+            if not any(x in isim for x in ["image", "audio", "tts", "1.5"]):
+                aday_modeller.append(m.name)
+
+    print("Bulunan aktif modeller:", aday_modeller)
+
+    # En güncel modeller genelde listenin sonundadır, sondan başa doğru dene
+    cevap = None
+    for model_adi in reversed(aday_modeller):
+        try:
+            print(f"Denenen model: {model_adi}")
+            cevap = client.models.generate_content(
+                model=model_adi,
+                contents=talimat,
+            )
+            print(f"Başarılı! Kullanılan model: {model_adi}")
+            break
+        except Exception as e:
+            print(f"{model_adi} çalışmadı, sıradakine geçiliyor... ({e})")
+
+    if cevap is None:
+        raise RuntimeError("Hiçbir aktif Gemini modeli yanıt vermedi.")
+
     html_icerik = cevap.text.strip()
-    # Eğer model yine de kod bloğu işareti koyduysa temizleyelim
     if html_icerik.startswith("```html"):
         html_icerik = html_icerik[7:]
     if html_icerik.endswith("```"):
