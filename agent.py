@@ -160,6 +160,4 @@ if __name__ == "__main__":
     
     arsivi_kaydet(rapor_json, bugun)
     print("Tüm çoklu ajan akışı başarıyla tamamlandı!")
-        dosya.write(html_rapor)
-        
-    print("Rapor başarıyla index.html olarak kaydedildi!")
+
