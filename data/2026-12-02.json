@@ -1,0 +1,70 @@
+{
+  "tarih": "2026-12-02",
+  "gunun_ozeti": "Günaydın! Bugün bültenimizde finans efsanesi Warren Buffett'ın vedasından uzaydaki yeni askeri gerilimlere ve yapay zeka sektörünü hareketlendiren yasal adımlara kadar dünya gündemini şekillendiren kritik gelişmeleri bulabilirsiniz.",
+  "haberler": [
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Yatırım Dünyasının Efsane İsmi Warren Buffett 96 Yaşında Hayatını Kaybetti",
+      "ozet": "Dünyanın en başarılı ve saygın yatırımcılarından biri olan Berkshire Hathaway'in kurucusu Warren Buffett, 96 yaşında yaşamını yitirdi. Finans dünyasında bir devrin kapanması olarak görülen bu vefat, küresel piyasalarda derin bir üzüntüyle karşılandı.",
+      "neden_onemli": "Yatırım dünyasına yön veren ve modern finans tarihinin en büyük simgelerinden birinin vedası, küresel piyasalar için tarihi bir an teşkil ediyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Pentagon Alarmda: Çin Uzay Tabanlı Yeni Bir Silah Test Etti",
+      "ozet": "ABD Savunma Bakanlığı (Pentagon), Çin'in uzay tabanlı yeni bir silah sistemini başarıyla test ettiğini duyurdu. Washington yönetimi, bu gelişmenin ABD'nin ulusal güvenlik çıkarlarını doğrudan tehdit ettiğini vurguladı.",
+      "neden_onemli": "Uzaydaki askeri rekabetin giderek kızışması, küresel güvenlik dengelerini ve süper güçler arasındaki gerilimi yeniden şekillendiriyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "ABD Senatosu'ndan İran Hamlesi: Askeri Fonlara Kısıtlama Yolda",
+      "ozet": "ABD Senatosu'ndaki Demokratlar, İran petrol kargolarının ABD deniz ablukasını delmeye devam etmesi üzerine askeri operasyon fonlarını kısıtlamak için yasal süreç başlattı. Bu adım, ABD'nin bölgedeki müdahalelerini sınırlandırmayı hedefliyor.",
+      "neden_onemli": "Orta Doğu'daki askeri gerilimin tırmanması ve petrol akışının sekteye uğraması, küresel enerji fiyatları üzerinde doğrudan risk oluşturuyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "El Salvador'da Dev Toplu Dava: 560'tan Fazla Çete Üyesi Yargılanıyor",
+      "ozet": "El Salvador'da suç örgütleriyle mücadele kapsamında 560'tan fazla çete üyesinin hakim karşısına çıktığı devasa bir toplu dava süreci başladı. Hak savunucuları, sanıkların birçoğunun uzun süredir resmi bir suçlama olmaksızın tutuklu kalmasını eleştiriyor.",
+      "neden_onemli": "Bölgedeki güvenlik politikalarının sertleşmesi ile temel insan hakları ihlalleri arasındaki hassas denge küresel kamuoyunda tartışılıyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "ABD Temsilciler Meclisi'nden Yapay Zeka ve Enerji Sektörüne Dev Destek",
+      "ozet": "ABD Temsilciler Meclisi, enerji ve teknoloji devlerinin uzun süredir beklediği kritik BAAJA altyapı ve izin yasa tasarısını onayladı. Yasa, özellikle yapay zeka teknolojilerinin ihtiyaç duyduğu devasa enerji altyapısının hızla inşa edilmesine olanak sağlayacak.",
+      "neden_onemli": "Yapay zekanın artan enerji ihtiyacını karşılamaya yönelik bu yasal adım, küresel teknoloji yarışında yeni bir ivme yaratabilir.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Elon Musk'ın Starlink Hamlesine Ukraynalı Gruplardan İtiraz",
+      "ozet": "Ukraynalı-Amerikalı sivil toplum kuruluşları, ABD Federal İletişim Komisyonu'na başvurarak SpaceX'in Starlink Mobile için frekans lisansı satın alma planının reddedilmesini talep etti. Gruplar, Musk'ın politik tutumlarının stratejik iletişim altyapısı için risk oluşturabileceğini öne sürüyor.",
+      "neden_onemli": "Ticari teknoloji devlerinin küresel jeopolitikadaki rolü ve bu durumun kamusal denetimle çatışması bir kez daha gündeme geliyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "İspanya'da Seçim Sonrası Düğüm: Hükümet İçin Aşırı Sağın Desteği Şart",
+      "ozet": "İspanya'da seçimleri birinci sırada tamamlayan muhafazakarlar hükümet kurma niyetini açıklasa da tek başına çoğunluğu sağlayamadı. Yeni bir hükümetin kurulabilmesi için göç karşıtı aşırı sağcı Vox partisinin desteği zorunlu görünüyor.",
+      "neden_onemli": "Avrupa genelinde aşırı sağ partilerin kilit aktörler haline gelmesi, AB'nin siyasi geleceğini ve iç politikalarını yakından etkiliyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "ABD Beyzbol Ligi'nde Anlaşma Sağlanamadı: Lokavt Resmen Başladı",
+      "ozet": "ABD Profesyonel Beyzbol Ligi (MLB), oyuncular sendikası ile yürütülen toplu iş sözleşmesi görüşmelerinin tıkanması üzerine lokavt kararı aldı. Spor dünyasında büyük yankı uyandıran bu karar, ligdeki tüm faaliyetleri durma noktasına getirdi.",
+      "neden_onemli": "Milyarlarca dolarlık devasa bir spor endüstrisinin durması, yayıncılık ve sponsorluk piyasalarında ciddi ekonomik kayıplara yol açabilir.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/02/mlb-agreement-players-lockout.html"
+    }
+  ]
+}
