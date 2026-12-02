@@ -11,7 +11,7 @@ def gemini_calistir(client, talimat):
     for m in client.models.list():
         isim = m.name.lower()
         aksiyonlar = getattr(m, "supported_actions", None) or []
-        if "flash" in isim and "generateContent" in aksiyonlar:
+        if "neon" in isim and "generateContent" in aksiyonlar:
             if not any(x in isim for x in ["image", "audio", "tts", "1.5"]):
                 aday_modeller.append(m.name)
 
