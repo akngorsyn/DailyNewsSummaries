@@ -1,70 +1,54 @@
 {
   "tarih": "2026-12-02",
-  "gunun_ozeti": "Günaydın! Bugün bültenimizde finans efsanesi Warren Buffett'ın vedasından uzaydaki yeni askeri gerilimlere ve yapay zeka sektörünü hareketlendiren yasal adımlara kadar dünya gündemini şekillendiren kritik gelişmeleri bulabilirsiniz.",
+  "gunun_ozeti": "Günaydın! Bugün bültenimizde Ukrayna'daki yıkımın gizli halk sağlığı tehdidinden Hindistan'daki dev siyasi dönüşüme, ABD'deki çip denetimlerinden insani göç krizlerine kadar dünyada öne çıkan kritik gelişmeleri sizin için derledik.",
   "haberler": [
     {
-      "kategori": "Ekonomi & Piyasalar",
-      "baslik": "Yatırım Dünyasının Efsane İsmi Warren Buffett 96 Yaşında Hayatını Kaybetti",
-      "ozet": "Dünyanın en başarılı ve saygın yatırımcılarından biri olan Berkshire Hathaway'in kurucusu Warren Buffett, 96 yaşında yaşamını yitirdi. Finans dünyasında bir devrin kapanması olarak görülen bu vefat, küresel piyasalarda derin bir üzüntüyle karşılandı.",
-      "neden_onemli": "Yatırım dünyasına yön veren ve modern finans tarihinin en büyük simgelerinden birinin vedası, küresel piyasalar için tarihi bir an teşkil ediyor.",
-      "kaynak": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
-    },
-    {
       "kategori": "Dünya Gündemi",
-      "baslik": "Pentagon Alarmda: Çin Uzay Tabanlı Yeni Bir Silah Test Etti",
-      "ozet": "ABD Savunma Bakanlığı (Pentagon), Çin'in uzay tabanlı yeni bir silah sistemini başarıyla test ettiğini duyurdu. Washington yönetimi, bu gelişmenin ABD'nin ulusal güvenlik çıkarlarını doğrudan tehdit ettiğini vurguladı.",
-      "neden_onemli": "Uzaydaki askeri rekabetin giderek kızışması, küresel güvenlik dengelerini ve süper güçler arasındaki gerilimi yeniden şekillendiriyor.",
+      "baslik": "Ukrayna'da Yıkılan Binalar Gizli Bir Asbest Krizini Tetikliyor",
+      "ozet": "Birleşmiş Milletler verilerine göre Ukrayna'daki binaların yüzde 70'inin çatısında ölümcül kanserojen madde olan asbest bulunuyor. Rusya'nın hava saldırıları sonucu yıkılan yapılardan havaya saçılan asbest lifleri, savaşın ardından ülkede uzun vadeli büyük bir halk sağlığı krizine yol açabilir.",
+      "neden_onemli": "Savaş yıkımının sadece anlık can kayıplarıyla sınırlı kalmayıp gelecek nesilleri tehdit eden sessiz bir felakete dönüştüğünü gösteriyor.",
       "kaynak": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss"
+      "link": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss"
     },
     {
       "kategori": "Dünya Gündemi",
-      "baslik": "ABD Senatosu'ndan İran Hamlesi: Askeri Fonlara Kısıtlama Yolda",
-      "ozet": "ABD Senatosu'ndaki Demokratlar, İran petrol kargolarının ABD deniz ablukasını delmeye devam etmesi üzerine askeri operasyon fonlarını kısıtlamak için yasal süreç başlattı. Bu adım, ABD'nin bölgedeki müdahalelerini sınırlandırmayı hedefliyor.",
-      "neden_onemli": "Orta Doğu'daki askeri gerilimin tırmanması ve petrol akışının sekteye uğraması, küresel enerji fiyatları üzerinde doğrudan risk oluşturuyor.",
-      "kaynak": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html"
-    },
-    {
-      "kategori": "Dünya Gündemi",
-      "baslik": "El Salvador'da Dev Toplu Dava: 560'tan Fazla Çete Üyesi Yargılanıyor",
-      "ozet": "El Salvador'da suç örgütleriyle mücadele kapsamında 560'tan fazla çete üyesinin hakim karşısına çıktığı devasa bir toplu dava süreci başladı. Hak savunucuları, sanıkların birçoğunun uzun süredir resmi bir suçlama olmaksızın tutuklu kalmasını eleştiriyor.",
-      "neden_onemli": "Bölgedeki güvenlik politikalarının sertleşmesi ile temel insan hakları ihlalleri arasındaki hassas denge küresel kamuoyunda tartışılıyor.",
+      "baslik": "Hindistan Siyasette Kartları Yeniden Dağıtıyor: Parlamento Genişliyor",
+      "ozet": "Dünyanın en kalabalık ülkesi Hindistan, seçim bölgelerinin sınırlarını yeniden çizmek ve parlamento sandalye sayısını artırmak üzere dev bir süreç başlattı. Nüfus artışına göre temsil adaletini sağlamayı hedefleyen bu adımın, eyaletler arası siyasi güç dengelerini temelden değiştirmesi bekleniyor.",
+      "neden_onemli": "1.4 milyarlık dev bir ülkenin siyasi yönetim yapısının değişmesi, Güney Asya'daki güç dengelerini ve küresel siyaseti doğrudan etkileme potansiyeline sahip.",
       "kaynak": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss"
+      "link": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss"
     },
     {
       "kategori": "Teknoloji",
-      "baslik": "ABD Temsilciler Meclisi'nden Yapay Zeka ve Enerji Sektörüne Dev Destek",
-      "ozet": "ABD Temsilciler Meclisi, enerji ve teknoloji devlerinin uzun süredir beklediği kritik BAAJA altyapı ve izin yasa tasarısını onayladı. Yasa, özellikle yapay zeka teknolojilerinin ihtiyaç duyduğu devasa enerji altyapısının hızla inşa edilmesine olanak sağlayacak.",
-      "neden_onemli": "Yapay zekanın artan enerji ihtiyacını karşılamaya yönelik bu yasal adım, küresel teknoloji yarışında yeni bir ivme yaratabilir.",
+      "baslik": "ABD Senatosu'ndan Lutnick'e Nvidia Baskısı: Zorla İfadeye Çağrılabilir",
+      "ozet": "ABD Senatosu Bankacılık Komitesi Başkanı, Nvidia soruşturmasında ifade vermekten vazgeçen Howard Lutnick'i mahkeme kararıyla zorla ifadeye çağırabileceklerini açıkladı. Soruşturma, çip devi Nvidia'nın yöneticilerinin Çin bağlantılarını ve ihrakat kısıtlamalarının ihlal edilip edilmediğini kapsıyor.",
+      "neden_onemli": "Küresel çip savaşlarında ABD hükümetinin teknoloji devlerine ve yöneticilerine yönelik denetim baskısının ne kadar sertleştiğini gösteriyor.",
       "kaynak": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html"
-    },
-    {
-      "kategori": "Teknoloji",
-      "baslik": "Elon Musk'ın Starlink Hamlesine Ukraynalı Gruplardan İtiraz",
-      "ozet": "Ukraynalı-Amerikalı sivil toplum kuruluşları, ABD Federal İletişim Komisyonu'na başvurarak SpaceX'in Starlink Mobile için frekans lisansı satın alma planının reddedilmesini talep etti. Gruplar, Musk'ın politik tutumlarının stratejik iletişim altyapısı için risk oluşturabileceğini öne sürüyor.",
-      "neden_onemli": "Ticari teknoloji devlerinin küresel jeopolitikadaki rolü ve bu durumun kamusal denetimle çatışması bir kez daha gündeme geliyor.",
-      "kaynak": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html"
+      "link": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html"
     },
     {
       "kategori": "Dünya Gündemi",
-      "baslik": "İspanya'da Seçim Sonrası Düğüm: Hükümet İçin Aşırı Sağın Desteği Şart",
-      "ozet": "İspanya'da seçimleri birinci sırada tamamlayan muhafazakarlar hükümet kurma niyetini açıklasa da tek başına çoğunluğu sağlayamadı. Yeni bir hükümetin kurulabilmesi için göç karşıtı aşırı sağcı Vox partisinin desteği zorunlu görünüyor.",
-      "neden_onemli": "Avrupa genelinde aşırı sağ partilerin kilit aktörler haline gelmesi, AB'nin siyasi geleceğini ve iç politikalarını yakından etkiliyor.",
+      "baslik": "Filipinler Eski Lideri Duterte'nin Avukatlarından 'Ölüm Çetesi' Savunması",
+      "ozet": "Filipinler eski başkanı Rodrigo Duterte'nin savunma avukatları, müvekkillerinin belediye başkanlığı döneminde kurduğu ve binlerce kişinin ölümünden sorumlu tutulduğu iddia edilen gizli 'ölüm çetesini' bir halk efsanesi olarak nitelendirdi. İddiaları reddeden savunma tarafı, suçlamaların temelsiz olduğunu öne sürdü.",
+      "neden_onemli": "Ağır insan hakları ihlalleriyle suçlanan otoriter liderlerin uluslararası hukuk ve adalet karşısındaki yargılanma süreçleri açısından kritik bir tablo sunuyor.",
       "kaynak": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss"
+      "link": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "kategori": "Ekonomi & Piyasalar",
-      "baslik": "ABD Beyzbol Ligi'nde Anlaşma Sağlanamadı: Lokavt Resmen Başladı",
-      "ozet": "ABD Profesyonel Beyzbol Ligi (MLB), oyuncular sendikası ile yürütülen toplu iş sözleşmesi görüşmelerinin tıkanması üzerine lokavt kararı aldı. Spor dünyasında büyük yankı uyandıran bu karar, ligdeki tüm faaliyetleri durma noktasına getirdi.",
-      "neden_onemli": "Milyarlarca dolarlık devasa bir spor endüstrisinin durması, yayıncılık ve sponsorluk piyasalarında ciddi ekonomik kayıplara yol açabilir.",
-      "kaynak": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/02/mlb-agreement-players-lockout.html"
+      "kategori": "Dünya Gündemi",
+      "baslik": "BM, ABD'den Kamerun'a Sınır Dışı Edilen Göçmenlere Desteğini Kesti",
+      "ozet": "Uluslararası Göç Örgütü, Kamerun hükümetinin sınır dışı edilerek ülkeye gönderilen üçüncü ülke vatandaşlarının yaşam koşullarını iyileştirmeyi reddetmesi üzerine bu kişilere sağlanan insani yardımları sonlandırdı. Karar, ABD'den gönderilen göçmenlerin geleceği konusunda büyük belirsizlik yaratıyor.",
+      "neden_onemli": "Sertleşen küresel göç politikalarının insani krizleri nasıl derinleştirebildiğini ve uluslararası yardım kuruluşlarının yaşadığı tıkanıklığı göz önüne seriyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/crgqxz05zz1jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Fransa'da Üst Düzey DEAŞ Propagandacısına 16 Yıl Hapis Cezası",
+      "ozet": "Suriye'ye giderek terör örgütü DEAŞ'a katılan ve örgütün en bilinen Fransız propagandacılarından biri haline gelen Émilie König, Paris'te görülen mahkemede 16 yıl hapis cezasına çarptırıldı. Mahkeme, König'in radikalleşme ve örgütsel faaliyetlerdeki aktif rolünü cezanın ana gerekçesi olarak açıkladı.",
+      "neden_onemli": "Avrupa ülkelerinin radikalleşen ve terör örgütlerine katılan kendi vatandaşlarını yargılama konusundaki kararlılığını gösteriyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cj04wgw4z6zno?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
