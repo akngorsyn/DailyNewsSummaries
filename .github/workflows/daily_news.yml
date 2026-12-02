@@ -4,7 +4,7 @@ name: Gunluk Haber Ajani
 on:
   schedule:
     # Her gün UTC 05:00'te çalışır (Türkiye saatiyle sabah 08:00)
-    - cron: '0 5 * * *'
+    - cron: '15 6 * * *'
   # İstediğimiz zaman elimizle test edebilmek için "Run workflow" butonu ekler
   workflow_dispatch:
 
