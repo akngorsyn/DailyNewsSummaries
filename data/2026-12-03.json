@@ -1,0 +1,70 @@
+{
+  "tarih": "2026-12-03",
+  "gunun_ozeti": "Bugün teknoloji dünyasında yapay zeka ve kuantum tehditleri gündeme damga vururken, küresel piyasalarda büyük birleşme iddiaları ve iklim raporları dikkat çekiyor.",
+  "haberler": [
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Teknoloji Devlerinden Acil Yapay Zeka Güvenliği Çağrısı",
+      "ozet": "ABD güvenlik ajansı NSA'nın uyarılarının ardından büyük teknoloji firmaları, yapay zeka tehditlerine karşı şifreleme altyapılarının acilen güçlendirilmesini istedi.",
+      "neden_onemli": "Dijital güvenliğimizin ve kişisel verilerimizin geleceği açısından bu altyapı güncellemeleri büyük önem taşıyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Bilim",
+      "baslik": "Rekor Kıran El Niño Sıcaklıkları Zirveye Taşıdı",
+      "ozet": "BM iklim ajansına göre, 1950'den bu yana kaydedilen en güçlü El Niño etkisi yaşanıyor ve bu durum küresel sıcaklıkları rekor seviyelere ulaştırıyor.",
+      "neden_onemli": "Artan küresel sıcaklıklar hem doğayı hem de günlük yaşamımızı doğrudan tehdit ediyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Kiev'e Yönelik Yoğun Saldırılarda Alışveriş Merkezi Vuruldu",
+      "ozet": "Rusya'nın Kiev'e düzenlediği drone ve füze saldırıları hava savunmasını zorlarken, bir AVM'nin vurulması başkentte kaosa ve can kayıplarına yol açtı.",
+      "neden_onemli": "Bölgedeki çatışmaların şiddetlenmesi tüm Avrupa güvenliğini tehlikeye atıyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "NATO Zirvesinde Ukrayna Savaşı Uyarısı",
+      "ozet": "Brüksel'deki NATO toplantısında konuşan ABD Dışişleri Bakanı Rubio, Ukrayna savaşının diğer ülkelere sıçrama riskine karşı müttefikleri dikkatli olmaya çağırdı.",
+      "neden_onemli": "Bu uyarı, savaşın küresel bir krize dönüşme ihtimalini gözler önüne seriyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Tesla ve SpaceX Birleşebilir",
+      "ozet": "Sektör kaynaklarının aktardığına göre Tesla ve SpaceX, Noel'e kadar dev bir birleşme anlaşmasını duyurmak için hazırlık yapıyor.",
+      "neden_onemli": "Elon Musk'ın iki dev şirketinin birleşmesi küresel teknoloji ve borsa dengelerini kökten değiştirebilir.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Kuantum Endişeleri Bitcoin'i Düşürdü",
+      "ozet": "Yapay zeka ve kuantum teknolojilerinin mevcut kripto şifrelemelerini tehdit edebileceği endişeleriyle Bitcoin %8 oranında değer kaybetti.",
+      "neden_onemli": "Kripto para yatırımcıları gelecekteki teknolojik riskleri fiyatlamaya başladı.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Trump Media'ya Kripto Destekçilerinden Dev Kredi",
+      "ozet": "Coinbase ve Blockchain.com bağlantılı kripto bağışçıları, Trump Media'nın borçlarını ödemesi için 450 milyon dolarlık finansman sağladı.",
+      "neden_onemli": "Siyaset ve kripto dünyası arasındaki bağların mali alanda nasıl güçlendiğini gösteriyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Norveç'te Nobel Barış Ödülü Komitesinde Sürpriz Değişiklik",
+      "ozet": "Norveç'in Nobel Barış Ödülü komitesi başkanlığında yaptığı nadir görev değişimi, kurumun bağımsızlığıyla ilgili tartışmaları fitilledi.",
+      "neden_onemli": "Nobel ödüllerinin tarafsızlığı uluslararası kamuoyu tarafından yakından takip ediliyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
