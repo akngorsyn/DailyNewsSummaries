@@ -1,0 +1,70 @@
+{
+  "tarih": "2026-12-04",
+  "gunun_ozeti": "Günün öne çıkan başlıklarında yapay zekanın finans piyasalarındaki yükselişi ve teknoloji regülasyonları dikkat çekerken, küresel servet rekorları ile jeopolitik krizler gündemi şekillendiriyor.",
+  "haberler": [
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Yapay Zeka Devi Anthropic, Nasdaq-100 Endeksi'ne Hızlı Giriş Yapıyor",
+      "ozet": "Üretken yapay zeka sektörünün öncülerinden Anthropic, yeni halka arz edilen şirketlere sağlanan özel hızlı giriş kuralları sayesinde Aralık ayında Nasdaq-100 Endeksi'ne dahil ediliyor. Şirketin dünyanın en büyük teknoloji devlerinin bulunduğu bu lige katılması, yapay zeka sektörünün borsa üzerindeki ağırlığını resmileştiriyor. Bu hamle, kurumsal fonların ve küresel yatırımcıların şirkete doğrudan erişimini hızlandıracak.",
+      "neden_onemli": "Yapay zeka girişimlerinin küresel finansın en üst ligine yerleştiğini ve piyasa dengelerini kalıcı biçimde değiştirdiğini gösteriyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Çin'den Sıra Dışı Tasarı: İnsanların Robotlarla Duygusal Bağ Kurması Sınırlandırılıyor",
+      "ozet": "Çin yönetimi, yapay zeka ve insansı robot teknolojilerindeki hızlı gelişmelerin ardından toplumsal dinamikleri korumak için dikkat çekici bir düzenleme önerdi. Hazırlanan taslak, insanların robotlara aşık olmasını engellemeyi ve makinelerle 'aşırı duygusal bağlar' kurulmasını sınırlandırmayı hedefliyor. Hükümet, yapay zekanın insan psikolojisi üzerindeki manipülatif ve yalnızlaştırıcı etkisini kontrol altında tutmak istiyor.",
+      "neden_onemli": "Yapay zekanın artık yalnızca teknik bir araç değil, doğrudan insan psikolojisini ve sosyal dokuyu etkileyen hukuki bir mesele haline geldiğini kanıtlıyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Dünyada Milyarder Sayısı Rekor Kırdı: Toplam Servet 20 Trilyon Dolara Dayandı",
+      "ozet": "İsviçreli bankacılık devi UBS'in yayımladığı son rapora göre, dünyadaki milyarder sayısı tüm zamanların en yüksek seviyesine ulaştı. Küresel milyarderlerin toplam servetinin 20 trilyon dolara yaklaştığı belirtilirken, bu yükselişte özellikle teknoloji ve finans sektöründeki getiriler başı çekti. Rapor, varlık fiyatlarındaki artışın en zengin kesim lehine hız kesmeden sürdüğünü ortaya koyuyor.",
+      "neden_onemli": "Küresel enflasyon ve hayat pahalılığı geniş kitleleri zorlarken, servetin zirvede benzeri görülmemiş bir hızla yoğunlaştığını gözler önüne seriyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Moody's Nike'ın Notunu Düşürdü: Toparlanma Beklenenden Uzun Sürüyor",
+      "ozet": "Uluslararası kredi derecelendirme kuruluşu Moody's, spor giyim devi Nike'ın kıdemli teminatsız borç notunu A2'den A3'e düşürdü ve görünümünü negatif olarak korudu. Karara gerekçe olarak şirketin toparlanma sürecinin uzaması, zayıflayan nakit akışı ve Çin pazarındaki sert rekabet baskısı gösterildi. Markanın yeniden büyüme ivmesi yakalama çabaları, küresel tüketici harcamalarındaki durgunluk nedeniyle sekteye uğruyor.",
+      "neden_onemli": "Küresel tüketimdeki yavaşlamanın ve Çin pazarındaki durgunluğun dünya devi tüketici markalarını dahi derinden sarstığını gösteriyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/04/moodys-nike-investment-rating-downgrade.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Suudi Tatbikatında Üst Düzey Komutan Öldü: Husiler Saldırıyı Üstlendi",
+      "ozet": "Suriyeli yetkililer, Suudi Arabistan topraklarında gerçekleştirilen bir askeri tatbikat sırasında üst düzey bir deniz komutanının hayatını kaybettiğini duyurdu. Yemen'deki Husiler ise eş zamanlı olarak iki Suudi askeri üssünü hedef alan saldırıyı üstlendiklerini ilan etti. Yaşanan gelişme, bölgedeki askeri hareketliliğin doğrudan hedef haline gelebildiğini gösterdi.",
+      "neden_onemli": "Kızıldeniz ve Körfez hattındaki kırılgan güvenlik dengelerinin geniş çaplı bölgesel çatışma riskini canlı tuttuğuna işaret ediyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "İsrail'de Koalisyon Görüşmeleri Kilitlendi: Bennett'ten Sert Şartlar",
+      "ozet": "İsrail'de yeni hükümeti kurma çabaları, Naftali Bennett'in açıkladığı ültimatomla büyük bir çıkmaza girdi. Bennett, bir Arap partisinin desteğine dayanan herhangi bir yapıda yer almayacağını net bir dille belirtirken, ultra-Ortodoks partilerin katılımına da sert kurallar getirdi. Bu tavizsiz duruş, koalisyon senaryolarını tıkayarak yeni bir siyasi belirsizlik dalgası başlattı.",
+      "neden_onemli": "İsrail iç siyasetindeki kilitlenmelerin, bölgesel güvenlik kararlarını ve barış diplomasisini doğrudan etkileme gücü bulunuyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Kanada'da Altyapı Önceliği: 2030 İklim Hedefinden Geri Adım Atıldı",
+      "ozet": "Kanada hükümeti, büyük enerji ve altyapı projelerinin onay sürecini hızlandıran yeni yasa tasarısı ilerlerken 2030 iklim hedefinden resmen vazgeçtiğini açıkladı. Yapılan açıklamada, mevcut hedeflerin ülkenin güncel ekonomik zorluklarını ve enerji ihtiyaçlarını karşılamakta yetersiz kaldığı savunuldu. Alınan karar sanayi çevrelerince desteklense de çevre örgütlerinin sert tepkisini çekti.",
+      "neden_onemli": "Ekonomik öncelikler ile yeşil dönüşüm arasındaki küresel ikilemde, gelişmiş ülkelerin dahi iklim taahhütlerinden geri adım atabileceğini gösteriyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Etiyopya'da Rejim Değişikliği Adımı: Başbakan Abiy Devlet Başkanı Oluyor",
+      "ozet": "Etiyopya parlamentosu, Başbakan Abiy Ahmed'in altı yıllık bir dönem için devlet başkanı olmasını öngören anayasal değişiklik teklifine tam destek verdi. Hazırlanan plan, Abiy'e bir kez daha seçilme hakkı tanıyarak görev süresini ve yetkilerini uzun vadeli biçimde genişletiyor. Muhalefet, bu adımın ülkedeki demokratik denetimi zayıflatacağı gerekçesiyle endişeli.",
+      "neden_onemli": "Doğu Afrika'nın kilit aktörü Etiyopya'da gücün tek merkezde toplanması, Afrika Boynuzu'ndaki bölgesel istikrarı derinden etkileyebilir.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
