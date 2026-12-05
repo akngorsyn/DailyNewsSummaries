@@ -1,0 +1,70 @@
+{
+  "tarih": "2026-12-05",
+  "gunun_ozeti": "Küresel piyasalar çip savaşları, istihdamdaki sürpriz daralma ve teknoloji hisselerindeki sert düşüşle sarsılırken; Wall Street 24 saatlik kesintisiz işlem dönemine adım atıyor.",
+  "haberler": [
+    {
+      "kategori": "Teknoloji",
+      "baslik": "TSMC'den ABD'ye 100 Milyar Dolarlık Dev Çip Yatırımı",
+      "ozet": "Dünyanın en büyük çip üreticisi TSMC, Arizona'daki yarı iletken tesisine 100 milyar dolarlık ek kaynak aktararak toplam yatırımını 265 milyar dolara çıkardı. Temel atma törenine katılan Donald Trump, yerli üretime tam destek mesajı verdi.",
+      "neden_onemli": "Yapay zekanın ve modern cihazların kalbi olan çiplerin üretiminde Tayvan riskini azaltıp tedarik zincirini ABD'ye sabitlemeyi amaçlıyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "ABD İstihdamında Sürpriz Düşüş: Fed Öncesi Alarm Zilleri",
+      "ozet": "Kasım ayında 90 bin kişilik artış beklenen ABD tarım dışı istihdamı, beklenmedik şekilde 6 bin kişi azaldı. Fed'in faiz kararı öncesinde gelen bu gerileme, dünyanın en büyük ekonomisinde iş gücü piyasasının soğuduğuna işaret ediyor.",
+      "neden_onemli": "Fed'in önümüzdeki dönemde faiz indirimlerine hız verip vermeyeceğini doğrudan etkileyebilecek kritik bir veri niteliğinde.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Trump'tan Nvidia CEO'suna Sahip Çıkışı: 'Çipler Dünyanın En Güçlü Silahı'",
+      "ozet": "Nvidia CEO'su Jensen Huang'ın Kongre'de verdiği basına kapalı ifadenin ardından Donald Trump'tan güçlü bir destek geldi. Trump, çipleri kritik birer stratejik güç olarak tanımlayarak teknoloji liderinin korunması gerektiğini vurguladı.",
+      "neden_onemli": "Yapay zeka donanımlarının artık sadece ticari değil, ülkelerin ulusal güvenlik stratejilerinin merkezinde yer aldığını tescilliyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Wall Street Uyumuyor: 7/24 Kesintisiz Hisse Ticareti Başlıyor",
+      "ozet": "Nasdaq dahil beş büyük ABD borsası, pazar gününden itibaren gece boyu kesintisiz işlem yapılabilen 24 saatlik yeni bir dönemi başlatıyor. Bu adımla birlikte küresel yatırımcılar piyasa saatlerini beklemeden diledikleri an işlem yapabilecek.",
+      "neden_onemli": "Geleneksel borsa saatlerini tarihe karıştırarak küresel finans piyasalarının kripto paralar gibi 7/24 yaşayan bir yapıya dönüşmesinin önünü açıyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Teknoloji Hisselerinde Nvidia Depremi: Nasdaq %2 Çakıldı",
+      "ozet": "Yapay zeka sektörüne yönelik düzenleme baskıları ve Kongre sorgulamaları sonrasında Nvidia hisseleri öncülüğünde Wall Street'te satış dalgası yaşandı. Nasdaq endeksi günü %2 kayıpla tamamlarken Dow Jones yaklaşık 400 puan geriledi.",
+      "neden_onemli": "Yapay zeka rallisiyle rekorlar kıran teknoloji hisselerinin regülasyon baskılarına karşı ne kadar kırılgan olduğunu gösteriyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "OpenAI Halka Arza Hazırlanıyor: Çalışanlara 'Baskıya Alışın' Uyarısı",
+      "ozet": "OpenAI kurucu ortağı Greg Brockman, şirket içi bir notla gelecek yıl beklenen dev halka arz öncesinde çalışanlarını uyardı. Brockman, halka açık bir şirket olmanın getireceği şeffaflık ve denetim baskısını şimdiden kucaklamaları gerektiğini belirtti.",
+      "neden_onemli": "Yapay zeka devriminin öncüsünün halka açılarak finansal piyasaların en değerli şirketlerinden birine dönüşme sürecini resmen hızlandırıyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Rusya'daki Nükleer Araştırma Merkezinde Patlama: 5 Can Kaybı",
+      "ozet": "Rusya'nın nükleer silah geliştirme ve araştırma merkezlerinden birinde yaşanan patlamada 5 kişi hayatını kaybetti. Resmi makamlar facianın ardından çevreye yönelik herhangi bir radyasyon tehlikesi bulunmadığını açıkladı.",
+      "neden_onemli": "Hassas nükleer tesislerdeki güvenlik açıklarını ve küresel kamuoyunun bölgedeki radyasyon endişelerini yeniden tetikliyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Trump'ın Eski Danışmanı John Bolton'a 6 Ay Hapis Cezası",
+      "ozet": "Eski ABD Ulusal Güvenlik Danışmanı John Bolton, gizli savunma bilgilerini ve üst düzey brifing notlarını saklayıp paylaştığı gerekçesiyle 6 ay hapis cezasına çarptırıldı. Karar, ABD'de devlet sırlarının korunması tartışmalarını alevlendirdi.",
+      "neden_onemli": "En üst düzey devlet yetkililerinin dahi gizli belgelerin korunmasında yargı muafiyetine sahip olmadığını ortaya koyuyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html"
+    }
+  ]
+}
