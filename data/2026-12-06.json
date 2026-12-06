@@ -1,0 +1,70 @@
+{
+  "tarih": "2026-12-06",
+  "gunun_ozeti": "Bugün küresel gündemde ABD ordusunun yarım asır sonra gerçekleştirdiği ilk infaz, Hürmüz Boğazı'nda düşen savaş uçağı ve teknoloji devi Nvidia'daki kritik iç soruşturma öne çıkıyor.",
+  "haberler": [
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "ABD Ordusunda 65 Yıl Sonra İlk İdam: Fort Hood Saldırganı Kurşuna Dizildi",
+      "ozet": "2009 yılında Texas'taki Fort Hood üssünde 13 kişiyi katleden eski Binbaşı Nidal Hasan, askeri idam mangası tarafından kurşuna dizilerek idam edildi. Yüksek Mahkeme'nin infazı durdurma talebini reddetmesiyle uygulanan karar, ABD ordusunda 1961'den bu yana infaz edilen ilk idam cezası oldu.",
+      "neden_onemli": "ABD askeri ceza hukukunda onlarca yıl sonra kurşuna dizme yöntemiyle uygulanan ilk idam olması nedeniyle tarihi ve hukuki bir emsal teşkil ediyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Hürmüz Boğazı'nda Gerginlik: ABD Savaş Uçağı Düştü",
+      "ozet": "Stratejik petrol geçiş noktası olan Hürmüz Boğazı semalarında görev yapan bir ABD savaş uçağı henüz belirlenemeyen bir nedenle düştü. Fırlatma koltuğunu kullanarak kurtulmayı başaran pilotun sağlık durumunun iyi olduğu açıklandı.",
+      "neden_onemli": "Küresel enerji koridoru üzerinde askeri risklerin ve bölgesel tansiyonun yeniden tırmanmasına yol açabilecek bir kaza olarak değerlendiriliyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Pakistan'da Stratejik Madene Baskın: 8 Kişi Yaşamını Yitirdi",
+      "ozet": "Pakistan'ın Belucistan bölgesinde yer alan devasa Reko Diq maden sahasına silahlı militanlar baskın düzenledi. Saldırıda 3'ü yabancı uyruklu olmak üzere 8 kişi hayatını kaybederken, çok sayıda çalışan da rehin alındı.",
+      "neden_onemli": "Bölgedeki kritik maden rezervlerine ve yabancı yatırımlara yönelik artan güvenlik risklerini gözler önüne seriyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Çin'de Otoyol Tünelinde Yangın Faciası: 26 Can Kaybı",
+      "ozet": "Çin'in güney eyaletlerindeki bir otoyol tünelinde seyreden kamyonun alev alması sonucu devasa bir yangın meydana geldi. Yoğun duman ve alevlerin tüneli sarması nedeniyle 26 kişi yaşamını yitirdi.",
+      "neden_onemli": "Tünel ve karayolu altyapılarında yangın güvenliği ile acil tahliye standartlarının hayatiyetini acı bir bilançoyla hatırlatıyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Nvidia'da İç Soruşturma Şoku: Bilanço Raporu Ertelendi",
+      "ozet": "Yapay zeka çip pazarının öncüsü Nvidia, resmi makamlara sunması gereken çeyreklik 10-Q finansal raporunu ertelediğini duyurdu. Gecikmenin nedeninin, eski bir satış direktörünün müşteriyle olan ilişkilerine yönelik başlatılan şirket içi soruşturma olduğu açıklandı.",
+      "neden_onemli": "Dünyanın en değerli teknoloji şirketlerinden birinin mali şeffaflığına gölge düşürebilecek bu gelişme, küresel borsaları yakından ilgilendiriyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Beyaz Saray'ın Yeni Sözcüsü Michael Waltz Oldu",
+      "ozet": "ABD Başkanı Donald Trump, ülkenin BM Daimi Temsilciliği görevini yürüten Michael Waltz'u Beyaz Saray'ın yeni basın sözcüsü olarak atadı. Bu hamleyle birlikte yeni dönemin medya ve iletişim stratejisi doğrudan güvenilen kıdemli bir isme emanet edildi.",
+      "neden_onemli": "Washington yönetiminin hem Amerikan kamuoyuna hem de dünyaya vereceği mesajların tonunu ve yönünü belirleyecek.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Lübnan'da Tansiyon Artıyor: Hizbullah Yeni Siyasi Hareket Başlattı",
+      "ozet": "Lübnan'da günlerdir süren kitlesel protestoların ardından Hizbullah, varlığını korumak adına geniş çaplı yeni bir siyasi hareket başlattığını duyurdu. Açıklama, halihazırda çıkmazda olan Lübnan iç siyasetinde yeni bir gerilim dalgası yarattı.",
+      "neden_onemli": "Orta Doğu'daki güç dengelerini sarsabilecek ve Lübnan'ın kırılgan iç barışını tehdit edebilecek bir adım niteliğinde.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Yapay Zeka ve Enerjiye Hızlı İzin: Trump Yeni Yasayı Onayladı",
+      "ozet": "Donald Trump, enerji projeleri ile yapay zeka veri merkezlerinin federal izin süreçlerini hızlandırmayı öngören yeni yasa tasarısını imzaladı. Düzenleme, bürokratik engelleri hafifleterek dev teknoloji ve altyapı yatırımlarının önünü açmayı hedefliyor.",
+      "neden_onemli": "Gelişen yapay zeka teknolojilerinin artan enerji talebini karşılamak ve teknoloji yarışında altyapı üstünlüğü kurmak adına kritik bir kilometre taşı.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html"
+    }
+  ]
+}
