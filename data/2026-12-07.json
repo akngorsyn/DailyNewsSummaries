@@ -1,0 +1,70 @@
+{
+  "tarih": "2026-12-07",
+  "gunun_ozeti": "Bugün Hürmüz Boğazı'ndaki gerilim ve İsrail siyasetindeki hükümet krizi öne çıkarken; yapay zeka güvenliğinden Nvidia soruşturmasına uzanan kritik teknoloji ve ekonomi başlıkları küresel gündemi belirliyor.",
+  "haberler": [
+    {
+      "kategori": "Teknoloji",
+      "baslik": "NSA'den Yapay Zekaya Şifreleme Freni: Dev Şirketler Araştırmaları Durdurdu",
+      "ozet": "Google, OpenAI ve Anthropic gibi yapay zeka devleri, ABD Ulusal Güvenlik Ajansı'nın (NSA) talebi üzerine yapay zeka destekli şifreleme araştırmalarını askıya aldı. Güvenlik kurumu, gelişmiş modellerin siber güvenlik altyapılarını ve küresel şifreleme sistemlerini kırma potansiyelinden endişe ediyor.",
+      "neden_onemli": "Yapay zekanın siber güvenlik ve şifreleme sistemlerini altüst etme riski, devletlerin bu teknolojilere ilk kez doğrudan müdahale etmesine yol açıyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Hürmüz'de Sular Isındı: ABD, Ablukayı Delmek İsteyen Tankeri Durdurdu",
+      "ozet": "Körfez'de arabuluculuk girişimlerinin tıkandığı bir anda ABD, İran limanlarına uygulanan ablukayı aşmaya çalışan ticari bir petrol tankerini etkisiz hale getirdiğini bildirdi. Olay, stratejik petrol geçiş güzergahındaki askeri hareketliliği ve gerilimi yeniden tırmandırdı.",
+      "neden_onemli": "Küresel petrol ticaretinin ana damarı olan Hürmüz Boğazı'ndaki her sıcak temas, doğrudan enerji fiyatlarını ve küresel enflasyonu tetikleme riski taşıyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Nvidia ve Jensen Huang Derin Bir Nefes Aldı: Suç Unsuru Bulunamadı",
+      "ozet": "ABD Başsavcısı Todd Blanche, çip devi Nvidia hakkında yürütülen soruşturmada ne şirketin ne de CEO Jensen Huang'ın suç işlediğine dair bir kanıta rastlanmadığını açıkladı. İncelemenin devam ettiği belirtilse de açıklama piyasalardaki belirsizlik bulutlarını büyük ölçüde dağıttı.",
+      "neden_onemli": "Yapay zeka devriminin lokomotifi olan Nvidia üzerindeki yasal baskının hafiflemesi, küresel teknoloji hisselerine güven aşılıyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "ABD Siyasetinde Bir Dönemin Sonu: Chuck Schumer 2028'de Veda Ediyor",
+      "ozet": "ABD Senatosu'ndaki Demokratların uzun yıllardır liderliğini üstlenen Chuck Schumer, 2028 yılındaki seçimlerde yeniden aday olmayacağını açıkladı. Schumer'ın emeklilik kararı, New York'ta ve parti içinde koltuk için büyük bir liderlik yarışını başlattı.",
+      "neden_onemli": "Kongre'nin en etkili isimlerinden birinin çekilmesi, Demokrat Parti'de yeni nesil liderlerin yükselişine ve siyaset dengelerinin yeniden kurulmasına zemin hazırlıyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "İsrail'de Koalisyon Çatırdıyor: Eisenkot Hükümet Kurmaya Hazır",
+      "ozet": "İsrail'de Netanyahu hükümetine yönelik baskılar artarken, eski Genelkurmay Başkanı Gadi Eisenkot başbakanlığa talip olduğunu duyurdu. Eisenkot, mevcut koalisyon krizini aşmak adına bir azınlık hükümeti kurmaya hazır olduğunu belirtti.",
+      "neden_onemli": "İsrail iç siyasetindeki bu olası lider değişimi, Gazze ve tüm Orta Doğu'daki askeri ve diplomatik stratejileri kökten değiştirebilir.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Bilim",
+      "baslik": "DSÖ'den Kongo Alarmı: Silahlı Çatışmalar Ebola Salgınını Büyütüyor",
+      "ozet": "Dünya Sağlık Örgütü, Demokratik Kongo Cumhuriyeti'nin doğusunda tırmanan şiddet olaylarının Ebola ile mücadeleyi felç ettiğini duyurdu. Çatışmalar nedeniyle sağlık ekiplerinin salgının merkez üssüne ulaşamaması, virüsün kontrolsüzce yayılma riskini artırıyor.",
+      "neden_onemli": "Bölgesel çatışmaların sağlık zincirini koparması, ölümcül Ebola virüsünün komşu ülkelere ve dünyaya yayılma tehlikesini büyütüyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Gambiya'da Sandıktan İstikrar Çıktı: Adama Barrow Üçüncü Kez Başkan",
+      "ozet": "Batı Afrika ülkesi Gambiya'da gerçekleşen çekişmeli cumhurbaşkanlığı seçimlerini mevcut lider Adama Barrow kazandı. Eski yardımcısı Ousainu Darboe karşısında üstünlük sağlayan Barrow, böylece üçüncü görev dönemini resmen garantiledi.",
+      "neden_onemli": "Darbe ve istikrarsızlıklarla sarsılan Batı Afrika'da, Gambiya'daki demokratik sürecin sorunsuz işlemesi bölgesel barış adına umut veriyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "İran'da Kadınlara Şartlı Motosiklet İzni: Ehliyet İçin Başörtüsü Zorunluluğu",
+      "ozet": "Tahran yönetimi, kadınların motosiklet ehliyeti almasına olanak tanıyan yeni bir düzenleme başlattı. Ancak yetkililer, bu hakkın sadece katı başörtüsü kurallarına eksiksiz riayet edilmesi durumunda geçerli olacağını şart koştu.",
+      "neden_onemli": "Sosyal haklar konusunda küçük bir adım atılmış gibi görünse de uygulanan katı denetim şartı, rejim ile kadın hakları savunucuları arasındaki gerilimi diri tutuyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
