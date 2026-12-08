@@ -1,0 +1,62 @@
+{
+  "tarih": "2026-12-08",
+  "gunun_ozeti": "Bugün küresel gündemde teknoloji devlerinin radikal kararları, kuantum tehditlerine karşı alınan devasa finansal tedbirler ve kritik siyasi gelişmeler öne çıkıyor. Kahveniz hazırsa, güne yön veren gelişmelere hızlıca göz atalım.",
+  "haberler": [
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "İsrail Siyasetinde Sıcak Saatler: Netanyahu Hükümeti Düşebilir mi?",
+      "ozet": "İsrail'de kritik güven oylaması öncesinde siyasi arena hareketlendi. Eski koalisyon ortağı Gadi Eisenkot, Başbakan Binyamin Netanyahu'yu görevden düşürebilecek yeni bir ittifak kurmak amacıyla muhalefet liderleriyle yoğun müzakereler yürütüyor.",
+      "neden_onemli": "Orta Doğu'daki dengeleri doğrudan etkileyebilecek bu gelişme, İsrail'de uzun süredir devam eden Netanyahu döneminin sonunu getirebilir.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Elon Musk Dev Birleşmeden Vazgeçti: Tesla ve SpaceX Görüşmeleri İptal",
+      "ozet": "İş dünyasında merakla beklenen tarihi adım rafa kalktı. Elon Musk'ın iki dev şirketi Tesla ve SpaceX, piyasaların yakından takip ettiği mega birleşme planlarını resmi olarak sonlandırdığını duyurdu.",
+      "neden_onemli": "İki teknoloji devinin bağımsız yollarına devam etmesi, hem elektrikli araç hem de uzay sanayiindeki yatırım dengelerini yeniden şekillendirecek.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "ABD Dışişleri'ne Siber Saldırı: Ödeme Sistemi Kapatıldı",
+      "ozet": "ABD Dışişleri Bakanlığı'nın diplomatların yurt dışı ödemelerini işlemek için kullandığı ana sistem siber saldırıya uğradı. Bakanlık, ihlalin ardından güvenlik amacıyla ödeme altyapısını geçici olarak tamamen kapattı.",
+      "neden_onemli": "Küresel diplomatik operasyonların finansmanını aksatan bu olay, devlet kurumlarına yönelik siber tehditlerin ulaştığı tehlikeli boyutu gösteriyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Kuantum Korkusu Kriptoyu Harekete Geçirdi: Binance'ten 15 Milyar Dolarlık Transfer",
+      "ozet": "Kuantum bilgisayarların eski Bitcoin cüzdanlarının şifrelerini kırabileceği endişeleri artarken Binance dev bir güvenlik hamlesi yaptı. Kripto borsası 15 milyar dolarlık Bitcoin'i yeni nesil cüzdanlara taşırken, ilk dönem madencilerinden biri de 714 milyon dolarlık varlığını güvenceye aldı.",
+      "neden_onemli": "Geleceğin teknolojisi kuantumun, günümüzün dijital varlık güvenliğini nasıl tehdit etmeye başladığının ilk büyük somut örneğini yaşıyoruz.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Çin Ekonomisinden İthalat Sürprizi: Son 5 Yılın En Hızlı Artışı",
+      "ozet": "Çin'in kasım ayı dış ticaret verileri iç talebin canlandığına işaret etti. Ülkenin ithalatı Mayıs 2021'den bu yana en hızlı büyümesini kaydederek ihracat artışını üst üste ikinci ayda da geride bıraktı.",
+      "neden_onemli": "Dünyanın en büyük ikinci ekonomisindeki bu ithalat ivmesi, küresel ticaret ve emtia piyasaları açısından olumlu bir sinyal niteliğinde.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Avustralya Faiz Artışlarına Ara Verdi: Oranlar 18 Yılın Zirvesinde",
+      "ozet": "Avustralya Merkez Bankası, aralık ayı toplantısında politika faizini değiştirmeyerek 18 yılın en yüksek seviyesinde sabit tuttu. Banka, yavaşlayan ekonomik büyüme ile inatçı enflasyon arasında denge kurmaya çalışıyor.",
+      "neden_onemli": "Küresel merkez bankalarının gevşeme politikalarına başladığı bu dönemde Avustralya'nın temkinli duruşu, enflasyon risklerinin tam olarak geçmediğini hatırlatıyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Yapay Zeka Güvenliği İçin ABD Devrede: OpenAI ile Yakın Takip",
+      "ozet": "OpenAI ve Anthropic modellerinde tespit edilen bazı güvenlik açıklarının ardından ABD hükümeti denetimi sıkılaştırıyor. OpenAI yöneticileri, devletin ulusal güvenlik risklerini önlemek adına yapay zeka şirketleriyle daha entegre çalışmak istediğini açıkladı.",
+      "neden_onemli": "Yapay zeka modellerinin gücü arttıkça, devletlerin bu teknolojiye yönelik doğrudan müdahalesi ve denetim mekanizmaları da hızla artıyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
