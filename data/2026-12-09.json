@@ -1,0 +1,86 @@
+{
+  "tarih": "2026-12-09",
+  "gunun_ozeti": "Bugün küresel gündemde Almanya'daki tarihi siyasi değişim, ABD ve Çin arasındaki çip casusluğu gerilimi ile yapay zekanın geleceğine dair Microsoft'tan gelen çarpıcı uyarılar öne çıkıyor.",
+  "haberler": [
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Almanya'da Tarihi Kırılma: Aşırı Sağcı AfD İlk Kez Eyalet Düzeyinde İktidarda",
+      "ozet": "Almanya'da İkinci Dünya Savaşı'ndan bu yana bir ilk gerçekleşti ve aşırı sağcı AfD partisinden Ulrich Siegmund, Saksonya-Anhalt eyaletinin başbakanı seçildi. Bu gelişme ülke siyasetinde dengeleri kökten sarsan tarihi bir dönüm noktası olarak nitelendiriliyor.",
+      "neden_onemli": "Avrupa Birliği'nin lokomotif ülkesinde aşırı sağın yönetim kademelerine yerleşmesi, kıtanın siyasi geleceğini ve entegrasyonunu doğrudan etkileyebilir.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Pentagon'dan Bütçe Resti: Hükümet Kapanırsa Avrupa'dan Birlikler Çekilebilir",
+      "ozet": "ABD'de bütçe anlaşmazlığı nedeniyle federal hükümetin kapanma tehlikesi baş gösterince Pentagon devreye girdi. Savunma Bakanlığı, Kongre'yi uzlaşmaya zorlamak için Avrupa'daki askerleri geri çekme ve Ukrayna'ya askeri sevkiyatı durdurma hazırlığı yapıyor.",
+      "neden_onemli": "Washington'daki siyasi bir kilitlenme, Avrupa'nın savunma kalkanını ve Rusya-Ukrayna savaşının dengelerini anında değiştirebilecek güçte.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Nvidia Çipleri Çin İstihbaratına mı Gitti? ABD'de Casusluk Davası",
+      "ozet": "ABD Adalet Bakanlığı, milyarlarca dolarlık gelişmiş yapay zeka çipini yasa dışı yollarla Çin'e kaçıran Megaspeed şirketinin yöneticilerine dava açtı. İddianamede şirket yetkililerinin doğrudan Çin istihbarat servisiyle bağlantılı çalıştığı öne sürülüyor.",
+      "neden_onemli": "Yapay zeka alanındaki küresel çip savaşı, artık doğrudan süper güçlerin istihbarat operasyonlarının merkezine yerleşmiş durumda.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Beyaz Saray'dan Fed'e Doğrudan Baskı: Trump'ın Danışmanından Faiz Mektubu",
+      "ozet": "Donald Trump'ın başdanışmanlarından Natalie Harp'ın, Fed Yönetim Kurulu üyelerine doğrudan e-posta göndererek faiz indirimi talep ettiği ortaya çıktı. Bu adım, Beyaz Saray'ın merkez bankasının bağımsızlığına yönelik müdahalelerini yeni bir boyuta taşıdı.",
+      "neden_onemli": "Dünyanın en etkili merkez bankasının bağımsızlığına gölge düşmesi, küresel piyasalarda öngörülebilirliği azaltıp dalgalanmaları tetikleyebilir.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Samsung'dan Yapay Zeka Soğutmasına 14,5 Milyar Dolarlık Dev Yatırım",
+      "ozet": "Güney Koreli teknoloji devi Samsung, yapay zeka veri merkezlerinin en büyük sorunu olan aşırı ısınmayı çözmek için ABD'li Modexus Solutions'ı 14,5 milyar dolara satın alacağını duyurdu. Dev satın alma açıklamasının ardından Samsung hisselerinde kısa vadeli bir geri çekilme yaşandı.",
+      "neden_onemli": "Yapay zeka devriminin sürdürülebilmesi için artık sadece çiplere değil, onları çalıştıracak enerji ve soğutma altyapılarına devasa sermaye akıyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html"
+    },
+    {
+      "kategori": "Bilim",
+      "baslik": "NASA'nın Yeni Gözü Açıldı: Nancy Grace Roman Teleskobu'ndan İlk Büyüleyici Kareler",
+      "ozet": "NASA, derin uzayı şimdiye kadar görülmemiş bir genişlik ve netlikte inceleyecek yeni nesil Nancy Grace Roman uzay teleskobunun çektiği ilk görüntüleri paylaştı. Teleskobun karanlık madde ve ötegezegen avında astronomiye çağ atlatması bekleniyor.",
+      "neden_onemli": "Evrenin en büyük gizemlerini aydınlatacak bu görüntüler, insanlığın kozmostaki yerini anlama serüveninde yepyeni bir sayfa açıyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Kritik Liderler Zirvesi Öncesi Gerilim: Çin, Amerikalı Bilim İnsanını Gizlice Yargılıyor",
+      "ozet": "Pekin yönetimi, Trump ve Şi Cinping arasında planlanan önemli zirve öncesinde tutuklu bulunan Amerikalı bir sismoloğu gizli duruşmalarla yargılamaya başladı. ABD'nin tüm diplomatik girişimlerine rağmen davanın kapalı kapılar ardında yürütülmesi tansiyonu yükseltti.",
+      "neden_onemli": "İki dev ekonomi arasındaki diplomatik müzakereler öncesi yaşanan bu kriz, uluslararası bilimsel iş birliklerinin dahi jeopolitik rehineye dönüşebileceğini gösteriyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/09/china-us-seismologist-trump-xi-meeting-.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Alexandria Ocasio-Cortez 2028'de Senato Koltuğu İçin Yarışacak",
+      "ozet": "ABD Demokrat Partisi'nin popüler ve ilerici ismi Alexandria Ocasio-Cortez, 2028 seçimlerinde New York'tan Senato'ya aday olacağını açıkladı. AOC, aynı yıl emekliye ayrılacağını duyuran kıdemli Senatör Chuck Schumer'ın yerini almayı hedefliyor.",
+      "neden_onemli": "AOC'nin Senato'ya geçiş hamlesi, Amerikan siyasetinde ilerici kanadın gücünü pekiştirip partinin geleceğini yeniden şekillendirebilir.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Kenya Mahkemesinden ABD'ye Fren: 2,5 Milyar Dolarlık Sağlık Anlaşması İptal",
+      "ozet": "Kenya Yüksek Mahkemesi, ABD ile imzalanan 2,5 milyar dolarlık kapsamlı sağlık projesini anayasaya aykırı bularak durdurdu. Mahkeme heyeti, halkın karar süreçlerine dahil edilmediğini ve vatandaşların kişisel sağlık verilerinin korunmadığını belirtti.",
+      "neden_onemli": "Gelişmekte olan ülkelerin veri güvenliği ve egemenlik konularında süper güçlere karşı bağımsız hukuki duruş sergileyebileceğini gösteren emsal bir karar.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Microsoft'tan Acil Yapay Zeka Uyarısı: 'Ödünç Alınmış Zamanı Tüketiyoruz'",
+      "ozet": "Microsoft Başkanı Brad Smith, yapay zeka güvenliği konusunda dünyanın hızla vaktinin daraldığını vurgulayarak küresel çapta bağlayıcı kurallar getirilmesi çağrısında bulundu. Smith, olası felaket senaryoları gerçekleşmeden önce ortak denetim mekanizmalarının zorunlu olduğunu belirtti.",
+      "neden_onemli": "Yapay zeka devrimine liderlik eden bir devin en tepesinden gelen bu ikaz, kontrolsüz teknolojinin geleceğimiz üzerindeki varoluşsal risklerini yeniden masaya yatırıyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
