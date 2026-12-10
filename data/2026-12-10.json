@@ -1,0 +1,70 @@
+{
+  "tarih": "2026-12-10",
+  "gunun_ozeti": "Fed'in siyasi baskılara rağmen faiz artırması piyasalarda şok etkisi yaratırken, Orta Doğu ve küresel diplomaside gerilim tırmanıyor.",
+  "haberler": [
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Riyad'da Gökdelene Füze İsabet Etti: En Az 13 Yaralı",
+      "ozet": "Yemen'deki Husilerin fırlattığı mühimmat Suudi Arabistan'ın başkenti Riyad'daki Kingdom Tower gökdelenine isabet etti. Saldırıda ilk belirlemelere göre en az 13 kişi yaralanırken, Husiler daha önce kuleyi hedef alacakları yönünde uyarıda bulunmuştu.",
+      "neden_onemli": "Körfez hattındaki askeri çatışmaların doğrudan sivil ve ticari merkezleri hedef alacak boyuta ulaştığını gösteriyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Trump'ın Baskısına Rağmen Fed'den Faiz Artırımı Kararı",
+      "ozet": "ABD Merkez Bankası (Fed), Beyaz Saray'dan gelen yoğun faiz indirimi çağrılarına meydan okuyarak politika faizini 25 baz puan artırdı. Banka ayrıca enflasyon risklerine karşı 2027 yılında iki artış daha yapılabileceğinin sinyalini verdi.",
+      "neden_onemli": "Merkez bankalarının bağımsızlığı tartışmasını alevlendirirken, küresel borçlanma maliyetlerini doğrudan yukarı çekebilir.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Washington-Kiev Hattında Kriz: Rubio'dan Zelenskiy'e 'Nankör' Çıkışı",
+      "ozet": "Ukrayna Devlet Başkanı Zelenskiy'nin Trump yönetimini 'zafer istememekle' itham etmesi ABD'de sert bir tepkiyle karşılandı. ABD Dışişleri Bakanı Marco Rubio, Zelenskiy'i Amerikan halkının sunduğu devasa desteğe karşı nankörlük etmekle suçladı.",
+      "neden_onemli": "Ukrayna'ya yönelik Batı yardımının sürdürülebilirliği konusunda derin bir çatlağın oluştuğuna işaret ediyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "İran'da Enerji ve Salgın Krizi: Kamu Hizmetleri Durduruldu",
+      "ozet": "İran yönetimi, hızla yayılan şiddetli grip salgını ve baş gösteren doğalgaz kesintileri nedeniyle kamu kurumlarını geçici olarak kapattı. Yetkililer, doğalgaz altyapısının hedef alınması sebebiyle ülke genelinde zorlu bir kış mevsimi geçirileceğini duyurdu.",
+      "neden_onemli": "İran'ın iç dengelerinde ekonomik ve lojistik kırılganlığın kritik seviyelere ulaştığını ortaya koyuyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Trump Yönetimi ile Hukukçular Karşı Karşıya: Barolar Birliği'nin Yetkisi Alındı",
+      "ozet": "Trump yönetimi, Amerikan Barolar Birliği'nin hukuk fakültelerini denetleme ve akredite etme yönündeki 74 yıllık resmi yetkisini iptal etti. Bu adım, yürütme organı ile yargı camiası arasındaki gerilimi benzeri görülmemiş bir boyuta taşıdı.",
+      "neden_onemli": "ABD'de yargı kurumlarının ve hukuk eğitiminin bağımsızlığına yönelik köklü bir siyasi müdahale anlamına geliyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/10/trump-american-bar-association-accrediting-law-schools.html"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Avustralya'nın Sosyal Medya Yasağı Ters Tepti",
+      "ozet": "Avustralya'da reşit olmayanları korumak amacıyla yürürlüğe konan sosyal medya yasağı hedeflenenin tam aksine sonuç verdi. Yeni yayımlanan araştırma, popüler platformlardaki çocuk kullanıcı sayısının yasak öncesi döneme göre daha da arttığını ortaya koydu.",
+      "neden_onemli": "Katı yasal yasakların dijital platformlarda denetimi sağlamak için tek başına yetersiz kaldığını kanıtlıyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Yazılım Devi Amadeus Çöktü: Japonya Uçuşları Felç Oldu",
+      "ozet": "Dünya çapında hava yolu rezervasyon altyapısını sağlayan Amadeus sisteminde yaşanan kesinti Japonya havalimanlarını vurdu. Yaşanan arıza nedeniyle onlarca sefer iptal edilirken 14 bini aşkın yolcu terminallerde mahsur kaldı.",
+      "neden_onemli": "Küresel ulaşım ağının merkezi bilişim sistemlerindeki tek bir arızaya ne kadar duyarlı olduğunu gözler önüne seriyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Anthropic'ten Siber Savunma Hamlesi: Claude'a Yeni Kısıtlamalar",
+      "ozet": "Yapay zekanın siber saldırılarda silah olarak kullanılabileceği yönündeki kaygılar üzerine Anthropic şirketi harekete geçti. Geliştirici ekip, Claude modelinin güvenlik açıklarını tarayıp sistemleri kırmak amacıyla kullanılmasını engellemek için yeni sınırlar getirdi.",
+      "neden_onemli": "Gelişmiş yapay zeka modellerinin siber savaş aracı haline gelmesini önleme yarışında kritik bir adım teşkil ediyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
