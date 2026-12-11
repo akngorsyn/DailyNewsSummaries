@@ -1,0 +1,94 @@
+{
+  "tarih": "2026-12-11",
+  "gunun_ozeti": "İsrail'de Netanyahu sonrası yeni kabinenin ilk adımları ve Fed üzerindeki siyasi baskılar güne damga vururken, teknoloji ve küresel güvenlik cephesinde tansiyon yüksek seyrediyor.",
+  "haberler": [
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "İsrail'de Yeni Dönem: Başbakan Eisenkot İlk Kabinesini Topladı",
+      "ozet": "Netanyahu'nun görevden ayrılmasının ardından görevi devralan eski Genelkurmay Başkanı Gadi Eisenkot, başbakan olarak ilk kabine toplantısını yönetti. Ülkenin gidişatını kökten değiştirme sözü veren Eisenkot'a dünya liderlerinden tebrik mesajları iletildi.",
+      "neden_onemli": "Orta Doğu'daki dengeleri ve bölgesel barış çabalarını kökten etkileyebilecek tarihi bir liderlik değişimi resmen başladı.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "FBI Direktöründen Moskova'ya Sürpriz ve Gizemli Ziyaret",
+      "ozet": "ABD Adalet Bakanlığı, Moskova'da görülen bir Amerikan uçağının yarattığı spekülasyonların ardından FBI Direktörü Kash Patel'in Rusya'ya gizli bir ziyaret yaptığını doğruladı. Önceden duyurulmayan bu temasın arkasındaki güvenlik gündemi uluslararası kamuoyunda merak uyandırdı.",
+      "neden_onemli": "İki nükleer güç arasındaki soğuk rüzgarlar sürerken gerçekleşen bu temas, perde arkasında kritik bir diplomasi trafiği yürütüldüğünü gösteriyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "ABD Meclisi'nden Olası İran Savaşına Karşı Fren Adımı",
+      "ozet": "ABD Temsilciler Meclisi, bütçe krizinin gölgesinde İran'a yönelik askeri müdahaleleri kısıtlamayı hedefleyen bir karar tasarısını ilerletti. Beyaz Saray ise söz konusu girişimin bölgedeki Amerikan askeri varlığına doğrudan zarar vereceğini belirterek tasarıya sert karşı çıktı.",
+      "neden_onemli": "Orta Doğu'da petrol fiyatlarını ve küresel ticareti sarsabilecek yeni bir çatışma ihtimaline karşı Amerikan Kongresi ağırlığını koymaya çalışıyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Ukrayna'nın Taganrog Saldırısında 14 Can Kaybı",
+      "ozet": "Ukrayna'nın Rusya sınırları içindeki Taganrog şehrine düzenlediği hava saldırısında en az 14 kişinin yaşamını yitirdiği açıklandı. Yerel yetkililer, enkaz altında kalan çok sayıda kişiyi kurtarmak için arama çalışmalarının devam ettiğini duyurdu.",
+      "neden_onemli": "Savaşın Rus topraklarının iç kısımlarına yayılması, sahadaki çatışmanın şiddetini ve karşılıklı misilleme tehlikesini tırmandırıyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Putin'den Kararlılık Mesajı: 'Doğu Ukrayna Hedefimiz Kaçınılmaz'",
+      "ozet": "Rusya Devlet Başkanı Vladimir Putin, geleneksel soru-cevap programında savaşın ne zaman biteceğine ilişkin soruları yanıtladı. Putin, belirlenen askeri hedeflere ve zafere ulaşılana kadar çatışmaların süreceğini, doğu bölgelerinin ele geçirilmesinin kaçınılmaz olduğunu söyledi.",
+      "neden_onemli": "Moskova'nın yakın gelecekte bir barış veya ateşkese yanaşmayacağını ve yıpratma savaşının uzayacağını teyit ediyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Kanada Tarihinde İlk Kez Dış İstihbarat Teşkilatı Kuruyor",
+      "ozet": "G7 ülkeleri arasında CIA veya MI6 benzeri bağımsız bir dış istihbarat kurumu olmayan tek ülke olan Kanada, sessizce kendi teşkilatını kurmaya başladı. Bugüne kadar müttefiklerinin sağladığı bilgilere dayanan Ottawa yönetimi, artık küresel arenada kendi istihbaratını toplayacak.",
+      "neden_onemli": "Batı ittifakının en önemli üyelerinden birinin güvenlik stratejisinde tamamen bağımsız bir rotaya geçtiğine işaret ediyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Nvidia Çip Skandalında Şok: Kongre'den CEO Jensen Huang'a Ağır Eleştiri",
+      "ozet": "Yapay zeka çiplerinin Çin istihbaratına sızdırıldığı iddiaları üzerine Nvidia CEO'su Jensen Huang, ABD Kongresi'nde kapalı kapılar ardında ifade verdi. Ancak oturumdan çıkan milletvekilleri, Huang'ın açıklamalarından hiç tatmin olmadıklarını belirterek şirkete yönelik sert tepki gösterdi.",
+      "neden_onemli": "Dünyanın en değerli yapay zeka devinin ulusal güvenlik kıskacına girmesi, çip pazarında ve teknoloji hisselerinde sarsıntı yaratabilir.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Changi Havalimanı'nda Siber Saldırı: 1,7 Milyon Yolcunun Verileri Çalındı",
+      "ozet": "Dünyanın en yoğun aktarma merkezlerinden Singapur Changi Havalimanı, büyük bir veri ihlaliyle sarsıldı. Bilgisayar korsanlarının 1,7 milyondan fazla yolcunun kişisel verilerini ele geçirmesi üzerine, yolcular dolandırıcılık amaçlı sahte bildirimlere karşı uyarıldı.",
+      "neden_onemli": "Küresel havacılık ve ulaşım altyapılarının dijital saldırılara karşı ne denli kırılgan olduğunu bir kez daha kanıtlıyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Bilim",
+      "baslik": "Hindistan'da Ölümcül Nipah Virüsü Alarmı: 700 Kişi Karantinada",
+      "ozet": "Hindistan'da beş kişinin hayatını kaybetmesine yol açan son derece ölümcül Nipah virüsü salgını nedeniyle yaklaşık 700 kişi karantinaya alındı. Tıpkı 'Salgın' filmindeki senaryoyu andıran bu virüsün yüksek ölüm oranı ve aşısının olmaması sağlık yetkililerini alarma geçirdi.",
+      "neden_onemli": "Tedavisi bulunmayan ve ölüm oranı çok yüksek bir patojenin yayılma riski, küresel salgın hafızasını yeniden tetikliyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Beyaz Saray ile Fed Arasında Kanıt Krizi: Gerilim Tırmanıyor",
+      "ozet": "Fed Yönetim Kurulu Üyesi Lisa Cook'un duruşması öncesinde Beyaz Saray ile avukatları karşı karşıya geldi. Ortaya çıkan resmi yazışmalar, Beyaz Saray'ın Cook'un savunmasında kullanmak istediği kritik kanıt ve belgeleri paylaşmayı reddettiğini gösteriyor.",
+      "neden_onemli": "Merkez bankasının bağımsızlığına yönelik siyasi baskılar, para politikalarına ve küresel piyasalara olan güveni zedeleme riski taşıyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Yapay Zeka Şirketleri ile Sanatçılar Karşı Karşıya: Telif Savaşı Büyüyor",
+      "ozet": "Yapay zeka şirketlerinin eğitim modelleri için telif yasalarının gevşetilmesini istemesi, Avustralya'da sanat dünyasını ayağa kaldırdı. Sanatçılar ve yazarlar, telif haklarının aşındırılmasının yaratıcı endüstrileri yok edeceğini ve eser hırsızlığını meşrulaştıracağını savunuyor.",
+      "neden_onemli": "Yapay zekanın gelişimi ile üreticilerin fikri mülkiyet hakları arasındaki küresel hukuki sınırların nasıl çizileceğine dair kritik bir emsal oluşturuyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
