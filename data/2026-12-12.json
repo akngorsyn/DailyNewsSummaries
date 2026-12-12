@@ -1,0 +1,78 @@
+{
+  "tarih": "2026-12-12",
+  "gunun_ozeti": "Haftanın son gününde Ukrayna ve Rusya hattında diplomatik bir ateşkes umudu belirirken, teknoloji dünyasında üst düzey isimleri vuran siber açıklar ve OpenAI'ın hızlı model hamlesi öne çıkıyor.",
+  "haberler": [
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Ukrayna ve Rusya'dan Yılbaşı Ateşkesine Yeşil Işık",
+      "ozet": "Rusya Devlet Başkanı Putin ve Ukrayna lideri Zelenskiy, Donald Trump ile ayrı ayrı telefon görüşmeleri gerçekleştirerek Noel ve yeni yıl dönemini kapsayan olası bir ateşkes planını ele aldı. Görüşmelerde esir takası ve geçici çatışmasızlık zemini değerlendirildi.",
+      "neden_onemli": "Yıllardır süren yıkıcı savaşta ilk kez kapsamlı bir bayram ve yeni yıl ateşkesi ihtimali uluslararası diplomaside somut bir karşılık buldu.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Ateşkes Konuşulurken Ukrayna'da Kanlı Gün: 29 Can Kaybı",
+      "ozet": "Ukrayna'da yolcu otobüslerini hedef alan hava saldırılarında en az 25 kişi hayatını kaybederken, Kiev'deki bir araç patlamasında üç üst düzey Ukraynalı komutan yaşamını yitirdi. Zelenskiy sivilleri hedef alan bu saldırıyı akıl dışı olarak nitelendirerek sert tepki gösterdi.",
+      "neden_onemli": "Diplomatik temasların hızlandığı bir dönemde sahada şiddetin tırmanması, ateşkes ve barış müzakerelerinin ne denli kırılgan bir zeminde ilerlediğini gösteriyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "ABD'de Camiye Silahlı Saldırı: 1 Kişi Hayatını Kaybetti",
+      "ozet": "Milwaukee kentinde Müslüman toplumu hedef alan silahlı bir saldırıda bir kişi yaşamını yitirdi. Üzerinde gamalı haç bulunan çelik yelek giyen 19 yaşındaki saldırgan, olay yerinde bulunan silahlı bir sivil tarafından vurularak etkisiz hale getirildi.",
+      "neden_onemli": "Mabetleri hedef alan nefret suçları ve aşırı sağcı saldırılar, ABD'de toplumsal güvenlik ve radikalleşme endişelerini yeniden tetikledi.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "ABD Senatosu Bütçeyi Onayladı: Hükümet Kapanmaktan Kurtuldu",
+      "ozet": "ABD Senatosu, hükümetin harcama yetkisini Mart 2027'ye kadar mevcut seviyelerde uzatan kritik finansman tasarısını son saatlerde kabul etti. Kararla birlikte federal kurumların kapanma riski bertaraf edilmiş oldu.",
+      "neden_onemli": "Dünyanın en büyük ekonomisinde kamu hizmetlerinin durmasını ve küresel piyasalarda oluşabilecek olası bir panik havasını engelledi.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Sınır Güvenliği Açığı: Gates ve Altman'ın Pasaport Verileri Sızdı",
+      "ozet": "Siber güvenlik araştırmacıları, sınır kontrol sistemlerindeki bir güvenlik açığının Sam Altman, Bill Gates ve İngiliz kraliyet ailesi üyelerinin pasaport taramalarına ve seyahat kayıtlarına erişim sağladığını belirledi. Onlarca yüksek profilli ismin biyometrik verilerinin savunmasız kaldığı bildirildi.",
+      "neden_onemli": "Hassas devlet altyapılarında bile veri güvenliğinin ne denli kırılgan olabileceğini ve elit figürlerin dahi siber tehditlerden korunamadığını ortaya koyuyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Kaani Siklonu Maldivler'i Vurdu: Afet Durumu İlan Edildi",
+      "ozet": "Sri Lanka'da yıkıcı sellere yol açan Kaani Siklonu tropik ada ülkesi Maldivler'e ulaştı. Şiddetli rüzgar ve fırtına dalgaları öncesinde hükümet ülke genelinde ulusal afet durumu ilan etti.",
+      "neden_onemli": "İklim krizinin deniz seviyesine yakın ada ülkeleri için ne denli doğrudan ve yıkıcı bir varoluşsal tehdit oluşturduğunu bir kez daha hatırlatıyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Hindistan ve Bangladeş Arasında Kritik Su Anlaşmazlığı",
+      "ozet": "Hindistan ile Bangladeş arasındaki tarihi su paylaşımı anlaşmasının süresi bu hafta dolarken taraflar yeni bir mutabakata varamadı. Bangladeş yönetimi, Hindistan'ı müzakere sürecini kasten yavaşlatmakla suçluyor.",
+      "neden_onemli": "Milyonlarca insanın içme suyu ve tarımsal üretimine doğrudan etki eden sınır aşan su kaynakları, bölgede yeni bir jeopolitik gerilim kaynağı haline gelebilir.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Dev Emeklilik Sisteminde Arıza: Şirketlerden Çalışanlara Uyarı",
+      "ozet": "ABD'nin önde gelen emeklilik fonu sağlayıcısı Principal Financial Group'ta yaşanan teknik kesinti nedeniyle American Express ve McCormick gibi dev şirketler personellerine duyuru geçti. Kesinti yüzünden çalışanların bireysel emeklilik hesaplarına erişimde aksamalar sürüyor.",
+      "neden_onemli": "Finansal altyapılardaki tekelleşmenin ve teknik arızaların yüz binlerce çalışanın tasarrufuna erişimini anında felç edebileceğini kanıtlıyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "OpenAI'dan Telafi Hamlesi: GPT-6.3 Astra Sahneye Çıktı",
+      "ozet": "OpenAI, beklentileri karşılayamayan GPT-6.2 Astra sürümünden yalnızca bir ay sonra yeni yapay zeka modeli GPT-6.3 Astra'yı duyurdu. Şirket, kullanıcıların hayal kırıklığına uğradığı performans açıklarını bu güncellemeyle hızla kapatmayı hedefliyor.",
+      "neden_onemli": "Yapay zeka pazarındaki rekabetin şirketleri kullanıcı tepkilerine haftalar içinde yeni modellerle yanıt verecek kadar hızlandırdığını gösteriyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+    }
+  ]
+}
