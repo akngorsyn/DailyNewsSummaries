@@ -1,0 +1,54 @@
+{
+  "tarih": "2026-12-13",
+  "gunun_ozeti": "Bugün bültende Sırbistan'daki ölümcül fabrika patlaması ve Belçika'da hükümeti düşüren bütçe krizi öne çıkarken; diplomaside Trump-Şi görüşmesi, havacılıkta ise büyük bir siber veri sızıntısı dikkat çekiyor.",
+  "haberler": [
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Sırbistan'da Mühimmat Fabrikasında Feci Patlama: 11 Can Kaybı, 1.700'den Fazla Yaralı",
+      "ozet": "Başkent Belgrad yakınlarındaki Baric kasabasında yer alan bir patlayıcı fabrikasında art arda şiddetli patlamalar meydana geldi. Olayda en az 11 kişi hayatını kaybederken 1.700'ü aşkın kişi yaralandı. Yaşanan büyük felaketin ardından ülkede üç günlük ulusal yas ilan edildi.",
+      "neden_onemli": "Bölgesel sanayi güvenliği ve kriz yönetimi açısından son yılların en ağır sivil kayıplı endüstriyel kazalarından biri olarak kayıtlara geçti.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Belçika'da Bütçe Krizi: Başbakan Bart De Wever İstifa Etti",
+      "ozet": "Belçika'da aylardır süren federal bütçe müzakereleri partiler arası uzlaşma sağlanamayınca resmen tıkandı. Başbakan Bart De Wever, anlaşmazlıkların aşılamaması üzerine görevinden istifa ettiğini duyurdu. Hükümetin dağılmasıyla birlikte ülke yeni bir siyasi belirsizlik sürecine sürüklendi.",
+      "neden_onemli": "Avrupa Birliği'nin kalbindeki Belçika'da bütçe uzlaşmazlığının hükümeti düşürmesi, olası bir erken seçim sürecini ve mali çalkantıyı tetikleyebilir.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Sürgünden Dönen Katalan Lider Puigdemont'tan Yeniden Bağımsızlık Çıkışı",
+      "ozet": "2017 yılındaki yasa dışı bağımsızlık referandumu sonrası tutuklanmamak için Belçika'ya yerleşen eski Katalan lider Carles Puigdemont, İspanya'ya geri döndü. Döndükten hemen sonra taraftarlarına seslenen Puigdemont, ayrılıkçı hedeflerinden vazgeçmediğini ve bağımsızlık mücadelesini sürdüreceğini vurguladı. Bu gelişme Madrid ile Barselona arasındaki tansiyonu yeniden yükseltti.",
+      "neden_onemli": "İspanya'nın kırılgan iç siyasi dengelerini sarsmanın yanı sıra Avrupa genelindeki bölgesel ayrılıkçı tartışmaları tekrar alevlendirebilir.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Trump'tan Kritik Ticaret Hamlesi: Vietnam Anlaşması ve Şi Görüşmesi Masada",
+      "ozet": "ABD Başkanı Donald Trump, Florida'daki G20 zirvesi kapsamında Vietnam ile kritik bir ikili ticaret anlaşması imzalamaya hazırlanıyor. Trump'ın zirve marjında ayrıca Çin Devlet Başkanı Şi Cinping ile yüz yüze bir görüşme gerçekleştirmesi bekleniyor. Küresel piyasalar, iki süper gücün ticaret hattındaki yeni yol haritasına kilitlenmiş durumda.",
+      "neden_onemli": "Küresel tedarik zincirlerinin Asya'da yeniden şekillendiği bir dönemde Washington-Pekin hattındaki temaslar dünya ekonomisinin seyrini doğrudan etkileyecek.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Havacılıkta Büyük Siber Şok: Ryanair ve Jet2'de 575 Bin Yolcunun Verisi Çalındı",
+      "ozet": "Avrupa'nın önde gelen havayolu şirketleri Ryanair ve Jet2, yüz binlerce yolcuyu etkileyen geniş çaplı bir siber saldırıya uğradıklarını doğruladı. İhlal sonucunda Ryanair'den yaklaşık 500 bin, Jet2'den ise 75 bin yolcunun kişisel verilerine yetkisiz erişim sağlandığı belirlendi. Şirketler güvenlik önlemlerini sıkılaştırırken regülatörlerle iş birliği halinde inceleme başlattı.",
+      "neden_onemli": "Dijitalleşen seyahat sektöründe yolcu gizliliğinin ne denli kırılgan olduğunu ve siber risklerin kurumsal boyutunu bir kez daha gözler önüne seriyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "ABD'de Asyalı Şefin Cinayeti Sonrası Adalet Çağrısı: 84 Şehirde Eylem",
+      "ozet": "Öldürülen şef Liang Jie Cai anısına adalet ve kamu güvenliği talebiyle ABD genelinde büyük bir dayanışma dalgası oluştu. Ülke çapında 84'ten fazla şehirde 100'ü aşkın protesto gösterisi ve anma yürüyüşü organize edildi. Acılı aile ise kalabalıklara seslenerek sokak güvenliği talebini yinelerken toplumsal birlik çağrısında bulundu.",
+      "neden_onemli": "ABD'de azınlık topluluklarına yönelik güvenlik kaygılarını ve sokak şiddetine karşı artan toplumsal tepkiyi gözler önüne seriyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
