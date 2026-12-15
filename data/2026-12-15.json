@@ -1,0 +1,78 @@
+{
+  "tarih": "2026-12-15",
+  "gunun_ozeti": "Bugün dünya genelinde Çin ve Hindistan'daki trajik kurtarma operasyonları öne çıkarken, teknoloji ve finansta Google'ın yeni otonom yapay zeka hamlesi ile küresel ticaret dengelerini etkileyen yeni anlaşmalar gündemi belirliyor.",
+  "haberler": [
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Çin'de Dondurucu Soğukta Deprem Felaketi: Can Kaybı Artıyor",
+      "ozet": "Çin'in Gansu bölgesinde meydana gelen şiddetli depremde onlarca bina çökerken en az 61 kişi hayatını kaybetti. Dondurucu kış şartları altında arama kurtarma ekipleri enkaz altında kaldığı düşünülen vatandaşlara ulaşmak için zamana karşı yarışıyor.",
+      "neden_onemli": "Bölgedeki aşırı soğuk hava koşulları, hem enkaz altındakilerin hayatta kalma süresini kısaltıyor hem de geniş çaplı insani yardım operasyonlarını kritik bir eşiğe getiriyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "İsrail Kabinesinden Tarihi Karar: 7 Ekim Güvenlik İhmalleri Soruşturulacak",
+      "ozet": "İsrail hükümeti, 7 Ekim 2023'te gerçekleşen ve ağır kayıplara yol açan saldırılardaki güvenlik ve istihbarat zaaflarını araştıracak resmi bir soruşturma komisyonu kurulmasını onayladı. Bu karar, yetkili mercilerin ihmallerinin devlet düzeyinde ilk kez resmi olarak mercek altına alınacağı anlamına geliyor.",
+      "neden_onemli": "Soruşturmanın bulguları İsrail iç siyasetinde, askeri komuta kademesinde ve bölgesel diplomaside köklü değişimleri tetikleyebilir.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Hindistan'da Kömür Madeninde Patlama: 50'den Fazla İşçi Mahsur",
+      "ozet": "Hindistan'ın Batı Bengal eyaletindeki bir kömür madeninde meydana gelen şiddetli patlamanın ardından 50'yi aşkın işçi yer altında mahsur kaldı. Kurtarma birimleri, göçük altında kalan işçilere sağ salim ulaşabilmek için acil durum operasyonlarını aralıksız sürdürüyor.",
+      "neden_onemli": "Gelişmekte olan ekonomilerdeki iş güvenliği ve ağır sanayi denetimleri bir kez daha küresel boyutta tartışmaya açıldı.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "G20 Zirvesi'nde Ticaret Hamlesi: ABD, Hindistan ve Vietnam ile Masaya Oturdu",
+      "ozet": "ABD yönetimi, G20 Zirvesi marjında Vietnam ve Hindistan ile karşılıklı ticaret anlaşmaları imzaladı. Donald Trump, anlaşmaların Amerikan ihracatındaki gümrük vergilerini düşürerek özellikle tarım, savunma ve havacılık sektörlerine büyük ivme kazandıracağını açıkladı.",
+      "neden_onemli": "Asya-Pasifik tedarik zincirlerinin yeniden yapılandığı bu dönemde Washington küresel pazardaki ticari nüfuzunu güçlendirmeyi amaçlıyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "BM Genel Sekreteri Guterres Göreve Veda Ediyor",
+      "ozet": "Ay sonunda Birleşmiş Milletler Genel Sekreterliği görevini tamamlayacak olan António Guterres, veda konuşmasında derinleşen küresel çatışmalara ve tehlikeli kutuplaşmalara dikkat çekti. Koltuğu devralacak yeni liderin henüz belirlenememiş olması diplomatik koridorlardaki belirsizliği artırıyor.",
+      "neden_onemli": "Küresel krizlerin zirve yaptığı bir dönemde uluslararası diplomasinin merkezinde doğabilecek liderlik boşluğu dünya barışını zorlayabilir.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Euro Banknotlarında Doğa Dönemi: Tarihi Tasarım Yeniliği Duyuruldu",
+      "ozet": "Avrupa Merkez Bankası, ortak para birimi euronun tarihindeki ilk kapsamlı tasarım değişikliğini tanıttı. Kuşlar ve nehirler gibi doğal varlıkların simgelendiği yeni banknot serisinin 2030'lu yılların başında dolaşıma girmesi hedefleniyor.",
+      "neden_onemli": "Yüz milyonlarca insanın günlük hayatına dokunan fiziksel para birimi hem kültürel temsil hem de ileri sahtecilik önlemleriyle güncelleniyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "ABD Siyasetinde Kritik Karar: Eski FBI Direktörü Comey Davası Düştü",
+      "ozet": "Eski FBI Direktörü James Comey hakkında Adalet Bakanlığı tarafından yürütülen cezai bilgi sızdırma davası federal yargıç tarafından reddedildi. Trump yönetiminin hedefinde olan Comey hakkındaki bu yargı kararı, süregelen hukuki mücadelede önemli bir dönüm noktası oldu.",
+      "neden_onemli": "Amerikan yargı mekanizmasının siyasi baskılar karşısındaki bağımsızlığını ve sınırlarını ortaya koyan sembolik bir gelişmedir.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Yapay Zekada Yeni Eşik: Google Gemini Artık Sizin Yerinize İş Yapıyor",
+      "ozet": "Google, Gemini yapay zeka ajanını baştan aşağı yenileyerek doğrudan aksiyon alabilen bir asistana dönüştürdü. Güncellenen sistem kullanıcılar adına telefon görüşmeleri yapabiliyor, internet üzerinden alışveriş tamamlayabiliyor ve takvim ile e-posta trafiğini özerk olarak yönetebiliyor.",
+      "neden_onemli": "Yapay zeka sadece bilgi veren bir danışman olmaktan çıkıp günlük hayatımızı doğrudan idare eden otonom bir aktöre dönüşüyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
+    },
+    {
+      "kategori": "Bilim",
+      "baslik": "Trump Media'dan Temiz Enerji Hamlesi: Nükleer Füzyon Şirketiyle Birleşiyor",
+      "ozet": "Trump Media hissedarları, henüz ticari bir reaktör geliştirmemiş olan nükleer füzyon şirketi TAE Technologies ile birleşme teklifini onayladı. Medya odaklı bir holdingin geleceğin temiz enerjisini vadeden riskli bir teknoloji girişimini bünyesine katması dikkat çekti.",
+      "neden_onemli": "Sonsuz ve temiz enerji üretimi vadeden nükleer füzyon teknolojisine yönelik ticari ve spekülatif sermaye akışının hızlandığını gösteriyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
+    }
+  ]
+}
