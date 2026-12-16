@@ -1,0 +1,78 @@
+{
+  "tarih": "2026-12-16",
+  "gunun_ozeti": "Bugün küresel diplomasi Rusya-Ukrayna arasındaki dev esir takası ve G20 Zirvesi'ndeki çıkışlarla hareketlenirken; finans dünyasında Wall Street'in tokenizasyon adımı, bilimde ise Avrupa'nın bağımsız uzay hamlesi öne çıkıyor.",
+  "haberler": [
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Rusya ve Ukrayna Savaşın En Büyük Esir Takasını Başlattı",
+      "ozet": "Rusya ve Ukrayna, çatışmaların başlangıcından bu yana gerçekleştirilen en kapsamlı esir takasının ilk etabını Belarus sınırında tamamladı. Birleşik Arap Emirlikleri'nin arabuluculuğunda varılan anlaşma doğrultusunda yüzlerce askerin evlerine dönmesi bekleniyor.",
+      "neden_onemli": "Şiddetli çatışmalara rağmen iki ülke arasında insani temelli diplomatik müzakerelerin halen sonuç verebildiğini gösteriyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Bilim",
+      "baslik": "Avrupa Kendi Bağımsız Uzay Programı İçin Düğmeye Bastı",
+      "ozet": "Avrupalı bakanlar, astronotları uzaya göndermek için NASA veya SpaceX'e olan bağımlılığı sonlandıracak bölgesel bir uzay programı geliştirme kararını onayladı. Bu stratejik adım, Avrupa'nın uzay taşımacılığında kendi kendine yetebilen küresel bir güç olmasını hedefliyor.",
+      "neden_onemli": "Avrupa kıtasının kritik teknolojilerde ve uzay keşiflerinde ABD merkezli kurumlara olan mecburiyetini sona erdirme arzusunu simgeliyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Wall Street'te Yeni Çağ: SEC'den Borsa Endeksi Tokenizasyonuna Yeşil Işık",
+      "ozet": "ABD Menkul Kıymetler ve Borsa Komisyonu (SEC), portföy yönetim devi WisdomTree'nin ana borsa endeks fonunu (ETF) tokenize etmesine izin verdi. Düzenleyicinin ceza uygulamayacağını taahhüt etmesi, geleneksel borsa fonlarının blokzincir altyapısına taşınmasının önünü açtı.",
+      "neden_onemli": "Milyarlarca dolarlık klasik sermaye piyasası araçlarının resmen blokzincir teknolojisine entegre edilmesinde tarihi bir emsal oluşturuyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "New York'ta 'Kişiye Özel Fiyatlandırma' Yasaklandı",
+      "ozet": "New York City, şirketlerin tüketicilerin kişisel verilerini ve dijital alışkanlıklarını analiz ederek aynı ürünü farklı kişilere farklı fiyatlardan satmasını yasakladı. Şehir meclisinden geçen kararla, algoritmik ve kişiselleştirilmiş fiyat ayrımcılığına son verildi.",
+      "neden_onemli": "Dijital alışverişte tüketici mahremiyetini ve şeffaf fiyatlandırmayı koruma yolunda küresel perakende devlerini zorlayacak bir standart getiriyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/15/new-york-bans-personalized-pricing.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Trump G20 Zirvesi'ni Kapattı: 'Putin Anlaşmak İstiyor, Zelenskiy Direniyor'",
+      "ozet": "Miami'de düzenlenen iki günlük G20 Zirvesi, Ukrayna savaşına dair hararetli tartışmaların gölgesinde sona erdi. Zirvenin kapanışında konuşan Donald Trump, Putin'in anlaşmaya hazır olduğunu ancak Zelenskiy'nin buna yanaşmadığını öne sürerken, yapay zeka regülasyonları konusunda ise somut bir ilerleme sağlanamadı.",
+      "neden_onemli": "Küresel liderler arasındaki görüş ayrılıklarını derinleştirirken, ABD'nin Ukrayna krizindeki yeni müzakere baskısını gözler önüne seriyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Almanya'da AfD'li Başbakandan 'Tersine Göç' Ofisi Hamlesi",
+      "ozet": "Saksonya-Anhalt eyaletinin aşırı sağcı AfD'li yeni başbakanı Ulrich Siegmund, ilk resmi hitabında göçmenlerin geri gönderilmesini organize edecek özel bir birim kuracağını açıkladı. Siegmund'un tartışmalı 'tersine göç' politikası, ülkede siyasi ve toplumsal kutuplaşmayı daha da tırmandırdı.",
+      "neden_onemli": "Aşırı sağın Almanya'da yerel iktidara gelerek radikal göç politikalarını bürokratik düzeye taşıma çabasının ilk somut adımı olarak dikkat çekiyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "BM'den Haiti'deki Kanlı Çete Operasyonlarına Sert Tepki",
+      "ozet": "Birleşmiş Milletler İnsan Hakları Şefliği, Haiti'de çetelere yönelik güvenlik baskınlarında yaklaşık 300 kişinin hayatını kaybetmesini kınadı. BM, suç örgütlerinin yarattığı tehdidi kabul etmekle birlikte, operasyonlarda orantısız güç ve sivil kayıplara yol açan taktikler için acil soruşturma talep etti.",
+      "neden_onemli": "Kaosun eşiğindeki ülkede güvenlik güçlerinin başvurduğu sert yöntemlerin insani krizi daha da derinleştirmesinden endişe ediliyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Güney Afrika Yüksek Mahkemesi'nden Tarihi 'Rıza' Kararı",
+      "ozet": "Güney Afrika'nın en yüksek yargı organı, cinsel saldırı davalarında faillerin ceza almasını engelleyen yasal bir boşluğu iptal etti. 'Açık rıza' unsurunu ceza hukukunun merkezine oturtan bu karar, şiddet mağdurlarının adalete erişimini güvence altına alıyor.",
+      "neden_onemli": "Cinsel suçlarla mücadelede dünya genelindeki ceza yargılamalarına ilham verebilecek güçlü bir insan hakları ve adalet kazanımı sunuyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Belçika'da Kongo Cumhurbaşkanı Çevresine Kara Para Baskını",
+      "ozet": "Belçika makamları, Demokratik Kongo Cumhuriyeti Cumhurbaşkanı Félix Tshisekedi'nin dokuz yakınına ait adreslere baskın düzenlendiğini teyit etti. Büyük çaplı bir kara para aklama soruşturması kapsamında yapılan aramalara karşın, aile avukatları suçlamaları bütünüyle reddetti.",
+      "neden_onemli": "Uluslararası yolsuzluk ve yasa dışı para trafiğiyle mücadelenin doğrudan iktidardaki devlet liderlerinin çekirdek kadrolarına kadar uzandığını ortaya koyuyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
