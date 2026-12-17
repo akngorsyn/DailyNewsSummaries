@@ -1,0 +1,70 @@
+{
+  "tarih": "2026-12-17",
+  "gunun_ozeti": "Bugün küresel piyasalarda bankacılık sektöründeki düşüş ve Avrupa'daki faiz kararları öne çıkarken, teknoloji ve jeopolitik arenada kritik güvenlik adımları atılıyor.",
+  "haberler": [
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Suriye'nin Güneyinde 4 BM Barış Gücü Askeri Hayatını Kaybetti",
+      "ozet": "İsrail ordusu, Golan Tepeleri'ndeki bir Birleşmiş Milletler mevzisinin topçu ateşiyle 'sehven' vurulduğunu ve dört Nepalli barış gücü askerinin öldüğünü açıkladı. Olayın ardından taraflar arasında inceleme başlatıldığı bildirildi.",
+      "neden_onemli": "Bölgede zaten hassas olan dengeler içinde uluslararası unsurların zarar görmesi, diplomatik ve askeri gerilimi artırma riski taşıyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "ABD Senatosu'ndan Çin Menşeili Araçlara 2042'ye Kadar Kısıtlama",
+      "ozet": "ABD Senatosu, Çin ve bağlantılı yabancı aktörlerle ilişkili akıllı ve internete bağlı araç teknolojilerini en az 2042 yılına kadar yasaklayan yasa tasarısını kabul etti. Yasanın ulusal güvenlik ve siber tehditleri önleme amacıyla hazırlandığı belirtildi.",
+      "neden_onemli": "Küresel otomotiv tedarik zincirini ve elektrikli araç pazarındaki rekabet dengesini uzun vadeli olarak yeniden şekillendirebilir.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "TSMC, Teksas'a 22 Milyar Dolarlık Yeni Yatırım Yapıyor",
+      "ozet": "Tayvan merkezli çip devi TSMC, Teksas'taki yarı iletken üretim kapasitesini genişletmek amacıyla 22,6 milyar dolarlık devasa bir yatırım planını doğruladı. Bu adım, eyaletin küresel teknoloji ve üretim üssü olma hedefini güçlendiriyor.",
+      "neden_onemli": "Küresel çip arzında Asya'ya olan bağımlılığı azaltarak teknolojik donanım güvenliğini artırması bekleniyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Microsoft ve Amazon, Beyaz Saray'ın Yapay Zeka Güvenlik Paktı'na Katıldı",
+      "ozet": "Amazon ve Microsoft, bağımsız denetimler ve şirket içi güvenlik ekipleri kurulmasını öngören Beyaz Saray yapay zeka paktına imza attı. Gönüllü katılım esasına dayanan anlaşma, yapay zekanın risklerinin yönetim kurulu seviyesinde denetlenmesini hedefliyor.",
+      "neden_onemli": "Sektör devlerinin yapay zekayı denetleme konusunda hükümetle ortak bir çerçevede buluşması, gelecekteki yasal düzenlemelerin zeminini hazırlıyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "ABD Yüksek Mahkemesi, Trump Aleyhindeki Tazminat Kararını İnceleyecek",
+      "ozet": "ABD Yüksek Mahkemesi, Donald Trump'ın yazar E. Jean Carroll'a hakaret ettiği gerekçesiyle 83 milyon dolar ödemesine hükmeden kararı gözden geçirmeyi kabul etti. Carroll, önceki yıllarda açtığı hakaret davasını kazanmıştı.",
+      "neden_onemli": "Karar, ABD'de başkanlık dokunulmazlığı ile sivil hukuk davaları arasındaki yasal sınırların netleşmesi açısından kritik görülüyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Banka Hisselerinde 12 Günlük Düşüş Serisi: Sektör Ayı Piyasasında",
+      "ozet": "ABD bankacılık sektörünü temsil eden fonlar, getiri eğrisindeki yataylaşma ve siber güvenlik endişeleri sebebiyle art arda 12 gün gerileyerek ayı piyasasına girdi. Yatırımcıların kâr marjları ve operasyonel riskler konusundaki endişeleri satışları hızlandırdı.",
+      "neden_onemli": "Bankacılık sektöründeki kırılganlık, reel sektörün kredi erişimini ve genel piyasa istikrarını doğrudan etkileyebilir.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Avrupa Merkez Bankaları Yıl Sonu Faiz Artışına Hazırlanıyor",
+      "ozet": "Piyasalar, İngiltere Merkez Bankası ve ECB'nin Perşembe günü faizleri 25 baz puan artırarak sırasıyla yüzde 4,25 ve yüzde 2,75 seviyesine çıkarmasını bekliyor. Bu adımın, Fed'in küresel faiz patikasını takip edeceği öngörülüyor.",
+      "neden_onemli": "Avrupa genelinde borçlanma maliyetlerini yükselterek tüketici harcamaları ve ekonomik büyüme üzerinde baskı yaratabilir.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Küba, Noel Öncesinde 700'den Fazla Mahkumu Tahliye Ediyor",
+      "ozet": "Küba yönetimi, tatil dönemi öncesinde 700'ü aşkın mahkumun serbest bırakılacağını açıkladı. Yerel muhalif kaynaklar ise şu ana kadar aralarında siyasi tutukluların da bulunduğu kısıtlı sayıda kişinin tahliye edildiğini duyuruyor.",
+      "neden_onemli": "Tahliyelerin kapsamı, Küba'nın insan hakları sicili ve Batı ülkeleriyle olan diplomatik ilişkileri açısından yakından izleniyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
