@@ -1,0 +1,78 @@
+{
+  "tarih": "2026-12-18",
+  "gunun_ozeti": "Bugün küresel gündemde ABD Kongresi'nin Epstein kararıyla Trump'a vurduğu veto darbesi, Japonya'da 31 yılın faiz rekoru ve TikTok'a kesilen tarihi ceza öne çıkarken; Gazze'de savaş sonrası düzen için ilk kurumsal anlaşma imzalandı.",
+  "haberler": [
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "ABD Kongresi'nden Trump'a Epstein Resti: Gizli Dosyalar Açılıyor",
+      "ozet": "ABD Kongresi, Başkan Donald Trump'ın Jeffrey Epstein dava dosyalarının gizliliğinin kaldırılmasını engellemeye yönelik vetosunu ezici oy çokluğuyla aştı ve tasarıyı yasalaştırdı. Kararın hemen ardından Adalet Bakanlığı düzenlemeye karşı yasal süreç başlatacağını duyurdu. Böylece mağdurların yıllardır erişmek istediği hassas kayıtlara ulaşmasının önü hukuken açılmış oldu.",
+      "neden_onemli": "Küresel ölçekte yankı uyandıran bir skandalda gizli belgelerin kamuoyuna açılması zorunlu hale gelirken, Washington'da yasama ve yürütme arasında derin bir anayasal hesaplaşma başladı.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Gazze'nin Yeni Polis Gücü Mısır'da Eğitilecek",
+      "ozet": "Gazze'de idarenin Hamas'tan devredilmesini öngören uluslararası plan doğrultusunda, bölgede kamu düzenini sağlayacak yeni sivil polis gücünün Mısır'da eğitilmesi için Kahire yönetimiyle resmi anlaşma imzalandı. Barış Kurulu öncülüğünde yürütülen proje ile binlerce polisin hızla eğitilerek Gazze sokaklarında göreve başlaması hedefleniyor.",
+      "neden_onemli": "Gazze'nin savaş sonrası idari yapılanması ve kalıcı ateşkesin sürdürülebilirliği adına sahada atılan en somut kurumsal adımlardan birini oluşturuyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Japonya'da Faiz Oranları 31 Yılın Zirvesinde",
+      "ozet": "Japonya Merkez Bankası, çekirdek enflasyonun son bir yılın en yüksek seviyesine tırmanmasının ardından politika faizini artırarak son 31 yılın en yüksek düzeyine çıkardı. Uzun yıllar süren negatif ve ultra gevşek para politikasını geride bırakan Tokyo yönetimi, kalıcı fiyat artışlarına karşı sıkılaşma rotasından taviz vermiyor.",
+      "neden_onemli": "Dünyanın en büyük dördüncü ekonomisindeki bu faiz artışı, küresel sermaye akışlarını, carry trade pozisyonlarını ve Asya piyasalarını doğrudan etkiliyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "TikTok'a Bağımlılık Yapan Algoritmaları Nedeniyle 1,9 Milyar Euro Ceza",
+      "ozet": "Avrupa Birliği düzenleyici kurumları, genç kullanıcılar üzerinde bağımlılık yaratan mekanizmalar ve akış algoritmaları kullandığı gerekçesiyle TikTok'a 1,9 milyar euroluk tarihi bir para cezası kesti. Yetkililer platforma, sonsuz kaydırma gibi kullanıcıyı ekrana kilitleyen özellikleri derhal sonlandırması talimatını verdi.",
+      "neden_onemli": "Büyük sosyal medya platformlarının kullanıcı etkileşimini artıran algoritmik modellerini hedef alan bu karar, teknoloji sektöründe küresel ölçekte bağlayıcı bir emsal teşkil edebilir.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Bilim",
+      "baslik": "FDA'dan Novo Nordisk'in Yeni Nesil Obezite İlacı Glemway'e Onay",
+      "ozet": "ABD Gıda ve İlaç Dairesi (FDA), Novo Nordisk tarafından geliştirilen yeni nesil obezite enjeksiyonu Glemway'i resmen onayladı. GLP-1 ile amilin yolağını tek formülde birleştiren ilaç, mevcut tedavilere kıyasla hem tokluk süresini uzatıyor hem de daha belirgin kilo kaybı sağlıyor.",
+      "neden_onemli": "Milyarlarca dolarlık metabolik sağlık pazarında yeni bir çığır açan bu onay, kilo kontrolü ve diyabet tedavisinde standartları yeniden belirleyebilir.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Filipinler'de Siyasi Deprem: Başkan Yardımcısı Duterte Azledildi",
+      "ozet": "Filipinler Senatosu Yüce Divan Heyeti, açıklanamayan mal varlığı ve yolsuzluk suçlamaları sebebiyle Başkan Yardımcısı Sara Duterte'nin görevden azledilmesine karar verdi. Eski devlet başkanı Rodrigo Duterte'nin kızı olan Sara Duterte, aynı zamanda ömür boyu kamu görevinden ve siyasetten men edildi.",
+      "neden_onemli": "Ülkenin en güçlü iki siyasi hanedanı arasındaki ipleri tamamen koparan bu azil, Güneydoğu Asya'nın kritik ülkesinde derin bir siyasi istikrarsızlık dalgası yaratabilir.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Cibuti Açıklarında Petrol Tankerinde Yangın: 7 Mürettebat Kayıp",
+      "ozet": "Kızıldeniz'in güney çıkışında, Cibuti açıklarında seyreden bir petrol tankerinde büyük bir yangın çıktı ve 7 denizcinin kaybolduğu bildirildi. Hindistan makamları olayın bir saldırı sonucu meydana geldiğini iddia ederken, stratejik boğaz hattında arama kurtarma operasyonları devam ediyor.",
+      "neden_onemli": "Küresel enerji taşımacılığının en kritik darboğazlarından biri olan Babülmendep çevresindeki deniz güvenliği risklerini yeniden tırmandırıyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "İspanya'da Aşırı Sağcı Vox Partisi Merkezine Yolsuzluk Baskını",
+      "ozet": "İspanya'da hükümet kurma müzakerelerinin sürdüğü hassas bir dönemde polis, Avrupa Birliği fonlarında yolsuzluk yapıldığı iddiasıyla aşırı sağcı Vox partisinin genel merkezine gitti. Soruşturma kapsamında partinin AB kaynaklarını usulsüz olarak iç harcamalarına aktarıp aktarmadığı inceleniyor.",
+      "neden_onemli": "Kritik koalisyon hesaplarının yapıldığı Madrid'de siyasi dengeleri sarsarak sağ ittifak senaryolarını zora sokma potansiyeli taşıyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "BM İklim Zarar Fonu'ndan Tarihi İlk Ödemeler Başlıyor",
+      "ozet": "Birleşmiş Milletler İklim Kayıp ve Zarar Fonu, 119 başvuru arasından seçilen Ermenistan, Fildişi Sahili, Jamaika, Somali ve Vanuatu'ya ilk doğrudan hibe ödemelerinin yapılacağını açıkladı. Bu fon, iklim felaketlerinden en ağır darbeyi alan gelişmekte olan ülkelere can suyu sağlamayı amaçlıyor.",
+      "neden_onemli": "Yıllardır sadece vaat olarak kalan küresel iklim adaleti ve finansal tazminat mekanizmasının fiilen işlemeye başladığını gösteriyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
