@@ -1,0 +1,86 @@
+{
+  "tarih": "2026-12-19",
+  "gunun_ozeti": "Bugün küresel gündemde yapay zeka devi Anthropic'in ulaştığı tarihi piyasa değeri, ABD'nin çip ambargolarındaki yeni adımları ve dünya genelinde adalet sistemini sarsan kritik davalar öne çıkıyor.",
+  "haberler": [
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "ABD'de Sağlık Devi CEO'sunu Öldüren Sanığa 35 Yıldan Fazla Hapis Cezası",
+      "ozet": "New York'ta sağlık sigortası devi UnitedHealthcare'in tepe yöneticisi Brian Thompson'a suikast düzenleyen Luigi Mangione, mahkeme tarafından 35 yılı aşkın hapis cezasına mahkûm edildi. Geniş yankı uyandıran bu dava, Amerikan kamuoyunda sağlık sistemi ve kurumsal güvenlik tartışmalarını alevlendirmişti.",
+      "neden_onemli": "Karar, ABD'de üst düzey şirket yöneticilerine yönelik artan şiddet tehditleri ve yargının caydırıcılığı açısından kritik bir emsal niteliği taşıyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Yapay Zeka Devi Anthropic'in Piyasa Değeri İlk Kez 2 Trilyon Doları Aştı",
+      "ozet": "Geçtiğimiz ay gerçekleşen tarihi halka arzının ardından dalgalı bir grafik çizen yapay zeka şirketi Anthropic, hisselerindeki yüzde 12'lik sıçramayla tarihi bir eşiği geçti. Şirketin toplam piyasa değeri ilk kez 2 trilyon dolar sınırının üzerine yerleşti.",
+      "neden_onemli": "Yatırımcıların üretken yapay zeka teknolojilerine duyduğu güvenin hız kesmeden devam ettiğini ve sektör liderlerinin küresel borsalardaki ağırlığını gösteriyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Almanya'da Aşırı Sağcı AfD Partisinin Kapatılması İçin Komisyon Kuruluyor",
+      "ozet": "Almanya'daki 16 eyaletten 12'si, aşırı sağcı Almanya için Alternatif (AfD) partisinin anayasal olarak kapatılma olasılığını inceleyecek bağımsız bir komisyonun kurulmasına onay verdi. Komisyon, partinin anayasaya aykırı faaliyetlerini değerlendirerek olası bir kapatma davasının yasal altyapısını araştıracak.",
+      "neden_onemli": "Avrupa genelinde yükselişte olan aşırı sağ hareketlerin demokratik kurumlar tarafından nasıl dengeleneceği konusunda tarihi bir süreç başlatıyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "ABD'den Nvidia Çipleri Kaçakçılığına Karşı Yeni Kara Liste Hamlesi",
+      "ozet": "ABD Ticaret Bakanlığı, gelişmiş Nvidia yapay zeka çiplerinin yasa dışı yollarla Çin'e aktarılmasına aracılık ettiği belirlenen Megaspeed Indonesia dahil onlarca şirketi yaptırım listesine ekledi. Senato'daki kritik oturumun hemen ardından gelen bu hamle, teknoloji ihracat denetimlerinin sıkılaştırıldığını gösteriyor.",
+      "neden_onemli": "ABD ile Çin arasındaki yapay zeka rekabetinin üçüncü ülkeler üzerinden işleyen tedarik ağlarına kadar genişlediğini kanıtlıyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "BM Barış Gücü UNIFIL Bir Yıl İçinde Lübnan'dan Çekilecek",
+      "ozet": "Birleşmiş Milletler Güvenlik Konseyi, Lübnan'da barışı koruma misyonunu üstlenen UNIFIL güçlerinin önümüzdeki 12 ay içinde aşamalı olarak geri çekilmesini öngören kararı onayladı. Misyonun tamamlanmasıyla birlikte bölgedeki sınır güvenliğinin Lübnan ordusuna devredilmesi hedefleniyor.",
+      "neden_onemli": "Orta Doğu'daki hassas dengelerde uluslararası denetimin sona ermesi, sınır hattındaki gerilimin seyrini doğrudan değiştirebilir.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Gizli Bilgiyle Bahis Oynayan ABD Askeri Dolandırıcılıktan Suçlu Bulundu",
+      "ozet": "Venezuela lideri Nicolas Maduro'ya yönelik askeri operasyon planlarına dair gizli bilgileri kullanarak Polymarket adlı tahmin platformunda bahis oynayan ABD askeri Gannon Ken Van Dyke suçlu bulundu. Mahkeme, askeri sırları maddi kazanca dönüştürme girişimini elektronik dolandırıcılık suçu olarak tescilledi.",
+      "neden_onemli": "Kripto tabanlı tahmin piyasalarının, askeri istihbarat ve içeriden öğrenenlerin ticareti bağlamında yeni bir ulusal güvenlik tehdidine dönüştüğünü ortaya koyuyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Şili'de 138 Kişinin Öldüğü Orman Yangınını Çıkaran İtfaiyecilere Ağır Ceza",
+      "ozet": "Şili'de 2024 yılında 138 kişinin can verdiği ölümcül orman yangınlarını kasten başlattıkları saptanan itfaiyeci ve ormancılardan oluşan 7 sanık suçlu bulundu. Mahkeme, kundaklamadan sorumlu tutulan sanıklara 20 ila 38 yıl arasında değişen ağır hapis cezaları verdi.",
+      "neden_onemli": "Yangınla mücadele etmekle görevli personelin felaketin sorumlusu çıkması ve verilen tarihi cezalar, orman güvenliği denetimlerinde derin bir sarsıntı yarattı.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Kanada Yüksek Mahkemesi'nden Emsal Karar: Sebepsiz Polis Aramaları İptal Edildi",
+      "ozet": "Kanada Yüksek Mahkemesi, polise herhangi bir gerekçe göstermeksizin araç durdurma yetkisi veren trafik yasası maddesini iptal etti. Karar, polis tarafından defalarca durdurulan siyahi bir sürücünün açtığı davanın ardından 'ırkçı fişlemeye zemin hazırladığı' gerekçesiyle alındı.",
+      "neden_onemli": "Bireysel özgürlüklerin polis yetkileri karşısında korunması adına Kuzey Amerika genelinde tarihi bir insan hakları kazanımı oluşturuyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Microsoft, Kuantum Sonrası Şifreleme Planını 2027 Yılına Çekti",
+      "ozet": "Amerikan Ulusal Güvenlik Ajansı'nın (NSA) yapay zekadaki hızlı ilerlemenin geleneksel şifreleme sistemlerini savunmasız bırakabileceği uyarısı üzerine Microsoft harekete geçti. Şirket, kuantum bilgisayarların kıramayacağı yeni nesil şifreleme altyapısına geçiş takvimini hızlandırarak 2027 yılına çekti.",
+      "neden_onemli": "Geleceğin kuantum siber saldırılarına karşı dijital verilerin ve küresel finansal sistemin erkenden zırhlanması gerektiğini kanıtlıyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Ukrayna, Kırım ile Rusya'yı Bağlayan Stratejik Köprüyü Tekrar Vurdu",
+      "ozet": "Rusya Ulaştırma Bakanlığı, Ukrayna'nın Kırım Yarımadası ile Rus anakarası arasındaki stratejik köprüye yeni bir saldırı gerçekleştirdiğini duyurdu. Saldırının ardından demir yolu hattındaki tüm seferler geçici olarak durdurulurken bölgedeki güvenlik önlemleri artırıldı.",
+      "neden_onemli": "Rus ordusunun cephe hattındaki en kritik ikmal ve lojistik arterlerinden birinin hedef alınması, sahadaki askeri dengeleri doğrudan etkiliyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
