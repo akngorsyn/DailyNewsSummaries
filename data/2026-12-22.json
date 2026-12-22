@@ -1,0 +1,54 @@
+{
+  "tarih": "2026-12-22",
+  "gunun_ozeti": "Bugün dünya genelinde teknolojik kısıtlamalar, jeopolitik gerilimler ve ekonomik endişelerin öne çıktığı yoğun bir güne uyanıyoruz. Küresel piyasalardaki durgunluk korkularından, dijital güvenlik uyarılarına kadar dikkat çeken gelişmeleri sizler için derledik.",
+  "haberler": [
+    {
+      "kategori": "Teknoloji",
+      "baslik": "ABD'den Yapay Zeka Çiplerine Sıkı Takip",
+      "ozet": "Nvidia ile yaşanan skandalın ardından ABD Temsilciler Meclisi, yapay zeka çiplerinin Çin'e ihracatını kısıtlayan yeni yasayı onaylayarak Başkan Trump'ın imzasına sundu. Bu adım, teknoloji dünyasında rekabetin boyutunu değiştirecek gibi görünüyor.",
+      "neden_onemli": "Yapay zeka teknolojilerindeki liderlik yarışı ve küresel tedarik zinciri doğrudan bu yaptırımlardan etkileniyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Savaş ve Ölüm Üzerine Bahis Oynamak Yasaklanıyor",
+      "ozet": "ABD Kongresi, etik tartışmaların odağındaki tahmin piyasalarına bir sınırlama getirdi. Artık terör, savaş ve askeri operasyonlar gibi trajik olaylar üzerinden bahis yapılması yasal olarak yasaklandı.",
+      "neden_onemli": "İstihbarat sızıntıları ve etik değerlerin korunması açısından önemli bir yasal düzenleme teşkil ediyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Grönland'dan Şaşırtan Güvenlik Önlemi",
+      "ozet": "Grönland Başbakanı, ABD'nin Venezuela'daki operasyonlarını örnek göstererek benzer bir müdahaleyle alıkonulma ihtimaline karşı acil durum planı hazırladıklarını açıkladı.",
+      "neden_onemli": "Küresel siyasetteki güvensizlik ortamının küçük devletleri nasıl savunma durumuna geçirdiğini gösteriyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Çin Ekonomisinde Japonya Korkusu",
+      "ozet": "Çin'de hanehalkı harcamalarının azalması ve şirketlerin yatırım yapmaktan kaçınması, tahvil getirilerini rekor düşük seviyelere çekti. Uzmanlar, bunun kalıcı bir ekonomik durgunluğun habercisi olabileceğinden endişe ediyor.",
+      "neden_onemli": "Dünyanın en büyük ikinci ekonomisi olan Çin'deki bir durgunluk, tüm dünya piyasalarını zincirleme etkileyebilir.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Kanada'dan Vatandaşlarına: 'Nakit Para Saklayın'",
+      "ozet": "Kanada hükümeti, artan yapay zeka destekli siber saldırı risklerine karşı bir uyarı yayımladı. Dijital ödeme sistemlerinin çökme ihtimaline karşı vatandaşların evlerinde fiziksel nakit bulundurmaları tavsiye edildi.",
+      "neden_onemli": "Dijitalleşen dünyada siber güvenlik açıklarının günlük yaşamı nasıl felce uğratabileceği konusunda ciddi bir uyarı niteliğinde.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "SpaceX Starship'te Kritik Test",
+      "ozet": "SpaceX, devasa roketi Starship'in her iki aşamasını da başarıyla geri kurtarmayı hedefleyen yeni ve oldukça iddialı bir test uçuşu gerçekleştirdi.",
+      "neden_onemli": "Uzay yolculuğunun maliyetini düşürecek bu teknoloji, insanlığın Mars hedeflerine ulaşması için kilit önem taşıyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/21/spacex-launches-starship-in-bid-for-first-full-rocket-recovery.html"
+    }
+  ]
+}
