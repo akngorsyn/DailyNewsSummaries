@@ -1,0 +1,78 @@
+{
+  "tarih": "2026-12-23",
+  "gunun_ozeti": "Günaydın! Bugün bültenimizde SpaceX'in uzay tarihinde çığır açan başarısından Orta Doğu'daki kritik diplomasi trafiğine, Ukrayna'daki son gelişmelerden teknoloji dünyasındaki çocuk güvenliği davalarına kadar küresel çapta öne çıkan gelişmeleri sizler için derledik.",
+  "haberler": [
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Trump'tan İran Açıklaması: Şu Aşamada Yeni Bir Askeri Harekat Planı Yok",
+      "ozet": "ABD Başkanı Donald Trump, İsrail'in yeni Başbakanı Gadi Eisenkot ile bir araya geldi. Görüşmenin ardından yapılan açıklamada, Netanyahu'nun yeni saldırı çağrılarına rağmen İran'a karşı şu an için yeni bir askeri müdahale planının bulunmadığı belirtildi.",
+      "neden_onemli": "Orta Doğu'daki gerilimin daha da tırmanıp tırmanmayacağı konusunda Washington-Tel Aviv hattındaki ilk somut tavrı ortaya koyuyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Uzay Tarihinde Bir İlk: SpaceX Starship Roketinin İki Parçasını Da Havada Yakaladı",
+      "ozet": "SpaceX, Starship Uçuş 16 göreviyle havacılık ve uzay tarihinde devrim niteliğinde bir başarıya imza attı. Roketin hem alt hem de üst aşaması aynı görevde başarıyla yakalanarak uzay seyahatlerinin maliyetini düşürme yolunda tarihi bir adım atıldı.",
+      "neden_onemli": "Tamamen tekrar kullanılabilir roket teknolojisi, gelecekteki uzay keşiflerinin maliyetini ve sıklığını radikal şekilde değiştirecek.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Noel Ateşkesi Öncesi Gerilim: Ukrayna İlk Yerli Balistik Füzesini Kullandı",
+      "ozet": "Rusya ve Ukrayna planlanan ilk Noel ateşkesi öncesinde stratejik köprülere yönelik saldırılarını karşılıklı olarak artırdı. Bu süreçte Ukrayna, kendi ürettiği ilk yerli balistik füze ile bir Rus hedefini başarıyla vurduğunu duyurdu.",
+      "neden_onemli": "Ateşkes öncesi tarafların sahada üstünlük kurma çabası ve Ukrayna'nın savunma sanayisindeki bağımsızlaşma adımı çatışmanın seyrini etkileyebilir.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Sırbistan'daki Patlamada Can Kaybı 20'ye Yükseldi: Sabotaj Şüphesi Büyüyor",
+      "ozet": "Sırbistan'da meydana gelen ölümcül patlamada hayatını kaybedenlerin sayısı 20'ye ulaştı. Sırp yetkililer sabotaj ihtimalini değerlendirirken, Kremlin olayda Rusya'nın parmağı olduğuna dair iddiaları sert bir dille reddetti.",
+      "neden_onemli": "Balkanlar'daki bölgesel güvenlik endişelerini artırarak Doğu Avrupa ile Rusya hattındaki diplomatik gerilimi tırmandırıyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Beyaz Saray Yakınındaki Tarihi Bina Trump'ın Kütüphane Vakfına Satılıyor",
+      "ozet": "ABD yönetimi, Beyaz Saray yakınında bulunan tarihi Kızılhaç binasının 25 milyon dolara Trump Kütüphane Vakfı'na satışını onayladı. Eleştirmenler, belirlenen bedelin piyasa rayicinin çok altında kaldığını vurguluyor.",
+      "neden_onemli": "Devlet mülklerinin lider vakıflarına satışı, ABD'de etik ve hukuki tartışmaları yeniden alevlendirdi.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "ABD Federal Ticaret Komisyonu'ndan Roblox ve CEO'suna Çocuk Güvenliği Davası",
+      "ozet": "ABD Ticaret Komisyonu (FTC), popüler oyun platformu Roblox'u ve üst yöneticisini mahkemeye verdi. Şirketin çocukların güvenliğini sağlamak yerine finansal gelirlerine öncelik verdiği ve yanıltıcı vaatlerde bulunduğu öne sürülüyor.",
+      "neden_onemli": "Milyonlarca çocuk ve gencin kullandığı dijital platformların güvenlik sorumluluklarının hukuki sınırlarını belirlemesi açısından kritik bir dava.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "ABD'de Göçmenleri Etkileyecek Vergi İadesi Kısıtlaması Geliyor",
+      "ozet": "ABD Hazine Bakanlığı ve IRS, çocuk vergisi kredisi dahil olmak üzere dört temel vergi iadesi kaleminde kısıtlamaya gitti. Düzenlemenin ülkede yaşayan yaklaşık 700 bin göçmen vergi mükellefini etkilemesi bekleniyor.",
+      "neden_onemli": "ABD'deki göçmen ailelerin ekonomik durumunu ve ülkenin sıkılaşan mali politikalarını doğrudan yansıtıyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "İran, Irak'taki Ölümcül SİHA Saldırısından ABD'yi Sorumlu Tuttu",
+      "ozet": "Irak'ın güneyinde gerçekleşen ve üç İranlı ile bir Iraklının hayatını kaybettiği SİHA saldırısının ardından Tahran yönetimi doğrudan ABD'yi suçladı. Washington kanadı ise suçlamalara henüz resmi bir yanıt vermedi.",
+      "neden_onemli": "ABD ile İran arasındaki örtülü gerilimin Irak sahasında sıcak bir çatışmaya dönüşme riskini artırıyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Hindistan Yabancıların Gösteri ve Protestolara Katılmasını Yasakladı",
+      "ozet": "Hindistan hükümeti, bir protestoya katılan yabancı uyruklu bir aktörün sınır dışı edilmesinin ardından yeni bir karar aldı. Ülke genelinde tüm yabancı vatandaşların hükümet karşıtı gösterilere katılması resmen yasaklandı.",
+      "neden_onemli": "Ülkedeki yabancıların sivil haklarını kısıtlayan bu karar, küresel seyahat ve gösteri özgürlükleri açısından tartışma yaratıyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
