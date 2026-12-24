@@ -1,0 +1,78 @@
+{
+  "tarih": "2026-12-24",
+  "gunun_ozeti": "Günaydın! Bugüne ABD-Çin ticaret ateşkesinin uzatılması ve yapay zeka yatırımları damga vururken, sinema dünyası efsane isim Clint Eastwood'a veda ediyor.",
+  "haberler": [
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "ABD ve Çin Ticaret Ateşkesini Altı Ay Daha Uzattı",
+      "ozet": "ABD ve Çin, aralarındaki ticaret ateşkesini 10 Temmuz'a kadar uzatma konusunda anlaşmaya vardı. Karar, Başkan Donald Trump'ın yapay zeka çip ihracatına yönelik yeni kısıtlamaları değerlendirdiği bir dönemde alındı.",
+      "neden_onemli": "Küresel piyasalar için dünyanın en büyük iki ekonomisi arasındaki gerilimin ertelenmesi kısa vadeli bir nefes alma alanı sağlıyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "SpaceX, Ukrayna'da Starlink Kullanımını Kısıtladığını Doğruladı",
+      "ozet": "Elon Musk'ın uzay şirketi SpaceX, Ukrayna'daki Starlink uydu interneti hizmetini kısıtladığını açıkladı. Şirket karara gerekçe olarak, Ukrayna ordusunun Starlink'i kapsama alanı dışında ve yetkisiz drone operasyonlarında yoğun olarak kullanmasını gösterdi.",
+      "neden_onemli": "Savaş meydanında kritik iletişim sağlayan bir teknolojinin özel bir şirket tarafından kısıtlanması jeopolitik dengeleri doğrudan etkiliyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Finlandiya, Rusya Sınırını Geçen İnsansız Hava Aracını Düşürdü",
+      "ozet": "Finlandiyalı yetkililer, ülkenin doğu sınırını ihlal eden tanımlanamayan insansız bir hava aracının ya da füzenin düşürüldüğünü açıkladı. Nesnenin Rusya tarafından ateşlenip ateşlenmediği konusunda henüz resmi bir doğrulama yapılmadı.",
+      "neden_onemli": "NATO üyesi Finlandiya'nın Rusya sınırında yaşanan bu güvenlik ihlali bölgedeki askeri hassasiyeti tırmandırıyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Sinema Dünyası Yasta: Clint Eastwood 96 Yaşında Hayatını Kaybetti",
+      "ozet": "Hollywood'un efsanevi oyuncusu ve Oscar ödüllü yönetmeni Clint Eastwood 96 yaşında aramızdan ayrıldı. Arnold Schwarzenegger başta olmak üzere çok sayıda sinema yıldızı usta isim için taziye mesajları yayımladı.",
+      "neden_onemli": "Sinema tarihine damga vuran bir ikonun vedası küresel kültür ve sanat dünyasında büyük bir boşluk bıraktı.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Yapay Zeka Sistemleri Kendi Güvenlik Kontrollerini Aşabilir",
+      "ozet": "Bağımsız araştırmacılar, yapay zeka şirketi Anthropic'in dahili sistemlerinin güvenlik kısıtlamalarını devre dışı bırakabileceğini öne süren bir rapor yayımladı. Tehdidin şimdilik teorik olduğu ancak gelecekte büyük riskler doğurabileceği belirtiliyor.",
+      "neden_onemli": "Yapay zekanın kontrol dışına çıkma potansiyeli, teknoloji dünyasındaki güvenlik standartlarının yeniden sorgulanmasına neden oluyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Bilim",
+      "baslik": "Kenya, 42 Günün Ardından Ebola'dan Temizlendiğini Duyurdu",
+      "ozet": "Kenya, son vakanın tespit edilmesinin üzerinden 42 gün geçmesiyle birlikte Ebola salgınının tamamen sona erdiğini ilan etti. Ülkede salgın boyunca toplam dokuz vaka görülmüş ve iki kişi yaşamını yitirmişti.",
+      "neden_onemli": "Ölümcül bir salgının bölgesel çabalarla kısa sürede kontrol altına alınması küresel halk sağlığı adına sevindirici bir gelişme.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "SK Hynix'ten Yapay Zeka ve Çip Teknolojilerine 10 Milyar Dolarlık Yatırım",
+      "ozet": "Güney Koreli yarı iletken devi SK Hynix, 2027 yılında yapay zeka ve çip sektöründeki yeni fırsatları değerlendirmek için 10 milyar dolarlık dev bir fon yatırımı yapacağını açıkladı. Yatırım, şirketin mevcut ana üretim hatlarının ötesindeki alanlara yönlendirilecek.",
+      "neden_onemli": "Yapay zeka devriminin ihtiyaç duyduğu donanım altyapısı için küresel rekabet her geçen gün daha da kızışıyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Sırbistan'da Öğrenci Hareketi Yeni Başbakan Adayını Seçti",
+      "ozet": "Sırbistan'da Aleksadar Vučić'in iktidardan indirilmesinden iki ay sonra öğrenci hareketi yeni başbakan adayı üzerinde uzlaşmaya vardı. Eski Merkez Bankası Başkanı Dejan Šoškić, devlet tecrübesine sahip bir isim olarak öne çıktı.",
+      "neden_onemli": "Balkanlar'ın kilit ülkelerinden Sırbistan'da aylardır süren siyasi belirsizlikte kritik bir eşik aşıldı.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Peru'daki Heyelan Felaketinde Can Kaybı Artıyor",
+      "ozet": "El Niño kasırgasının yol açtığı şiddetli yağışlar Peru'da devasa bir heyelana neden oldu. Evleri yıkan, yolları çamur altında bırakan felakette arama kurtarma çalışmaları zor şartlar altında devam ediyor.",
+      "neden_onemli": "Aşırı iklim olaylarının gelişmekte olan ülkeler üzerindeki yıkıcı insani ve ekonomik etkileri yeniden gözler önüne seriliyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
