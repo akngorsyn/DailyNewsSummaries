@@ -1,0 +1,62 @@
+{
+  "tarih": "2026-12-25",
+  "gunun_ozeti": "Dünya genelinde ateşkes umutları ve siyasi krizler öne çıkarken; teknoloji dünyasında gizlilik kararları, piyasalarda ise dikkat çeken sermaye hareketleri gündemi belirliyor.",
+  "haberler": [
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Ukrayna'da Ateşkes Büyük Oranda Korunuyor: Sürenin Uzatılması Gündemde",
+      "ozet": "Ukrayna Devlet Başkanı Zelenskiy ve Rusya Devlet Başkanı Putin, varılan geçici ateşkesin cephe genelinde büyük ölçüde işlediğini bildirdi. Zelenskiy sahadaki durumun birçok bölgede sakin olduğunu teyit ederken, Putin ufak çaplı ihlallerin kritik bir sonuç doğurmadığını ifade etti. Ukrayna ve uluslararası müttefikleri, mevcut sükunetin korunması adına ateşkesin süresinin uzatılmasını talep ediyor.",
+      "neden_onemli": "Aylardır süren yoğun çatışmaların ardından gelen bu sükunet, iki ülke arasında kalıcı bir diplomatik müzakere zemini oluşturma ihtimali taşıyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Hollanda'dan Meta'ya Yasak: Akıllı Gözlük Satışları Gizlilik Gerekçesiyle Durduruldu",
+      "ozet": "Hollanda'da bir mahkeme, Meta'nın Ray-Ban ortaklığıyla geliştirdiği akıllı gözlüklerin ülkedeki satışının derhal durdurulmasına hükmetti. Yargıçlar, gözlüklerin dahili kamera ve ses kayıt özelliklerinin bireysel mahremiyeti ciddi şekilde tehdit ettiği sonucuna vardı. Karar, teknoloji devinin Avrupa'daki giyilebilir ürün stratejisine sert bir darbe vurdu.",
+      "neden_onemli": "Giyilebilir yapay zekâ ve kamera teknolojilerinin Avrupa'nın katı gizlilik normlarına takılması, diğer ülkeler için de emsal teşkil edebilir.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Trump'ın Kripto Projesinde Sürpriz Çekilme: BAE'li Ortak Hissesini Devretti",
+      "ozet": "Birleşik Arap Emirlikleri'nin etkili figürlerinden Şeyh Tahnoun bin Zayed, Trump ailesinin girişimi olan World Liberty Financial kripto bankasındaki yüzde 49'luk hissesini devretti. Bu hamle, ABD Kongresi'ndeki Demokratların söz konusu yatırımlar ile dış politika kararları arasındaki olası çıkar çatışmalarını soruşturmaya hazırlandığı sırada geldi. Kararın ardından projenin gelecekteki sermaye yapısı yeniden tartışmaya açıldı.",
+      "neden_onemli": "Siyaset ve kripto sektörünün iç içe geçtiği bu dosya, Trump yönetiminin ekonomi politikalarındaki çıkar çatışması tartışmalarını alevlendirebilir.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "ABD'de Yeni Çiftlik Yasası Yürürlükte: Tarım ve Gıda Yardımlarına Milyarlarca Dolarlık Güvence",
+      "ozet": "ABD Başkanı Trump, 2018 yılından bu yana hazırlanan ilk kapsamlı Çiftlik Yasası'nı imzalayarak yürürlüğe koydu. Yeni mevzuat tarımsal güvenlik ağını genişletirken etanol ve sığır eti üreticilerine geniş çaplı destekler sağlıyor. Ayrıca dar gelirli milyonlarca vatandaşı ilgilendiren SNAP gıda yardımı kesintileri de ertelenmiş oldu.",
+      "neden_onemli": "Dünyanın en büyük tarım üreticilerinden ABD'nin attığı bu adım, küresel gıda emtia fiyatlarını ve tedarik zincirini doğrudan etkileyebilir.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Pakistan'da Cenaze Törenine Kanlı Saldırı: En Az 19 Ölü",
+      "ozet": "Pakistan'ın kuzeybatısındaki Hayber Pahtunhva eyaletinde toplanan bir cenaze kalabalığının ortasında intihar bombacısı kendini havaya uçurdu. Yetkililer ilk belirlemelere göre en az 19 kişinin yaşamını yitirdiğini, çok sayıda ağır yaralının hastanelere kaldırıldığını duyurdu. Olayın ardından bölgede güvenlik önlemleri en üst seviyeye çıkarıldı.",
+      "neden_onemli": "Pakistan'ın sınır bölgelerinde tırmanan terör eylemleri, ülkenin kırılgan iç istikrarı ve bölgesel güvenlik dengeleri için büyük bir tehdit oluşturuyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Belçika Kralı'ndan Sert Uyarı: 'Partizan Çıkarlar Kamu Yararının Önüne Geçti'",
+      "ozet": "Belçika Kralı Philippe, geleneksel Noel mesajında ülkedeki siyasi tıkanıklığa işaret ederek siyasetçilere sağduyu çağrısında bulundu. Başbakanın istifasının ardından hükûmet kurma sürecinin kilitlendiğini hatırlatan Kral, kişisel ve partizan hırsların toplumun ortak çıkarlarını gölgelediğini belirtti. Kral Philippe, siyasi partileri acilen uzlaşı sağlamaya davet etti.",
+      "neden_onemli": "Avrupa Birliği kurumlarına ev sahipliği yapan Belçika'daki yönetim krizi, kıtanın karar alma mekanizmalarını zayıflatma riski taşıyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Güney Kore'de 'Yüzyılın Boşanması'nda Karar: 700 Milyon Dolarlık Rekor Tazminat Onaylandı",
+      "ozet": "Güney Kore'nin ikinci büyük holdingi SK Group'un Yönetim Kurulu Başkanı Chey Tae-won ile eski eşi arasındaki 9 yıllık hukuk savaşı sonuçlandı. Yüksek mahkeme, Chey'in eski eşine yaklaşık 700 milyon dolar nakit ödemesini öngören rekor mal paylaşımı kararını nihai olarak onadı. Bu süreç, ülke tarihindeki en yüksek tazminatlı boşanma davası olarak kayıtlara geçti.",
+      "neden_onemli": "Ülke ekonomisini domine eden aile holdinglerinin (chaebol) mülkiyet ve yönetim kontrolünün bu tür davalarla sarsılabileceğini açıkça gösterdi.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
