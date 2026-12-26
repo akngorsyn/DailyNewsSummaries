@@ -1,0 +1,62 @@
+{
+  "tarih": "2026-12-26",
+  "gunun_ozeti": "Dünya genelinde hem askeri gerilimlerin hem de teknolojik ve ekonomik rekabetin öne çıktığı hareketli bir güne uyanıyoruz. Noel ateşkesinin ardından Ukrayna'da füze sesleri yeniden yükselirken, ABD-Çin çip gerilimi ve Kanada'daki siber güvenlik uyarıları gündemin ilk sıralarında yer alıyor.",
+  "haberler": [
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Noel Ateşkesi Bitti: Rusya Kiev'e Yeniden Füze Yağdırdı",
+      "ozet": "Noel dönemi için ilan edilen kısa süreli ateşkesin sona ermesiyle birlikte Rusya, Ukrayna'nın başkenti Kiev'e füze saldırısı düzenledi. Kiev Belediye Başkanı Vitali Kliçko, kent genelinde meydana gelen patlamaların ardından halkı vakit kaybetmeden sığınaklara gitmeleri konusunda uyardı.",
+      "neden_onemli": "Geçici insani molanın ardından çatışmaların hız kesmeden yeniden başlaması, bölgedeki krizin derinleşerek devam ettiğini gösteriyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Çin'den ABD'nin Çip Yasasına Sert Tepki: Küresel Ekonomik Kaos Kapıda",
+      "ozet": "Çin hükümeti, ABD'nin yarı iletken ve çip teknolojilerine getirdiği yeni kısıtlamaların dünya ekonomisinde büyük aksamalara yol açacağı uyarısında bulundu. Donald Trump da bu mevzuatın geniş çaplı bir ticaret savaşını tetikleyebileceğini kabul etti.",
+      "neden_onemli": "Yarı iletken krizi; akıllı telefonlardan otomotiv sektörüne kadar tüm teknolojik tedarik zincirlerini ve küresel enflasyonu doğrudan etkileme potansiyeline sahip.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Finlandiya Açıkladı: Düşürülen Hava Aracı Rus Seyir Füzesi Çıktı",
+      "ozet": "Finlandiya makamları, hava sahalarında düşürülen nesnenin daha önce düşünüldüğü gibi bir İHA değil, muhtemelen bir Rus seyir füzesi olduğunu duyurdu. Bu gelişme, NATO'nun Kuzey Avrupa sınırındaki güvenlik endişelerini üst seviyeye çıkardı.",
+      "neden_onemli": "Bir NATO üyesinin hava sahasında Rus füzesinin düşürülmüş olması, doğrudan bir sıcak çatışma riskini tırmandırıyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Siber Saldırı Uyarısı Kanada'da Nakit Çekim Patlamasına Yol Açtı",
+      "ozet": "Kanada hükümetinin olası bir siber saldırı veya dijital kesintiye karşı vatandaşlara yanlarında nakit para bulundurma çağrısı yapmasının ardından ATM ve bankalarda yoğunluk yaşandı. Çapraz uyarılar sonrası halkın nakit talebinde ani ve büyük bir sıçrama kaydedildi.",
+      "neden_onemli": "Dijital finans sistemlerinin siber tehditler karşısındaki kırılganlığını ve toplumların kriz anındaki güvenlik reflekslerini net bir şekilde sergiliyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Demokratik Kongo'da Sel Felaketi: En Az 115 Can Kaybı",
+      "ozet": "Demokratik Kongo Cumhuriyeti'nin başkenti Kinşasa'da etkili olan şiddetli yağışlar, büyük sel felaketine ve binaların çökmesine neden oldu. Arama kurtarma çalışmaları sürerken en az 115 kişinin yaşamını yitirdiği bildirildi.",
+      "neden_onemli": "Aşırı hava olayları ve yetersiz altyapı, gelişmekte olan ülkelerde insani krizleri her geçen gün daha yıkıcı hale getiriyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Bangladeş'te Gergin Bekleyiş: Devrik Lider Hasina 'Dönüyorum' Dedi",
+      "ozet": "Bangladeş'in görevden uzaklaştırılan ve gıyabında idam cezasına çarptırılan eski lideri Şeyh Hasina, her an ülkeye dönebileceğini açıkladı. Hasina'nın bu mesajı, ülkede yeni bir kitlesel şiddet ve protesto dalgası endişesini tetikledi.",
+      "neden_onemli": "Güney Asya'nın kritik ülkesindeki siyasi belirsizlik ve olası iç karışıklıklar, bölgesel istikrarı tehdit ediyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "İsrail'in Yeni Başbakanı Eisenkot, ABD'li Demokratlarla Diplomatik Temasta",
+      "ozet": "İsrail Başbakanı Gadi Eisenkot, ABD Temsilciler Meclisi ve Senato'daki üst düzey Demokrat liderler Hakeem Jeffries ve Chuck Schumer ile bir görüşme gerçekleştirdi. Temasın, gerilen ikili ilişkileri sıfırlamak ve yeni bir sayfa açmak amacıyla yapıldığı belirtildi.",
+      "neden_onemli": "İsrail'deki liderlik değişimi sonrası ABD ile yürütülen bu diplomasi trafiği, Orta Doğu politikalarının gelecekteki yönünü belirleyebilir.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html"
+    }
+  ]
+}
