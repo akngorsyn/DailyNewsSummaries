@@ -1,0 +1,70 @@
+{
+  "tarih": "2026-12-28",
+  "gunun_ozeti": "Dünya genelinde savunma ve diplomasi dengeleri yeniden şekillenirken, teknoloji ve ekonomi politikalarına dair sert tartışmalar gündemi belirliyor. Ukrayna'nın yerli füze hamlesi, Sırbistan'daki tarihi seçim zaferi ve Trump'ın hem Fed hem de çip ihracatına yönelik açıklamaları öne çıkıyor.",
+  "haberler": [
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Ukrayna'dan Rusya'ya Yerli Füzelerle Saldırı",
+      "ozet": "Ukrayna Devlet Başkanı Volodimir Zelenski, Rusya'daki hedeflere yönelik son operasyonda yalnızca yerli üretim balistik ve seyir füzelerinin kullanıldığını duyurdu. BBC'nin haberine göre Zelenski, bu füzeleri yıl sonuna kadar sahaya sürme hedefine başarıyla ulaştıklarını belirtti.",
+      "neden_onemli": "Ukrayna'nın Batı tedarikine olan bağımlılığını azaltarak kendi uzun menzilli silahlarını operasyonel kılması, çatışmanın askeri dinamiklerini değiştirebilir.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Trump'tan Fed'e Çok Sert Çıkış: 'En Tehlikeli Düşman'",
+      "ozet": "CNBC'nin aktardığına göre Donald Trump, faiz indirimine gitmeyen ABD Merkez Bankası'nı (Fed) ülkenin en büyük ve en tehlikeli düşmanı olarak nitelendirdi. Dış rakipler yerine Fed politikalarını hedef alan Trump, ekonomik büyümeyi hızlandırmak için acil ve kapsamlı faiz indirimi çağrısında bulundu.",
+      "neden_onemli": "Dünyanın en büyük ekonomisinde merkez bankasının bağımsızlığına yönelik artan siyasi baskı, küresel piyasalarda dalgalanmalara yol açabilir.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "İran: 'Nükleer Faaliyetlerimiz Eskisinden Çok Daha Güçlü'",
+      "ozet": "İran Atom Enerjisi Kurumu Başkanı, CNBC'nin bildirdiğine göre ülkesinin nükleer programının her zamankinden daha ileri ve güçlü bir aşamada olduğunu açıkladı. İranlı yetkili ayrıca uluslararası denetçilerin tesislere girişine izin verme gibi bir planlarının bulunmadığını kesin bir dille yineledi.",
+      "neden_onemli": "Denetimlerin durdurulması ve nükleer kapasitenin artırılması, Orta Doğu'daki gerilimi tırmandırarak yeni yaptırım ihtimallerini güçlendiriyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Yapay Zeka Çipi Kısıtlaması: Trump Tasarıyı İmzalamayacak",
+      "ozet": "Donald Trump, yapay zeka çiplerinin ihracatına katı sınırlamalar getiren yasa tasarısının Çin ile ilişkileri zedeleyeceği gerekçesiyle metni imzalamayacağını açıkladı. BBC'nin haberine göre Trump, tasarıyı veto etmeyerek imzasız biçimde yasalaşmasının önünü açtı.",
+      "neden_onemli": "Küresel çip ticaretini doğrudan bağlayan bu hamle, ABD-Çin teknoloji rekabetinde ticari ve diplomatik dengeleri etkileyecek nitelikte.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Sırbistan'da Seçim Sürprizi: Öğrenci Hareketi Zafer İlan Etti",
+      "ozet": "Sırbistan'da seçim izleme kuruluşu CRTA'nın ilk verilerine göre, öğrenci hareketinin adayı Radomir Saičić oyların yüzde 83,7'sini toplayarak cumhurbaşkanlığı seçiminde zaferini ilan etti. BBC, bu sonucun ülke siyasetinde köklü ve tarihi bir dönüm noktası olarak görüldüğünü aktarıyor.",
+      "neden_onemli": "Balkanlar'ın kilit aktörlerinden Sırbistan'da gençlik hareketinin iktidara gelmesi, bölgenin jeopolitik yönelimini derinden etkileyebilir.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Riyad Semalarında Engellenen Füze Can Aldı: İki Ölü",
+      "ozet": "Suudi Arabistan hava savunma sistemleri tarafından başkent Riyad üzerinde düşürülen Husi füzesinin parçaları yerleşim alanına düştü. BBC'nin yetkililere dayandırdığı bilgiye göre, enkaz parçalarının isabet etmesi sonucu iki kadın hayatını kaybetti.",
+      "neden_onemli": "Ekim ayından bu yana Riyad'da yaşanan ilk doğrudan can kaybı olması, Yemen kaynaklı güvenlik tehdidinin sürdüğünü gösteriyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Nvidia Çip Skandalında İlk Dava Singapur'dan Geldi",
+      "ozet": "Singapur, Nvidia çiplerinin yasa dışı yollarla el değiştirmesi skandalına ilişkin Megaspeed teknoloji şirketi hakkında resmi suç duyurusunda bulunan ilk ülke oldu. BBC, davanın eski bir şirket yöneticisini ve lisanssız donanım transferi iddialarını kapsadığını bildiriyor.",
+      "neden_onemli": "Gelişmiş çiplere yönelik uluslararası yaptırımların delinmesine karşı küresel çapta atılan ilk somut adli adım olma özelliği taşıyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Kamerun'da Konser Faciası: İzdihamda 21 Kişi Öldü",
+      "ozet": "Kamerun'daki bir askeri stadyumda gerçekleştirilen Tiakola konseri sırasında, aşırı kalabalık nedeniyle çıkan izdihamda en az 21 kişi yaşamını yitirdi. BBC'nin haberine göre, stadyuma kapasitenin üzerinde izleyici alındığı tespit edilirken etkinlik organizatörleri gözaltına alındı.",
+      "neden_onemli": "Büyük kitle etkinliklerindeki güvenlik denetimleri ve kapasite kontrollerinin hayati önemini bir kez daha ortaya koyuyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
