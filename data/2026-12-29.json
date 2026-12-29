@@ -1,0 +1,54 @@
+{
+  "tarih": "2026-12-29",
+  "gunun_ozeti": "Bugün küresel gündemde ABD'nin Küba ve Hürmüz Boğazı'ndaki askeri adımları ön plana çıkarken, Kuzey Amerika'daki vergi krizleri ve küresel iklim olayları dikkat çekiyor.",
+  "haberler": [
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "ABD'den Küba'ya Hava Saldırısı: Trump \"Doğrudan Tehdit\" Dedi",
+      "ozet": "ABD ordusu Küba'daki hedeflere yönelik dikkat çeken bir hava operasyonu gerçekleştirdi. ABD Başkanı Donald Trump, Küba'nın ülkesi için doğrudan bir tehdit oluşturduğunu savunarak operasyonun büyük bir başarıyla tamamlandığını ve yeni askeri hamlelerin de masada olduğunu duyurdu.",
+      "neden_onemli": "Bölgede uzun süredir devam eden gerilimin sıcak askeri çatışmaya dönüşmesi, küresel ve bölgesel güç dengelerini derinden sarsabilir.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Hürmüz Boğazı'nda Kriz Tırmanıyor: ABD \"Tam Kontrolü Sağladık\" Dedi",
+      "ozet": "Dünya petrol ticaretinin en kritik geçiş noktası olan Hürmüz Boğazı'nda gemilerin hedef alınmasının ardından ABD, bölgenin kontrolünü tamamen ele geçirdiğini ilan etti. İran ise Washington geri adım atmadığı sürece doğrudan müzakere masasına oturmayacağını açıkladı.",
+      "neden_onemli": "Küresel petrol sevkiyatının kalbi sayılan bu rotadaki askeri gerilim, dünya genelinde enerji fiyatlarını ve ekonomileri doğrudan etkileme potansiyeline sahip.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "ABD'den Kanada'ya Ticaret Resti: 1 Ocak'ta %50 Vergi Gelebilir",
+      "ozet": "ABD ile Kanada arasındaki ticaret müzakerelerinde uzlaşma sağlanamaması üzerine Başkan Donald Trump yeni bir ultimatom verdi. Trump, 1 Ocak itibarıyla Kanada menşeili araç ve otomotiv parçalarına %50 oranında gümrük vergisi uygulanabileceğini belirtti.",
+      "neden_onemli": "Kuzey Amerika otomotiv tedarik zincirini altüst edebilecek bu karar, sıfır araç fiyatlarını ve bölgesel ticareti doğrudan etkileyebilir.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Japonya'da Bakımevi Katliamı Suçlusuna İdam Cezası Uygulandı",
+      "ozet": "Japonya, ülke tarihinin en kanlı toplu saldırılarından birini gerçekleştirerek bakımevinde 19 kişiyi öldüren mahkûmun da aralarında bulunduğu iki kişinin idam cezasını infaz etti. Karar, ülkede idam cezası üzerindeki hukuki tartışmaları yeniden alevlendirdi.",
+      "neden_onemli": "Gelişmiş demokrasiler arasında idam cezasını uygulamayı sürdüren ender ülkelerden biri olan Japonya'nın bu kararı, uluslararası kamuoyunun dikkatini çekiyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Çinli Otomotiv Devlerine Telif Davası: Batılı Markalar Harekete Geçti",
+      "ozet": "BYD ve Chery gibi Çinli üreticilerin ikonik Batılı otomobil tasarımlarına benzeyen modelleri, Jaguar Land Rover gibi üreticileri mahkeme yoluna sevk etti. Batılı devler bir yandan fikri mülkiyet haklarını korumaya çalışırken diğer yandan Avrupa'daki sert fiyat savaşıyla mücadele ediyor.",
+      "neden_onemli": "Elektrikli araç pazarındaki rekabet giderek kızışırken, markalar arasındaki bu tasarım ve patent savaşları sektörün geleceğini şekillendirecek.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html"
+    },
+    {
+      "kategori": "Bilim",
+      "baslik": "Himalayalar'da Rekor Yağış Felaketi: En Az 12 Can Kaybı",
+      "ozet": "El Niño doğa olayının tetiklediği rekor düzeydeki yağmur ve kar yağışı, Himalayalar bölgesinde çığ ve heyelanlara yol açtı. Son 48 saatte en az 12 kişi hayatını kaybederken yetkililer yüksek risk uyarılarında bulundu.",
+      "neden_onemli": "Aşırı hava olaylarının artan sıklığı, iklim krizinin hassas coğrafyalardaki insan hayatı ve ekosistem üzerindeki yıkıcı etkilerini bir kez daha gözler önüne seriyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
