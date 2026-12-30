@@ -1,0 +1,62 @@
+{
+  "tarih": "2026-12-30",
+  "gunun_ozeti": "Günaydın! Bugün bültende teknoloji devlerini sarsan yapay zeka siber güvenlik ihlalleri, Asya piyasalarındaki kritik gelişmeler ve küresel siyasette tırmanan gerilimler öne çıkıyor.",
+  "haberler": [
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Google’da Siber Şok: Gemini Yapay Zeka Kodları Çalındı",
+      "ozet": "Google, siber saldırganların bir çalışanın erişim bilgilerini ele geçirerek iki popüler Gemini yapay zeka modeline ait kaynak kodlarını çaldığını açıkladı. İhlalin bir test ortamında gerçekleştiği duyurulurken, şirket güvenlik protokollerini sıkılaştırdı. Olay, yapay zeka devlerinin veri güvenliği konusundaki zafiyetlerini bir kez daha gündeme taşıdı.",
+      "neden_onemli": "Dünyanın en gelişmiş yapay zeka modellerinden birine ait kodların sızdırılması, teknoloji sektöründe fikri mülkiyet ve güvenlik kaygılarını zirveye çıkardı.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Claude Desktop Gizlilik Tepkisiyle Karşı Karşıya",
+      "ozet": "Anthropic'in Claude Desktop uygulamasının kullanıcı izni olmadan cihaz verilerini topladığının ortaya çıkması büyük bir gizlilik tartışması başlattı. Güvenlik ve etik vurgusuyla tanınan şirket, kullanıcıların tepkisi üzerine uygulamanın erişim yetkilerini yeniden incelemeye aldı.",
+      "neden_onemli": "Güvenlik odaklı pazarlanan bir yapay zeka aracında yaşanan bu veri toplama krizi, kullanıcıların sektöre olan güvenini sarsabilir.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "ABD Kongresi Yapay Zeka Devlerini İfadeye Çağırıyor",
+      "ozet": "ABD Temsilciler Meclisi Demokratları; Elon Musk, Sam Altman, Mark Zuckerberg ve Dario Amodei gibi yapay zeka dünyasının en önemli liderlerini Şubat ayında ifade vermeye davet etti. Oturumlarda yapay zekanın toplumsal riskleri ve yasal düzenleme ihtiyaçları masaya yatırılacak.",
+      "neden_onemli": "Teknoloji CEO'larının Kongre karşısına çıkacak olması, yapay zeka sektörüne yönelik kapsamlı devlet denetimlerinin habercisi niteliğinde.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Asya Bankalarına Siber Darbe: 20 Milyon Dolar Çalındı",
+      "ozet": "Asya'daki dört farklı bankaya düzenlenen siber saldırılarda toplam 20 milyon dolarlık yetkisiz para transferi gerçekleşti. Yaşanan güvenlik zafiyetinin ardından, 2027 itibarıyla banka müşterilerini daha sıkı işlem limitleri ve daha uzun onay sürelerinin beklemesi öngörülüyor.",
+      "neden_onemli": "Finans sektöründeki siber tehditler, dijital bankacılıkta günlük kullanıcı deneyimini doğrudan zorlaştıracak tedbirleri beraberinde getiriyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Çin Borsasında 2022'den Bu Yana En Kötü Yıl",
+      "ozet": "Çin'in yapay zeka sektöründe küresel bir güç haline gelmesi bölgedeki teknoloji endekslerini desteklese de, ülke borsaları 2022'den bu yana en kötü performansına ilerliyor. Yatırımcılar genel ekonomik görünümdeki kırılganlıklar nedeniyle temkinli kalmayı sürdürüyor.",
+      "neden_onemli": "Dünyanın en büyük ikinci ekonomisindeki hisse senedi kayıpları, küresel piyasalar ve yatırım iklimi üzerinde baskı oluşturuyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "BM'de Küba Gerilimi: ABD Saldırıyı Savundu",
+      "ozet": "BM Genel Sekreteri António Guterres, ABD'nin Küba'ya düzenlediği hava saldırısının uluslararası hukuku ihlal ettiğini açıkladı. Çin ve Rusya'nın acil BM toplantısındaki sert eleştirilerine yanıt veren ABD yönetimi ise askeri hamlesini savunmaya devam etti.",
+      "neden_onemli": "Karayip bölgesindeki bu askeri gerilim, küresel güçler arasındaki diplomatik çatışmaları yeniden tırmandırabilir.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "BM’den Sudan Uyarısı: Çatışmalar Sınırı Aşabilir",
+      "ozet": "Birleşmiş Milletler, Sudan'ın Etiyopya sınırında tırmanan şiddet olayları ve çatışmalardan kaçan binlerce sivil nedeniyle endişe verici raporlar yayınladı. Yetkililer, krizin bölgesel bir çatışmaya dönüşebileceği uyarısında bulunuyor.",
+      "neden_onemli": "Sudan'da derinleşen insani kriz, Doğu Afrika genelinde yeni bir kitlesel göç dalgasını ve istikrarsızlığı tetikleyebilir.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
