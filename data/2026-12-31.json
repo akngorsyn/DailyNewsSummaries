@@ -1,0 +1,70 @@
+{
+  "tarih": "2026-12-31",
+  "gunun_ozeti": "Yılın son gününde dünya; jeopolitik gerilimlerdeki insani aralara, teknoloji devlerine yönelik artan yasal yaptırımlara ve siber güvenlik risklerine odaklanıyor. Rusya-Ukrayna arasındaki geçici ateşkes ile sosyal medya platformlarına çocuk güvenliği konusunda getirilen kısıtlamalar günün öne çıkan başlıkları arasında.",
+  "haberler": [
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Ukrayna ve Rusya Arasında Yeni Yıl Ateşkesi Yürürlükte",
+      "ozet": "Karşılıklı ağır füze saldırılarının ardından taraflar, 1 Ocak akşamına kadar geçerli olacak 48 saatlik yeni bir ateşkes kararı aldı. Bu hamle, yılbaşı döneminde bölgedeki sivil halk için geçici de olsa bir nefes alanı sağladı.",
+      "neden_onemli": "Savaşın seyrinde insani araların sürdürülebilirliği ve diplomatik temas ihtimalleri açısından kritik bir gösterge niteliği taşıyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Kripto Sektöründe Siber Hırsızlık Rekoru: Kayıp 10 Milyar Dolara Yaklaştı",
+      "ozet": "Kripto para piyasalarındaki siber saldırı kaynaklı kayıplar 2026 yılında üç kat artarak 9,1 milyar dolarlık tarihi zirveye ulaştı. Sektördeki genel hırsızlık miktarının ise 10 milyar doları bulduğu belirtildi.",
+      "neden_onemli": "Kripto varlıkların güvenliğine ilişkin kaygıları artırarak küresel ölçekte daha sert regülasyon adımlarını tetikleyebilir.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Mozambik'te Katliam: 30'dan Fazla Hristiyan Hayatını Kaybetti",
+      "ozet": "Mozambik'te yaşanan vahşette 30'dan fazla Hristiyan başları kesilerek katledildi. Bölge piskoposu tarafından doğrulanan olay, uluslararası kamuoyunda ve insan hakları örgütlerinde büyük bir infiale yol açtı.",
+      "neden_onemli": "Bölgede tırmanan radikal unsurların yarattığı güvenlik zafiyetini ve insani krizi gözler önüne seriyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Snap, Çocuk Güvenliği Davasında 500 Milyon Dolar Ödemeyi Kabul Etti",
+      "ozet": "Snapchat'in çatı şirketi Snap, ABD'deki çocuk güvenliği davasında uzlaşmaya vararak 500 milyon dolarlık tazminat ödemeyi kabul etti. Şirket ayrıca genç kullanıcılar için günlük ekran süresi sınırı uygulamayı taahhüt etti.",
+      "neden_onemli": "Sosyal medya platformlarının çocukların ruh ve beden sağlığı üzerindeki sorumluluğuna ilişkin tarihi bir hukuki emsal teşkil ediyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Siber Saldırının Ağır Faturası: Dev Perakendeciye 647 Milyon Dolar Zarar",
+      "ozet": "Avustralya'nın önde gelen süpermarket zinciri Woolworths, bu ay gerçekleşen siber saldırı nedeniyle web sitesini kapatmak zorunda kalmıştı. Şirket, saldırının toplam maliyetinin 647 milyon doları bulduğunu duyurdu.",
+      "neden_onemli": "Büyük perakende şirketlerinin dijital altyapı zafiyetlerinin ne kadar yüksek ekonomik kayıplara yol açabileceğini gösteriyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "ABD Mahkemesinden Kripto Vadeli İşlemlerine Yargı Engeli",
+      "ozet": "New York federal yargıcı; Kalshi, Coinbase Derivatives ve Bitnomial gibi platformlarda işlem gören tekil hisselere dayalı sürekli vadeli işlem onaylarını askıya aldı. Karar, piyasada popüler bir yatırım modeline ağır bir darbe indirdi.",
+      "neden_onemli": "Kripto türev ürünlerinin yasal zeminini tartışmaya açarak benzer finansal enstrümanların geleceğini belirsizleştiriyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Çin İmalat Sektöründe Daralma Üçüncü Ayına Girdi",
+      "ozet": "Dünyanın en büyük ikinci ekonomisi olan Çin'de fabrika aktiviteleri üst üste üçüncü ayda da geriledi. İmalat dışı PMI verisi ise 50 sınırına oturarak ekonomik büyümenin durma noktasına geldiğine işaret etti.",
+      "neden_onemli": "Küresel tedarik zincirlerinin merkezindeki Çin ekonomisindeki yavaşlama, dünya genelindeki büyüme beklentilerini olumsuz etkileyebilir.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Teknoloji Devlerine Hukuki Darbe: Kaliforniya Çocuk Güvenliği Yasası Yürürlükte",
+      "ozet": "Federal mahkeme; Google, Meta ve TikTok'un 16 yaşından küçük gençlerde sosyal medya bağımlılığını sınırlandırmayı amaçlayan Kaliforniya eyalet yasasını engelleme girişimini reddetti. Kararla birlikte yasa uygulanmaya devam edecek.",
+      "neden_onemli": "Büyük teknoloji firmalarının devlet düzeyindeki çocuk koruma ve bağımlılık önleyici düzenlemelere karşı hukuki direncini zayıflatıyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html"
+    }
+  ]
+}
