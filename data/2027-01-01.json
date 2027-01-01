@@ -1,0 +1,78 @@
+{
+  "tarih": "2027-01-01",
+  "gunun_ozeti": "Günaydın! Sabah kahvenizi yudumlarken göz atabileceğiniz bu bültende; uluslararası ticaret savaşları, Orta Doğu ve Asya'daki jeopolitik gerilimler ve dünyadan sarsıcı gelişmeleri sizin için derledik.",
+  "haberler": [
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Keşmir'de Çığ Felaketi: En Az 60 Can Kaybı",
+      "ozet": "Keşmir'de bir köyün üzerine çığ düşmesi sonucu en az 60 kişi hayatını kaybetti. Bölgedeki aşırı hava koşulları ve çetin kış şartları, arama kurtarma ile cenazelere ulaşma çalışmalarını son derece güçleştiriyor.",
+      "neden_onemli": "İklim krizinin ve aşırı hava olaylarının insan hayatı üzerindeki yıkıcı etkilerini bir kez daha gözler önüne seriyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "ABD ve İran Arasında Savaş Çanları: Petrol Fiyatları Fırladı",
+      "ozet": "ABD Başkanı Trump'ın İran'a yönelik olası büyük çaplı hava saldırılarını değerlendirdiği iddiaları üzerine Tahran yönetimi teyakkuzda olduğunu açıkladı. Bu gerilim, küresel petrol fiyatlarında %6'nın üzerinde ani bir artışa yol açtı.",
+      "neden_onemli": "Küresel enerji piyasalarındaki bu ani dalgalanma, doğrudan akaryakıt ve enflasyon olarak cüzdanlarımıza yansıyabilir.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "ABD'den Çin Menşeli Otomobillere Resmi Yasak",
+      "ozet": "ABD Başkanı Trump, ulusal güvenlik endişelerini ve yerli istihdamı koruma gerekçesini öne sürerek Çin yapımı otomobillerin ülkeye girişini tamamen yasaklayan yeni bir yasayı imzaladı.",
+      "neden_onemli": "Küresel otomotiv pazarındaki rekabetin politik kararlarla nasıl şekillendiğini ve tedarik zincirlerinin nasıl bölündüğünü gösteriyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Kanada Otomobillerine %35 Gümrük Vergisi Şoku",
+      "ozet": "Beyaz Saray, Kanada'nın politikalarının ABD ulusal güvenliğini tehdit ettiğini belirterek bu ülkeden gelen otomotiv ürünlerine uygulanan gümrük vergisini %35 oranına yükseltti.",
+      "neden_onemli": "Kuzey Amerika ticaret ortakları arasındaki bu ekonomik gerginlik, otomobil fiyatlarını doğrudan etkileyebilir.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Kızıldeniz'de Kritik Petrol Geçişine Deniz Mayını Tehdidi",
+      "ozet": "Suudi Arabistan liderliğindeki koalisyon güçleri, Husilerin Kızıldeniz'in güneyindeki stratejik petrol geçiş noktalarına mayın döşediğini ve şu ana kadar 26 deniz mayınının etkisiz hale getirildiğini duyurdu.",
+      "neden_onemli": "Dünya petrol ticaretinin kalbinin attığı bu rotadaki güvenlik riskleri, küresel enerji arzını tehlikeye atıyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Pentagon Raporu: Çin, Olası Tayvan Çatışmasına Hazırlanıyor",
+      "ozet": "Pentagon'un yeni raporuna göre Çin ordusu, Tayvan'ı abluka altına alma senaryolarında ABD askeri güçlerini bölgeden uzak tutmaya yönelik kapsamlı askeri tatbikatlar gerçekleştirdi.",
+      "neden_onemli": "Asya-Pasifik bölgesindeki olası bir süper güç çatışmasının küresel güvenlik dengelerini kökten sarsma potansiyeli bulunuyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Bakır Fiyatlarında Son Bir Buçuk Yılın En Sert Artışı",
+      "ozet": "ABD'nin rafine bakır ithalatına %15 gümrük vergisi getirmesi ve bu oranın 2028'de %30'a çıkacağını açıklamasıyla bakır vadeli işlemleri rekor düzeyde yükseldi.",
+      "neden_onemli": "Bakır, endüstri ve teknolojinin temel yapı taşlarından biri olduğundan, bu artış tüm sanayi ürünlerinin maliyetini artıracaktır.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Türkiye'de Facia: Tur Otobüsü Şarampole Yuvarlandı",
+      "ozet": "Yeni yıl kutlamaları için Gürcistan'a gitmek üzere yola çıkan bir tur otobüsünün 50 metrelik şarampole yuvarlanması sonucunda 23 kişi hayatını kaybetti, 25 kişi ise yaralandı.",
+      "neden_onemli": "Yol güvenliği ve kış şartlarındaki seyahat tedbirlerinin hayati önemini bir kez daha acı bir şekilde hatırlattı.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Sudan'da Otel Saldırısı: Al Jazeera Kameramanı Yaşamını Yitirdi",
+      "ozet": "Sudan'ın El-Gadarif kentinde peş peşe patlamaların yaşandığı sırada bir otele düzenlenen İHA saldırısında, Al Jazeera kameramanı Al-Tayeb Hassan hayatını kaybetti.",
+      "neden_onemli": "Çatışma bölgelerinde görev yapan basın mensuplarının karşı karşıya olduğu ölümcül riskleri gözler önüne seriyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
