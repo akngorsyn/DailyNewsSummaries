@@ -1,0 +1,62 @@
+{
+  "tarih": "2027-01-02",
+  "gunun_ozeti": "Yeni yılın ilk günlerinde Orta Doğu'daki askeri hareketlilik ve aşırı hava olayları küresel gündemi sarsarken, yapay zekaya getirilen yeni yasal düzenlemeler ve elektrikli araç pazarındaki rekabet dikkat çekiyor.",
+  "haberler": [
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "ABD ve İsrail'den İran'a Geniş Çaplı Operasyon: 'Tüm Bombaların Anası' Kullanıldı",
+      "ozet": "ABD ve İsrail, İran'daki hedeflere yönelik geniş kapsamlı füze ve insansız hava aracı saldırıları başlattı. Operasyonda ABD envanterindeki nükleer olmayan en güçlü mühimmat olan MOAB'ın (Tüm Bombaların Anası) kullanıldığı bildirildi.",
+      "neden_onemli": "Orta Doğu'da hızla tırmanan bu gerilim, bölgesel bir savaş riskini artırırken küresel enerji piyasalarında sert dalgalanmalara yol açabilir.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Teknoloji",
+      "baslik": "Yapay Zeka Devlerine Yasal Takip: New York'un RAISE Yasası Yürürlüğe Girdi",
+      "ozet": "New York'ta onaylanan RAISE Yasası 1 Ocak itibarıyla resmen uygulanmaya başlandı. Düzenleme; OpenAI, Anthropic, Google ve Meta gibi sektör devlerine güvenlik ihlallerini ve riskli durumları yetkililere bildirme zorunluluğu getiriyor.",
+      "neden_onemli": "Hızla gelişen yapay zeka teknolojilerinin denetimi konusunda eyalet düzeyinde atılan bu adım, küresel regülasyon standartları için öncü bir model oluşturabilir.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "El Niño Alarmı: Navlun ve Temel Gıda Fiyatları Tırmanışa Geçebilir",
+      "ozet": "1950'den bu yana kaydedilen en güçlü El Niño hava dalgasının küresel tarımsal üretimi ve deniz ticaret hatlarını olumsuz etkilemesi bekleniyor. Uzmanlar, tedarik zincirindeki aksamalar nedeniyle 2027'de gıda ve nakliye fiyatlarında ciddi artışlar öngörüyor.",
+      "neden_onemli": "İklim krizine bağlı tedarik sorunları, dünya genelinde tüketicilerin mutfak masraflarını ve enflasyonu doğrudan yukarı çekme riski taşıyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html"
+    },
+    {
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Elektrikli Araç Pazarında Yavaşlama: BYD Son Altı Yılın En Düşük Büyümesini Gördü",
+      "ozet": "Çinli elektrikli araç devi BYD, yoğunlaşan rekabet ve yükselen uluslararası ticaret engellerinin etkisiyle son altı yılın en zayıf satış artışını kaydetti. Şirket yüksek satış hacmini korusa da büyüme temposunda belirgin bir ivme kaybı yaşanıyor.",
+      "neden_onemli": "Sektör liderinin yaşadığı bu yavaşlama, küresel elektrikli otomobil talebindeki doygunluğu ve korumacı ticaret politikalarının etkisini gözler önüne seriyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Latin Amerika'da Dron Diplomasisi: Küba ve Nikaragua Çin Sistemlerine Yöneliyor",
+      "ozet": "ABD istihbarat raporlarına göre Küba ve Nikaragua, insansız hava ve deniz aracı sistemlerinde giderek daha fazla Çin teknolojisini tercih ediyor. Washington, bu askeri ve teknolojik yakınlaşmanın bölgedeki dengeleri bozmasından endişe duyuyor.",
+      "neden_onemli": "Çin'in ABD'ye coğrafi olarak yakın bölgelerde artan teknolojik ve askeri nüfuzu, Batı Yarımküre'deki jeopolitik rekabeti kızıştırıyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Gazze'de Can Kaybı Artıyor: Son Saldırılarda 20 Kişi Hayatını Kaybetti",
+      "ozet": "Gazze'ye düzenlenen son İsrail hava ve kara saldırılarında en az 20 Filistinlinin yaşamını yitirdiği bildirildi. Yerel kaynaklar ve sağlık ekipleri, operasyonların şiddetinin son günlerde daha da arttığını aktarıyor.",
+      "neden_onemli": "Bölgede kalıcı bir barış ve ateşkes umutlarını zedeleyen bu gelişmeler, insani krizin boyutlarını her geçen gün derinleştiriyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Los Angeles'ta Olağanüstü Hava Şartları: 100 Yıllık Rose Bowl Ertelendi",
+      "ozet": "Los Angeles bölgesini vuran şiddetli yağmur, sel baskınları ve hortum tehdidi günlük hayatı olumsuz etkiledi. Şiddetli fırtına nedeniyle Amerikan spor geleneğinin en köklü etkinliklerinden biri olan Rose Bowl maçı tarihinde ilk kez ertelenmek zorunda kaldı.",
+      "neden_onemli": "Artan aşırı iklim olaylarının sadece altyapıyı değil, köklü sosyal ve kültürel organizasyonları bile aksatacak sıklığa ulaştığını gösteriyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
