@@ -1,62 +1,54 @@
 {
   "tarih": "2027-01-02",
-  "gunun_ozeti": "Yeni yılın ilk günlerinde Orta Doğu'daki askeri hareketlilik ve aşırı hava olayları küresel gündemi sarsarken, yapay zekaya getirilen yeni yasal düzenlemeler ve elektrikli araç pazarındaki rekabet dikkat çekiyor.",
+  "gunun_ozeti": "Yeni yılın ilk günlerinde Orta Doğu'da tırmanan gerilim hava trafiğini kilitlerken, Rusya-Ukrayna hattında ateşkes eşliğinde esir takası gerçekleşti; piyasalar ise Çin borsasındaki sert kayıplar ve altının geleceğine odaklanmış durumda.",
   "haberler": [
     {
       "kategori": "Dünya Gündemi",
-      "baslik": "ABD ve İsrail'den İran'a Geniş Çaplı Operasyon: 'Tüm Bombaların Anası' Kullanıldı",
-      "ozet": "ABD ve İsrail, İran'daki hedeflere yönelik geniş kapsamlı füze ve insansız hava aracı saldırıları başlattı. Operasyonda ABD envanterindeki nükleer olmayan en güçlü mühimmat olan MOAB'ın (Tüm Bombaların Anası) kullanıldığı bildirildi.",
-      "neden_onemli": "Orta Doğu'da hızla tırmanan bu gerilim, bölgesel bir savaş riskini artırırken küresel enerji piyasalarında sert dalgalanmalara yol açabilir.",
-      "kaynak": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
+      "baslik": "Orta Doğu'da Hava Trafiği Kilitlendi: Uçuşlar Askıya Alındı",
+      "ozet": "ABD ve İsrail'in İran'a yönelik hava saldırılarını yeniden başlatması, bölgedeki sivil havacılık operasyonlarını felç etti. Emirates başta olmak üzere çok sayıda küresel havayolu Dubai kalkışlı uçuşları durdururken, havadaki birçok uçak güvenlik gerekçesiyle Umman'a yönlendirildi.",
+      "neden_onemli": "Bölgedeki kritik uçuş koridorlarının kapanması, küresel seyahat planlarını ve kargo taşımacılığı maliyetlerini anında yukarı çekiyor.",
+      "kaynak": "CNBC",
+      "link": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html"
     },
     {
-      "kategori": "Teknoloji",
-      "baslik": "Yapay Zeka Devlerine Yasal Takip: New York'un RAISE Yasası Yürürlüğe Girdi",
-      "ozet": "New York'ta onaylanan RAISE Yasası 1 Ocak itibarıyla resmen uygulanmaya başlandı. Düzenleme; OpenAI, Anthropic, Google ve Meta gibi sektör devlerine güvenlik ihlallerini ve riskli durumları yetkililere bildirme zorunluluğu getiriyor.",
-      "neden_onemli": "Hızla gelişen yapay zeka teknolojilerinin denetimi konusunda eyalet düzeyinde atılan bu adım, küresel regülasyon standartları için öncü bir model oluşturabilir.",
-      "kaynak": "CNBC",
-      "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+      "kategori": "Dünya Gündemi",
+      "baslik": "Küba'dan Vurulan Tesis Açıklaması: 'Dronlar Taarruz Değil Savunma Amaçlıydı'",
+      "ozet": "ABD tarafından hedef alınan askeri üssün komutanı, vurulan tesiste 30 hava ve 50 deniz dronu bulunduğunu teyit etti. Kübalı yetkili, araçların kesinlikle saldırı maksatlı tasarlanmadığını ve sadece ülkenin meşru müdafaası için hazır tutulduğunu savundu.",
+      "neden_onemli": "Washington ile Havana arasında tansiyonu yükselten bu askeri gerilim, Karayipler havzasında yeni bir kriz sarmalı başlatabilir.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "kategori": "Dünya Gündemi",
+      "baslik": "Ateşkesin Gölgesinde İnsani Adım: Rusya ve Ukrayna Esir Takası Yaptı",
+      "ozet": "Karşılıklı ihlal suçlamalarına rağmen ilan edilen 48 saatlik yeni yıl ateşkesi büyük oranda sahada karşılık buldu. Bu kısa sükunet ortamında iki ülke, ailelerine kavuşan askerlerin yer aldığı yeni bir esir değişimini başarıyla tamamladı.",
+      "neden_onemli": "Savaş alanındaki şiddetli çatışmalara rağmen diplomasi kanallarının açık kaldığını ve insani mutabakatların halen uygulanabildiğini gösteriyor.",
+      "kaynak": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
     },
     {
       "kategori": "Ekonomi & Piyasalar",
-      "baslik": "El Niño Alarmı: Navlun ve Temel Gıda Fiyatları Tırmanışa Geçebilir",
-      "ozet": "1950'den bu yana kaydedilen en güçlü El Niño hava dalgasının küresel tarımsal üretimi ve deniz ticaret hatlarını olumsuz etkilemesi bekleniyor. Uzmanlar, tedarik zincirindeki aksamalar nedeniyle 2027'de gıda ve nakliye fiyatlarında ciddi artışlar öngörüyor.",
-      "neden_onemli": "İklim krizine bağlı tedarik sorunları, dünya genelinde tüketicilerin mutfak masraflarını ve enflasyonu doğrudan yukarı çekme riski taşıyor.",
+      "baslik": "Çin Borsalarında Sert Fren: 2022'den Bu Yana En Kötü Yıl Geride Kaldı",
+      "ozet": "Asya genelinde yapay zeka yatırımları teknoloji hisselerine can suyu verirken, Çin hisse senedi piyasaları bu ivmeyi yakalayamadı. Son iki yılın en derin yıllık kaybına yönelen Çin piyasaları, yatırımcıların 2027'ye oldukça temkinli girmesine neden oluyor.",
+      "neden_onemli": "Dünyanın ikinci büyük ekonomisindeki güven kaybı, küresel büyüme tahminlerini ve gelişmekte olan piyasalara yönelik fon akışını doğrudan baskılıyor.",
       "kaynak": "CNBC",
-      "link": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html"
+      "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html"
     },
     {
       "kategori": "Ekonomi & Piyasalar",
-      "baslik": "Elektrikli Araç Pazarında Yavaşlama: BYD Son Altı Yılın En Düşük Büyümesini Gördü",
-      "ozet": "Çinli elektrikli araç devi BYD, yoğunlaşan rekabet ve yükselen uluslararası ticaret engellerinin etkisiyle son altı yılın en zayıf satış artışını kaydetti. Şirket yüksek satış hacmini korusa da büyüme temposunda belirgin bir ivme kaybı yaşanıyor.",
-      "neden_onemli": "Sektör liderinin yaşadığı bu yavaşlama, küresel elektrikli otomobil talebindeki doygunluğu ve korumacı ticaret politikalarının etkisini gözler önüne seriyor.",
+      "baslik": "İlaç Devlerini Çetin Bir Yıl Bekliyor: Ucuzlayan Ürünler ve Dolan Patentler",
+      "ozet": "Son dönemde rekor değerlemelere koşan ilaç devleri, yeni yılda birden fazla zorlu sınavla yüzleşecek. Popüler zayıflama ilaçlarının ucuzlaması, kritik kanser araştırmalarının sonuçları ve süresi biten patentler sektörün kâr marjlarını tehdit ediyor.",
+      "neden_onemli": "İlaç sektöründeki bu fiyat ve patent rekabeti, hem sağlık bütçelerini hem de milyonlarca hastanın yeni nesil tedavilere erişim maliyetini belirleyecek.",
       "kaynak": "CNBC",
-      "link": "https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html"
+      "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html"
     },
     {
-      "kategori": "Dünya Gündemi",
-      "baslik": "Latin Amerika'da Dron Diplomasisi: Küba ve Nikaragua Çin Sistemlerine Yöneliyor",
-      "ozet": "ABD istihbarat raporlarına göre Küba ve Nikaragua, insansız hava ve deniz aracı sistemlerinde giderek daha fazla Çin teknolojisini tercih ediyor. Washington, bu askeri ve teknolojik yakınlaşmanın bölgedeki dengeleri bozmasından endişe duyuyor.",
-      "neden_onemli": "Çin'in ABD'ye coğrafi olarak yakın bölgelerde artan teknolojik ve askeri nüfuzu, Batı Yarımküre'deki jeopolitik rekabeti kızıştırıyor.",
+      "kategori": "Ekonomi & Piyasalar",
+      "baslik": "Kayıplarla Kapanan Yılın Ardından: Altında 2027 İkinci Yarı Umudu",
+      "ozet": "2026 yılını yoğun satış baskıları ve zayıf bir grafikle tamamlayan altın için piyasa uzmanları toparlanma takvimini çizmeye başladı. Analistler, makroekonomik baskıların hafiflemesiyle birlikte özellikle 2027'nin ikinci yarısında ons tarafında canlanma bekliyor.",
+      "neden_onemli": "Geleneksel güvenli liman olan altının toparlanma takvimi, bireysel birikimlerden merkez bankalarının rezerv stratejilerine kadar geniş bir alanı şekillendiriyor.",
       "kaynak": "CNBC",
-      "link": "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html"
-    },
-    {
-      "kategori": "Dünya Gündemi",
-      "baslik": "Gazze'de Can Kaybı Artıyor: Son Saldırılarda 20 Kişi Hayatını Kaybetti",
-      "ozet": "Gazze'ye düzenlenen son İsrail hava ve kara saldırılarında en az 20 Filistinlinin yaşamını yitirdiği bildirildi. Yerel kaynaklar ve sağlık ekipleri, operasyonların şiddetinin son günlerde daha da arttığını aktarıyor.",
-      "neden_onemli": "Bölgede kalıcı bir barış ve ateşkes umutlarını zedeleyen bu gelişmeler, insani krizin boyutlarını her geçen gün derinleştiriyor.",
-      "kaynak": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "kategori": "Dünya Gündemi",
-      "baslik": "Los Angeles'ta Olağanüstü Hava Şartları: 100 Yıllık Rose Bowl Ertelendi",
-      "ozet": "Los Angeles bölgesini vuran şiddetli yağmur, sel baskınları ve hortum tehdidi günlük hayatı olumsuz etkiledi. Şiddetli fırtına nedeniyle Amerikan spor geleneğinin en köklü etkinliklerinden biri olan Rose Bowl maçı tarihinde ilk kez ertelenmek zorunda kaldı.",
-      "neden_onemli": "Artan aşırı iklim olaylarının sadece altyapıyı değil, köklü sosyal ve kültürel organizasyonları bile aksatacak sıklığa ulaştığını gösteriyor.",
-      "kaynak": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
+      "link": "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html"
     }
   ]
 }
